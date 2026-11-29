@@ -285,8 +285,84 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "Alyson Virtuelle/AGENT 1.md",
+      "lastOpenedAt": 1795949549673
+    },
+    {
+      "path": "Alyson Virtuelle/Memories/Memories/User.md",
+      "lastOpenedAt": 1795949543714
+    },
+    {
+      "path": "Alyson Virtuelle/Memories/Alyson Virtuelle/AGENT.md",
+      "lastOpenedAt": 1795949535039
+    },
+    {
+      "path": "Alyson Virtuelle/Memories/Alyson Virtuelle/Alyson Virtuelle.base",
+      "lastOpenedAt": 1795949528063
+    },
+    {
+      "path": "Alyson Virtuelle/Memories/Alyson Suprême/AGENT.md",
+      "lastOpenedAt": 1795949518052
+    },
+    {
+      "path": "Alyson Virtuelle/Memories/Alyson Suprême/Alyson Suprême.base",
+      "lastOpenedAt": 1795949511128
+    },
+    {
+      "path": "Alyson Virtuelle/Directrice Générale Système/00_À Faire/AGENT 1.md",
+      "lastOpenedAt": 1795949487871
+    },
+    {
+      "path": "Alyson Virtuelle/Chats/New Chat.chat",
+      "lastOpenedAt": 1795949476618
+    },
+    {
+      "path": "Alyson Virtuelle/Directrice Générale Système.md",
+      "lastOpenedAt": 1795949453517
+    },
+    {
+      "path": "Alyson Virtuelle/Bases De Données/Bases De Données.base",
+      "lastOpenedAt": 1795949450026
+    },
+    {
+      "path": "Alyson Virtuelle/Bases De Données/database.base",
+      "lastOpenedAt": 1795949444813
+    },
+    {
+      "path": "Alyson Virtuelle/Bases De Données/Directrice Générale Système.md",
+      "lastOpenedAt": 1795949438667
+    },
+    {
+      "path": "Alyson Virtuelle/Bases De Données/Suivi Des Tâches.md",
+      "lastOpenedAt": 1795949435947
+    },
+    {
+      "path": "00_Structure Organisationnelle/Pièce Jointe/Conceptrice.md",
+      "lastOpenedAt": 1795949432408
+    },
+    {
+      "path": "Alyson Virtuelle/Agents/Agents.base",
+      "lastOpenedAt": 1795949428917
+    },
+    {
+      "path": "Alyson Virtuelle/Agents/Memories/User.md",
+      "lastOpenedAt": 1795949416203
+    },
+    {
+      "path": "Alyson Virtuelle/Agents/Memories/Memories.base",
+      "lastOpenedAt": 1795949414762
+    },
+    {
+      "path": "Alyson Virtuelle/Agents/Alyson En Chef/S2B Agent.base",
+      "lastOpenedAt": 1795949398236
+    },
+    {
       "path": "Images/Logo Omnisciente.md",
-      "lastOpenedAt": 1795928310379
+      "lastOpenedAt": 1795949397181
+    },
+    {
+      "path": "Alyson Virtuelle/Agents/Alyson En Chef/AGENT.md",
+      "lastOpenedAt": 1795949392607
     },
     {
       "path": "Alyson Virtuelle/Skills/objectif/SKILL.md",
@@ -337,14 +413,6 @@
       "lastOpenedAt": 1795847666687
     },
     {
-      "path": "Alyson Virtuelle/Bases De Données/Bases De Données.base",
-      "lastOpenedAt": 1795847658890
-    },
-    {
-      "path": "Alyson Virtuelle/Bases De Données/database.base",
-      "lastOpenedAt": 1795847654900
-    },
-    {
       "path": "Alyson Virtuelle/Cerveau Système/Directrice Générale Système.md",
       "lastOpenedAt": 1795847646901
     },
@@ -385,10 +453,6 @@
       "lastOpenedAt": 1795846613028
     },
     {
-      "path": "Alyson Virtuelle/Bases De Données/Suivi Des Tâches.md",
-      "lastOpenedAt": 1795846605977
-    },
-    {
       "path": "Alyson Virtuelle/Bases De Données/records/Tâches/Tâches.base",
       "lastOpenedAt": 1795846574688
     },
@@ -425,10 +489,6 @@
       "lastOpenedAt": 1795845726886
     },
     {
-      "path": "Alyson Virtuelle/Directrice Générale Système/00_À Faire/AGENT 1.md",
-      "lastOpenedAt": 1795842602009
-    },
-    {
       "path": "Alyson Virtuelle/Directrice Générale Système/Alyson Virtuelle.base",
       "lastOpenedAt": 1795842595910
     },
@@ -455,10 +515,6 @@
     {
       "path": "Alyson Virtuelle/Orchestratrice Système/Alyson Suprême.base",
       "lastOpenedAt": 1795842541716
-    },
-    {
-      "path": "Alyson Virtuelle/Agents/Agents.base",
-      "lastOpenedAt": 1795842441118
     },
     {
       "path": "Alyson Virtuelle/00_/Sans titre.base",
@@ -507,10 +563,6 @@
     {
       "path": "Alyson Virtuelle/Alyson Orchestratrice/AGENT.md",
       "lastOpenedAt": 1795840381204
-    },
-    {
-      "path": "Alyson Virtuelle/Chats/New Chat.chat",
-      "lastOpenedAt": 1795840279756
     },
     {
       "path": "Alyson Virtuelle/Alyson Virtuelle/Sans titre.base",

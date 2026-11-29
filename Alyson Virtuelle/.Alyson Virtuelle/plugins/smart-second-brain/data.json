@@ -183,6 +183,10 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "Bases De Données/Suivi Des Tâches.md",
+      "lastOpenedAt": 1795949448936
+    },
+    {
       "path": "Bases De Données/database.base",
       "lastOpenedAt": 1795848285565
     },
@@ -209,10 +213,6 @@
     {
       "path": "Bases De Données/Enregistré/Tâches/Tâches.base",
       "lastOpenedAt": 1795847751008
-    },
-    {
-      "path": "Bases De Données/Suivi Des Tâches.md",
-      "lastOpenedAt": 1795847747450
     },
     {
       "path": "Agents/Agents.base",
