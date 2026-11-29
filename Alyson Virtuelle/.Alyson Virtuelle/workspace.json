@@ -299,41 +299,6 @@
       "zk-prefixer:Créer une nouvelle note unique": true
     }
   },
-  "floating": {
-    "id": "3516597cfe049c86",
-    "type": "floating",
-    "children": [
-      {
-        "id": "6f90914bb235715f",
-        "type": "window",
-        "children": [
-          {
-            "id": "72585c8b4e9995b1",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "6f42ca7c4ea4cb20",
-                "type": "leaf",
-                "state": {
-                  "type": "empty",
-                  "state": {},
-                  "icon": "lucide-file",
-                  "title": "Nouvel onglet"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": -1382,
-        "y": 4,
-        "width": 754,
-        "height": 1200,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
   "active": "0f338ac4f3b3dd01",
   "lastOpenFiles": [
     "Agents/Skills/conceptrice-syst-me/SKILL.md",
