@@ -3,5 +3,6 @@
   "attachmentFolderPath": "00_À Traiter/Pièce Jointe",
   "alwaysUpdateLinks": true,
   "newFileFolderPath": "00_À Traiter/Pièce Jointe",
-  "showUnsupportedFiles": true
+  "showUnsupportedFiles": true,
+  "readableLineLength": false
 }

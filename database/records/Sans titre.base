@@ -1,0 +1,6 @@
+views:
+  - type: cards
+    name: Vue
+    imageAspectRatio: 2
+    cardSize: 180
+    imageFit: contain
