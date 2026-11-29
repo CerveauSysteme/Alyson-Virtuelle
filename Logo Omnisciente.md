@@ -1,5 +1,6 @@
 ---
 Ressource: Logo
 Équipe: Omnisciente
+aliases: Logo Omnisciente
 ---
-![[Pasted image 20261128234618.png]]
+![[Logo Omisciente.png]]

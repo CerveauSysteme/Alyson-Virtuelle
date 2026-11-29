@@ -8,4 +8,4 @@ views:
       - Logo
     imageAspectRatio: 2
     cardSize: 180
-    imageFit: contain
+    image: note.aliases
