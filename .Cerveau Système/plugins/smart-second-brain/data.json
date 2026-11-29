@@ -285,6 +285,122 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "Chats/New Chat.chat",
+      "lastOpenedAt": 1795995221556
+    },
+    {
+      "path": "Coffre Personnalisé/Sans titre 2.md",
+      "lastOpenedAt": 1795995206720
+    },
+    {
+      "path": "Coffre Personnalisé/Modèles.md",
+      "lastOpenedAt": 1795995204621
+    },
+    {
+      "path": "Coffre Personnalisé/ChatGPT_Manuel-d'emploi-agente-conceptrice_20261127-0403.md",
+      "lastOpenedAt": 1795995202940
+    },
+    {
+      "path": "Coffre Personnalisé/Bibliothèque.md",
+      "lastOpenedAt": 1795995196055
+    },
+    {
+      "path": "Coffre Personnalisé/_database.md",
+      "lastOpenedAt": 1795995192916
+    },
+    {
+      "path": "Coffre Personnalisé/Bibliothèque/Sans titre.base",
+      "lastOpenedAt": 1795995173420
+    },
+    {
+      "path": "Coffre Personnalisé/90_Bases/Projects/test.md",
+      "lastOpenedAt": 1795995165859
+    },
+    {
+      "path": "Coffre Personnalisé/Bibliothèque/Bibliothèque De Ressources.md",
+      "lastOpenedAt": 1795995158307
+    },
+    {
+      "path": "Coffre Personnalisé/90_Bases/Tasks/hfhgf.md",
+      "lastOpenedAt": 1795995151745
+    },
+    {
+      "path": "00_Structure Organisationnelle/Pièce Jointe/Sans titre 1.md",
+      "lastOpenedAt": 1795995126339
+    },
+    {
+      "path": "AlysonOS/Sans titre.md",
+      "lastOpenedAt": 1795995122644
+    },
+    {
+      "path": "00_Structure Organisationnelle/Pièce Jointe/Sans titre.md",
+      "lastOpenedAt": 1795995083059
+    },
+    {
+      "path": "00_Structure Organisationnelle/Pièce Jointe/Pasted image 20261126234459.png",
+      "lastOpenedAt": 1795995081899
+    },
+    {
+      "path": "00_Structure Organisationnelle/Pièce Jointe/Pasted image 20261126005010.png",
+      "lastOpenedAt": 1795995079984
+    },
+    {
+      "path": "00_Structure Organisationnelle/Pièce Jointe/Conceptrice.md",
+      "lastOpenedAt": 1795995078895
+    },
+    {
+      "path": "Sans titre.md",
+      "lastOpenedAt": 1795995003104
+    },
+    {
+      "path": "Image ChatGPT 28 nov. 2026, 02_41_48.png",
+      "lastOpenedAt": 1795994996070
+    },
+    {
+      "path": "Diagramme-évolutif-demandé.md",
+      "lastOpenedAt": 1795994994114
+    },
+    {
+      "path": "Constitution et structure universelle.md",
+      "lastOpenedAt": 1795994989409
+    },
+    {
+      "path": "Images/Logo Omnisciente.md",
+      "lastOpenedAt": 1795994975461
+    },
+    {
+      "path": "Images/Sans titre.md",
+      "lastOpenedAt": 1795994971181
+    },
+    {
+      "path": "Coffre Personnalisé/Sans titre 3.md",
+      "lastOpenedAt": 1795994961462
+    },
+    {
+      "path": "Coffre Personnalisé/Sans titre 1.md",
+      "lastOpenedAt": 1795994949391
+    },
+    {
+      "path": "Coffre Personnalisé/Sans titre.base",
+      "lastOpenedAt": 1795994941330
+    },
+    {
+      "path": "Coffre Personnalisé/Sans titre.md",
+      "lastOpenedAt": 1795994937463
+    },
+    {
+      "path": "Coffre Personnalisé/Bibliothèque/Sources De Revenus.md",
+      "lastOpenedAt": 1795994917669
+    },
+    {
+      "path": "Coffre Personnalisé/Bibliothèque/Sans titre 1.md",
+      "lastOpenedAt": 1795994912914
+    },
+    {
+      "path": "Coffre Personnalisé/Bibliothèque/Sans titre.md",
+      "lastOpenedAt": 1795994901439
+    },
+    {
       "path": "Alyson Virtuelle/Chats/New Chat.chat",
       "lastOpenedAt": 1795993313450
     },
@@ -317,10 +433,6 @@
       "lastOpenedAt": 1795993296060
     },
     {
-      "path": "Images/Logo Omnisciente.md",
-      "lastOpenedAt": 1795993202043
-    },
-    {
       "path": "database/records/Sans titre.base",
       "lastOpenedAt": 1795993199774
     },
@@ -333,20 +445,12 @@
       "lastOpenedAt": 1795959708766
     },
     {
-      "path": "Images/Sans titre.md",
-      "lastOpenedAt": 1795959675306
-    },
-    {
       "path": "TaskNotes/Views/tasks-default.base",
       "lastOpenedAt": 1795959671914
     },
     {
       "path": "Alyson Virtuelle/Directrice Générale Système.md",
       "lastOpenedAt": 1795959669779
-    },
-    {
-      "path": "00_Structure Organisationnelle/Pièce Jointe/Sans titre.md",
-      "lastOpenedAt": 1795959666998
     },
     {
       "path": "Alyson Virtuelle/Sans titre.canvas",
@@ -399,10 +503,6 @@
     {
       "path": "Alyson Virtuelle/Bases De Données/Directrice Générale Système.md",
       "lastOpenedAt": 1795949438667
-    },
-    {
-      "path": "00_Structure Organisationnelle/Pièce Jointe/Conceptrice.md",
-      "lastOpenedAt": 1795949432408
     },
     {
       "path": "Alyson Virtuelle/Agents/Agents.base",
@@ -573,10 +673,6 @@
       "lastOpenedAt": 1795840799715
     },
     {
-      "path": "Constitution et structure universelle.md",
-      "lastOpenedAt": 1795840787379
-    },
-    {
       "path": "Alyson Virtuelle/Alyson Directrice Principale/Centrale Alyson/Administration.md",
       "lastOpenedAt": 1795840648551
     },
@@ -641,18 +737,6 @@
       "lastOpenedAt": 1795754626696
     },
     {
-      "path": "Sans titre.md",
-      "lastOpenedAt": 1795754412467
-    },
-    {
-      "path": "Chats/New Chat.chat",
-      "lastOpenedAt": 1795749048301
-    },
-    {
-      "path": "AlysonOS/Sans titre.md",
-      "lastOpenedAt": 1795745440448
-    },
-    {
       "path": "Alyson Virtuelle/New Agent/AGENT.md",
       "lastOpenedAt": 1795743818040
     },
@@ -715,10 +799,6 @@
     {
       "path": "Brain In A Box/Brain In A Box.md",
       "lastOpenedAt": 1795740917476
-    },
-    {
-      "path": "Diagramme-évolutif-demandé.md",
-      "lastOpenedAt": 1795739835236
     },
     {
       "path": "Alyson Virtuelle/Sans titre.md",
