@@ -285,8 +285,48 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "20_Système/Plugins/Plugin — Propriétés.md",
+      "lastOpenedAt": 1795959713861
+    },
+    {
+      "path": "Tâches Claude/Requêtes Claude.md",
+      "lastOpenedAt": 1795959708766
+    },
+    {
+      "path": "Images/Sans titre.md",
+      "lastOpenedAt": 1795959675306
+    },
+    {
+      "path": "TaskNotes/Views/tasks-default.base",
+      "lastOpenedAt": 1795959671914
+    },
+    {
+      "path": "Alyson Virtuelle/Directrice Générale Système.md",
+      "lastOpenedAt": 1795959669779
+    },
+    {
+      "path": "00_Structure Organisationnelle/Pièce Jointe/Sans titre.md",
+      "lastOpenedAt": 1795959666998
+    },
+    {
+      "path": "Images/Logo Omnisciente.md",
+      "lastOpenedAt": 1795959664801
+    },
+    {
+      "path": "Alyson Virtuelle/Sans titre.canvas",
+      "lastOpenedAt": 1795959635036
+    },
+    {
+      "path": "Alyson Virtuelle/S2B Agent.base",
+      "lastOpenedAt": 1795959629410
+    },
+    {
       "path": "Alyson Virtuelle/AGENT 1.md",
-      "lastOpenedAt": 1795949549673
+      "lastOpenedAt": 1795959625937
+    },
+    {
+      "path": "Alyson Virtuelle/README.md",
+      "lastOpenedAt": 1795959621278
     },
     {
       "path": "Alyson Virtuelle/Memories/Memories/User.md",
@@ -315,10 +355,6 @@
     {
       "path": "Alyson Virtuelle/Chats/New Chat.chat",
       "lastOpenedAt": 1795949476618
-    },
-    {
-      "path": "Alyson Virtuelle/Directrice Générale Système.md",
-      "lastOpenedAt": 1795949453517
     },
     {
       "path": "Alyson Virtuelle/Bases De Données/Bases De Données.base",
@@ -357,20 +393,12 @@
       "lastOpenedAt": 1795949398236
     },
     {
-      "path": "Images/Logo Omnisciente.md",
-      "lastOpenedAt": 1795949397181
-    },
-    {
       "path": "Alyson Virtuelle/Agents/Alyson En Chef/AGENT.md",
       "lastOpenedAt": 1795949392607
     },
     {
       "path": "Alyson Virtuelle/Skills/objectif/SKILL.md",
       "lastOpenedAt": 1795928307598
-    },
-    {
-      "path": "Images/Sans titre.md",
-      "lastOpenedAt": 1795928185047
     },
     {
       "path": "database/records/Sans titre.base",
@@ -447,10 +475,6 @@
     {
       "path": "TaskNotes/Start Here.md",
       "lastOpenedAt": 1795846627430
-    },
-    {
-      "path": "TaskNotes/Views/tasks-default.base",
-      "lastOpenedAt": 1795846613028
     },
     {
       "path": "Alyson Virtuelle/Bases De Données/records/Tâches/Tâches.base",
@@ -641,14 +665,6 @@
       "lastOpenedAt": 1795743786113
     },
     {
-      "path": "Alyson Virtuelle/README.md",
-      "lastOpenedAt": 1795743784535
-    },
-    {
-      "path": "20_Système/Plugins/Plugin — Propriétés.md",
-      "lastOpenedAt": 1795743469780
-    },
-    {
       "path": "20_Système/Plugins/Plugin — Modèles.md",
       "lastOpenedAt": 1795743463636
     },
@@ -699,10 +715,6 @@
     {
       "path": "Brain In A Box/Brain In A Box.md",
       "lastOpenedAt": 1795740917476
-    },
-    {
-      "path": "Tâches Claude/Requêtes Claude.md",
-      "lastOpenedAt": 1795739892770
     },
     {
       "path": "Diagramme-évolutif-demandé.md",
