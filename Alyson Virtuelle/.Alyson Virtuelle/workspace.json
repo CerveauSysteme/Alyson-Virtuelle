@@ -186,7 +186,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Orchestratrice Système/AGENT.md"
+                "file": "Chats/New Chat.chat"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
@@ -219,10 +219,10 @@
       "zk-prefixer:Créer une nouvelle note unique": true
     }
   },
-  "active": "8cd6cbc62393bb5a",
+  "active": "c20ced66b9d3ed40",
   "lastOpenFiles": [
-    "Orchestratrice Système/Alyson Virtuelle.base",
     "Orchestratrice Système/AGENT.md",
+    "Orchestratrice Système/Alyson Virtuelle.base",
     "Bases De Données/Suivi Des Tâches.md",
     "Memories/Memories",
     "Memories",
@@ -240,7 +240,6 @@
     "Skills 1/spaces/spaces.base",
     "Skills 1/spaces/SKILL.md",
     "Skills 1/objectif/SKILL.md",
-    "Skills 1/objectif/objectif.base",
     "Skills 1/manage-skills/SKILL.md",
     "Skills 1/manage-notes/SKILL.md",
     "Skills 1/explore-vault/SKILL.md",

@@ -183,6 +183,10 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "Chats/New Chat.chat",
+      "lastOpenedAt": 1795993891158
+    },
+    {
       "path": "Orchestratrice Système/AGENT.md",
       "lastOpenedAt": 1795993373741
     },
@@ -261,10 +265,6 @@
     {
       "path": "Centrale Alyson/Centrale Alyson/Centrale Alyson.base",
       "lastOpenedAt": 1795845197231
-    },
-    {
-      "path": "Chats/New Chat.chat",
-      "lastOpenedAt": 1795841669472
     },
     {
       "path": "Orchestratrice Système/Alyson Suprême.base",
