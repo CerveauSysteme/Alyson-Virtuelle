@@ -1,0 +1,10 @@
+{
+  "id": "file-media-gallery",
+  "name": "File Media Gallery",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Right-click a note to view all its media (images, video, audio, PDF) as a gallery with per-type tabs and a fullscreen lightbox.",
+  "author": "Arseniy Seroka",
+  "authorUrl": "https://github.com/jagajaga",
+  "isDesktopOnly": false
+}
