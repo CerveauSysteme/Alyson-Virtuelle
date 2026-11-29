@@ -8,57 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ac7885efbd1d553c",
-            "type": "leaf",
-            "state": {
-              "type": "note-database-view",
-              "state": {},
-              "icon": "database",
-              "title": "Note database"
-            }
-          },
-          {
-            "id": "cf94d8a175ef6b78",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://smartsecondbrain.dev/help/troubleshooting/",
-                "title": "Troubleshooting | Smart Second Brain",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "Troubleshooting | Smart Second Brain"
-            }
-          },
-          {
-            "id": "810d9b0c8fa592cf",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://github.com/s2b-dev/smart-second-brain",
-                "title": "GitHub - s2b-dev/smart-second-brain: A free, open-source Obsidian plugin that makes your vault smarter: better search, an interactive knowledge graph, and an AI assistant that knows your notes. · GitHub",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "GitHub - s2b-dev/smart-second-brain: A free, open-source Obsidian plugin that makes your vault smarter: better search, an interactive knowledge graph, and an AI assistant that knows your notes. · GitHub"
-            }
-          },
-          {
             "id": "de4f6578fba7b1de",
             "type": "leaf",
             "state": {
-              "type": "note-database-file-view",
+              "type": "markdown",
               "state": {
-                "file": "Bases De Données/Suivi Des Tâches.md"
+                "file": "Orchestratrice Système/AGENT.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "database",
-              "title": "Suivi Des Tâches"
+              "icon": "lucide-file",
+              "title": "AGENT"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -225,7 +188,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Bases De Données/Suivi Des Tâches.md"
+                "file": "Orchestratrice Système/AGENT.md"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
@@ -260,6 +223,11 @@
   },
   "active": "de4f6578fba7b1de",
   "lastOpenFiles": [
+    "Orchestratrice Système/Alyson Virtuelle.base",
+    "Orchestratrice Système/AGENT.md",
+    "Bases De Données/Suivi Des Tâches.md",
+    "Memories/Memories",
+    "Memories",
     "00_",
     "Sans titre",
     "AGENT 1.md",
@@ -276,18 +244,13 @@
     "Skills 1/objectif/SKILL.md",
     "Skills 1/objectif/objectif.base",
     "Skills 1/manage-skills/SKILL.md",
-    "Skills 1/manage-skills/manage-skills.base",
     "Skills 1/manage-notes/SKILL.md",
-    "Skills 1/manage-notes/manage-notes.base",
     "Skills 1/explore-vault/SKILL.md",
-    "Skills 1/explore-vault/explore-vault.base",
     "Skills 1/conceptrice-syst-me/SKILL.md",
     "Skills 1/canvas/SKILL.md",
     "Skills 1/bases/SKILL.md",
     "Agents/Skills/conceptrice-syst-me/SKILL.md",
-    "Orchestratrice Système/AGENT.md",
     "Bases De Données/Directrice Générale Système.md",
-    "Bases De Données/Suivi Des Tâches.md",
     "Bases De Données/Enregistré/Tâches/Images/database-cover.svg",
     "Cerveau Système/Directrice Générale Système.md",
     "Cerveau Système/Directrice Générale Système - Niveau 0.md",

@@ -183,8 +183,16 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "Orchestratrice Système/AGENT.md",
+      "lastOpenedAt": 1795993373741
+    },
+    {
+      "path": "Orchestratrice Système/Alyson Virtuelle.base",
+      "lastOpenedAt": 1795993368573
+    },
+    {
       "path": "Bases De Données/Suivi Des Tâches.md",
-      "lastOpenedAt": 1795949448936
+      "lastOpenedAt": 1795993340341
     },
     {
       "path": "Bases De Données/database.base",
@@ -193,14 +201,6 @@
     {
       "path": "Agents/Skills/conceptrice-syst-me/SKILL.md",
       "lastOpenedAt": 1795848284158
-    },
-    {
-      "path": "Orchestratrice Système/Alyson Virtuelle.base",
-      "lastOpenedAt": 1795848281674
-    },
-    {
-      "path": "Orchestratrice Système/AGENT.md",
-      "lastOpenedAt": 1795848279279
     },
     {
       "path": "Bases De Données/Directrice Générale Système.md",
