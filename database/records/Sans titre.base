@@ -1,6 +1,11 @@
 views:
   - type: cards
     name: Vue
+    groupBy:
+      property: Ressource
+      direction: ASC
+    groupOrder:
+      - Logo
     imageAspectRatio: 2
     cardSize: 180
     imageFit: contain
