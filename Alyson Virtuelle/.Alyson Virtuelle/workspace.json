@@ -13,15 +13,30 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://claude.ai/login",
-                "title": "Se connecter ou créer un compte | Claude.ai",
+                "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
+                "title": "Alyson Virtuelle - Claude Code",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Se connecter ou créer un compte | Claude.ai"
+              "title": "Alyson Virtuelle - Claude Code"
+            }
+          },
+          {
+            "id": "ff258d20f875da08",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://chatgpt.com/",
+                "title": "ChatGPT",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "ChatGPT"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -219,7 +234,7 @@
       "zk-prefixer:Créer une nouvelle note unique": true
     }
   },
-  "active": "133da5158748151e",
+  "active": "ff258d20f875da08",
   "lastOpenFiles": [
     "Sans titre.md",
     "Skills/SKILL.md",
