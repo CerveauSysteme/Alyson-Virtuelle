@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sans titre 1.md",
+                "file": "AlysonOS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sans titre 1"
+              "title": "AlysonOS"
             }
           }
         ]
@@ -89,8 +89,7 @@
               "title": "Card Workspace"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -198,9 +197,7 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {
-                "file": "Sans titre 1.md"
-              },
+              "state": {},
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -411,11 +408,12 @@
       }
     ]
   },
-  "active": "3a8b88c743115447",
+  "active": "d399d9c2a5113573",
   "lastOpenFiles": [
+    "AlysonOS.md",
+    "Sans titre 1.md",
     "Journal Intime.md",
     "Sans titre.md",
-    "AlysonOS.md",
     "00_Orchestratrice Système/Phase 0/00_",
     "00_Orchestratrice Système/Phase 0",
     "00_Orchestratrice Système/01_Roxxy",
@@ -429,7 +427,6 @@
     "New folder/Image10.png",
     "Orchestratrice/Google.md",
     "Sans titre 2.md",
-    "Sans titre 1.md",
     "Skills/SKILL.md",
     "Memories/AGENT 1.md",
     "Bases De Données/Suivi Des Tâches.md",

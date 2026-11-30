@@ -183,6 +183,10 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "AlysonOS.md",
+      "lastOpenedAt": 1796038007333
+    },
+    {
       "path": "Sans titre 1.md",
       "lastOpenedAt": 1796037858255
     },
@@ -193,10 +197,6 @@
     {
       "path": "Sans titre.md",
       "lastOpenedAt": 1796037853650
-    },
-    {
-      "path": "AlysonOS.md",
-      "lastOpenedAt": 1796031169583
     },
     {
       "path": "AlysonOS.base",
