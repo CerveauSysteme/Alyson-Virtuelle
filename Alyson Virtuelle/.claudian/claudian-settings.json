@@ -88,17 +88,1606 @@
       "visibleModels": null
     },
     "opencode": {
-      "availableModes": [],
-      "catalogTimestamp": 0,
+      "availableModes": [
+        {
+          "description": "Claudian passive execution agent.",
+          "id": "claudian-execution-passive",
+          "name": "claudian-execution-passive"
+        },
+        {
+          "description": "The default agent. Executes tools based on configured permissions.",
+          "id": "build",
+          "name": "build"
+        },
+        {
+          "description": "Plan mode. Disallows all edit tools.",
+          "id": "plan",
+          "name": "plan"
+        }
+      ],
+      "catalogTimestamp": 1796040086047,
       "cliPath": "",
       "cliPathsByHost": {},
-      "discoveredModels": [],
+      "discoveredModels": [
+        {
+          "label": "OpenRouter/Aion 3.5",
+          "rawId": "openrouter/aion-labs/aion-3.5"
+        },
+        {
+          "label": "OpenRouter/Aion 3.5 Mini",
+          "rawId": "openrouter/aion-labs/aion-3.5-mini"
+        },
+        {
+          "label": "OpenRouter/Aion-2.0",
+          "rawId": "openrouter/aion-labs/aion-2.0"
+        },
+        {
+          "label": "OpenRouter/Aion-3.0",
+          "rawId": "openrouter/aion-labs/aion-3.0"
+        },
+        {
+          "label": "OpenRouter/Aion-3.0-Mini",
+          "rawId": "openrouter/aion-labs/aion-3.0-mini"
+        },
+        {
+          "label": "OpenRouter/Aion-RP 1.0 (8B)",
+          "rawId": "openrouter/aion-labs/aion-rp-llama-3.1-8b"
+        },
+        {
+          "label": "OpenRouter/Auto Router",
+          "rawId": "openrouter/openrouter/auto"
+        },
+        {
+          "label": "OpenRouter/Beam 1.0 501B A23B",
+          "rawId": "openrouter/reflection/beam-1.0-501b-a23b"
+        },
+        {
+          "label": "OpenRouter/Body Builder (beta)",
+          "rawId": "openrouter/openrouter/bodybuilder"
+        },
+        {
+          "label": "OpenRouter/Claude Fable 5",
+          "rawId": "openrouter/anthropic/claude-fable-5"
+        },
+        {
+          "label": "OpenRouter/Claude Fable 5.1",
+          "rawId": "openrouter/anthropic/claude-fable-5.1"
+        },
+        {
+          "label": "OpenRouter/Claude Fable 5.2",
+          "rawId": "openrouter/anthropic/claude-fable-5.2"
+        },
+        {
+          "label": "OpenRouter/Claude Fable Latest",
+          "rawId": "openrouter/~anthropic/claude-fable-latest"
+        },
+        {
+          "label": "OpenRouter/Claude Haiku 4.5 (latest)",
+          "rawId": "openrouter/anthropic/claude-haiku-4.5"
+        },
+        {
+          "label": "OpenRouter/Claude Haiku 5.5",
+          "rawId": "openrouter/anthropic/claude-haiku-5.5"
+        },
+        {
+          "label": "OpenRouter/Claude Haiku Latest",
+          "rawId": "openrouter/~anthropic/claude-haiku-latest"
+        },
+        {
+          "label": "OpenRouter/Claude Opus 4.1 (latest)",
+          "rawId": "openrouter/anthropic/claude-opus-4.1"
+        },
+        {
+          "label": "OpenRouter/Claude Opus 4.5 (latest)",
+          "rawId": "openrouter/anthropic/claude-opus-4.5"
+        },
+        {
+          "label": "OpenRouter/Claude Opus 4.6",
+          "rawId": "openrouter/anthropic/claude-opus-4.6"
+        },
+        {
+          "label": "OpenRouter/Claude Opus 4.7",
+          "rawId": "openrouter/anthropic/claude-opus-4.7"
+        },
+        {
+          "label": "OpenRouter/Claude Opus 4.8",
+          "rawId": "openrouter/anthropic/claude-opus-4.8"
+        },
+        {
+          "label": "OpenRouter/Claude Opus 5",
+          "rawId": "openrouter/anthropic/claude-opus-5"
+        },
+        {
+          "label": "OpenRouter/Claude Opus 5.5",
+          "rawId": "openrouter/anthropic/claude-opus-5.5"
+        },
+        {
+          "label": "OpenRouter/Claude Opus Latest",
+          "rawId": "openrouter/~anthropic/claude-opus-latest"
+        },
+        {
+          "label": "OpenRouter/Claude Sonnet 4.5 (latest)",
+          "rawId": "openrouter/anthropic/claude-sonnet-4.5"
+        },
+        {
+          "label": "OpenRouter/Claude Sonnet 4.6",
+          "rawId": "openrouter/anthropic/claude-sonnet-4.6"
+        },
+        {
+          "label": "OpenRouter/Claude Sonnet 5",
+          "rawId": "openrouter/anthropic/claude-sonnet-5"
+        },
+        {
+          "label": "OpenRouter/Claude Sonnet 5.5",
+          "rawId": "openrouter/anthropic/claude-sonnet-5.5"
+        },
+        {
+          "label": "OpenRouter/Claude Sonnet Latest",
+          "rawId": "openrouter/~anthropic/claude-sonnet-latest"
+        },
+        {
+          "label": "OpenRouter/Codestral 25.08",
+          "rawId": "openrouter/mistralai/codestral-2508"
+        },
+        {
+          "label": "OpenRouter/Command A",
+          "rawId": "openrouter/cohere/command-a"
+        },
+        {
+          "label": "OpenRouter/Command A+",
+          "rawId": "openrouter/cohere/command-a-plus"
+        },
+        {
+          "label": "OpenRouter/Command R",
+          "rawId": "openrouter/cohere/command-r-08-2024"
+        },
+        {
+          "label": "OpenRouter/Command R+",
+          "rawId": "openrouter/cohere/command-r-plus-08-2024"
+        },
+        {
+          "label": "OpenRouter/Command R7B",
+          "rawId": "openrouter/cohere/command-r7b-12-2024"
+        },
+        {
+          "label": "OpenRouter/Cydonia 24B V4.1",
+          "rawId": "openrouter/thedrummer/cydonia-24b-v4.1"
+        },
+        {
+          "label": "OpenRouter/DaisyRose 27B",
+          "rawId": "openrouter/radixark/daisyrose-27b"
+        },
+        {
+          "label": "OpenRouter/DeepSeek Chat",
+          "rawId": "openrouter/deepseek/deepseek-chat"
+        },
+        {
+          "label": "OpenRouter/DeepSeek Flash Latest",
+          "rawId": "openrouter/~deepseek/deepseek-flash-latest"
+        },
+        {
+          "label": "OpenRouter/DeepSeek Pro Latest",
+          "rawId": "openrouter/~deepseek/deepseek-pro-latest"
+        },
+        {
+          "label": "OpenRouter/DeepSeek R1 0528",
+          "rawId": "openrouter/deepseek/deepseek-r1-0528"
+        },
+        {
+          "label": "OpenRouter/DeepSeek R1T2 Chimera",
+          "rawId": "openrouter/tngtech/deepseek-r1t2-chimera"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V3 0324",
+          "rawId": "openrouter/deepseek/deepseek-chat-v3-0324"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V3.1",
+          "rawId": "openrouter/deepseek/deepseek-chat-v3.1"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V3.1 Terminus",
+          "rawId": "openrouter/deepseek/deepseek-v3.1-terminus"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V3.2",
+          "rawId": "openrouter/deepseek/deepseek-v3.2"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V3.2 Exp",
+          "rawId": "openrouter/deepseek/deepseek-v3.2-exp"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V4 Flash",
+          "rawId": "openrouter/deepseek/deepseek-v4-flash"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V4 Flash 0731",
+          "rawId": "openrouter/deepseek/deepseek-v4-flash-0731"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V4 Flash Latest",
+          "rawId": "openrouter/~deepseek/deepseek-v4-flash-latest"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V4 Flash Vision Exp",
+          "rawId": "openrouter/deepseek/deepseek-v4-flash-vision-exp"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V4 Pro",
+          "rawId": "openrouter/deepseek/deepseek-v4-pro"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V4 Pro 0813",
+          "rawId": "openrouter/deepseek/deepseek-v4-pro-0813"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V4.1 Flash",
+          "rawId": "openrouter/deepseek/deepseek-v4.1-flash"
+        },
+        {
+          "label": "OpenRouter/DeepSeek V4.1 Flash 1017",
+          "rawId": "openrouter/deepseek/deepseek-v4.1-flash-1017"
+        },
+        {
+          "label": "OpenRouter/Devstral 2",
+          "rawId": "openrouter/mistralai/devstral-2512"
+        },
+        {
+          "label": "OpenRouter/Ember-1",
+          "rawId": "openrouter/fireworks/ember-1"
+        },
+        {
+          "label": "OpenRouter/ERNIE-5.5-Flash-Preview (free)",
+          "rawId": "openrouter/baidu/ernie-5.5-flash-preview:free"
+        },
+        {
+          "label": "OpenRouter/ERNIE-Light-DT-1.0",
+          "rawId": "openrouter/baidu/ernie-light-dt-1.0-intl"
+        },
+        {
+          "label": "OpenRouter/Extract",
+          "rawId": "openrouter/scaledown/extract"
+        },
+        {
+          "label": "OpenRouter/Flint (free)",
+          "rawId": "openrouter/recursive/flint-v1.0:free"
+        },
+        {
+          "label": "OpenRouter/Free Models Router",
+          "rawId": "openrouter/openrouter/free"
+        },
+        {
+          "label": "OpenRouter/Fugu Max",
+          "rawId": "openrouter/sakana/fugu-max"
+        },
+        {
+          "label": "OpenRouter/Fugu Ultra",
+          "rawId": "openrouter/sakana/fugu-ultra"
+        },
+        {
+          "label": "OpenRouter/Fugu Ultra v2",
+          "rawId": "openrouter/sakana/fugu-ultra-v2"
+        },
+        {
+          "label": "OpenRouter/Fusion",
+          "rawId": "openrouter/openrouter/fusion"
+        },
+        {
+          "label": "OpenRouter/Gemini 2.5 Pro Preview 06-05",
+          "rawId": "openrouter/google/gemini-2.5-pro-preview"
+        },
+        {
+          "label": "OpenRouter/Gemini 3 Flash Preview",
+          "rawId": "openrouter/google/gemini-3-flash-preview"
+        },
+        {
+          "label": "OpenRouter/Gemini 3.1 Flash Lite",
+          "rawId": "openrouter/google/gemini-3.1-flash-lite"
+        },
+        {
+          "label": "OpenRouter/Gemini 3.1 Flash Lite Preview",
+          "rawId": "openrouter/google/gemini-3.1-flash-lite-preview"
+        },
+        {
+          "label": "OpenRouter/Gemini 3.1 Pro Preview",
+          "rawId": "openrouter/google/gemini-3.1-pro-preview"
+        },
+        {
+          "label": "OpenRouter/Gemini 3.1 Pro Preview Custom Tools",
+          "rawId": "openrouter/google/gemini-3.1-pro-preview-customtools"
+        },
+        {
+          "label": "OpenRouter/Gemini 3.5 Flash",
+          "rawId": "openrouter/google/gemini-3.5-flash"
+        },
+        {
+          "label": "OpenRouter/Gemini 3.5 Flash Lite",
+          "rawId": "openrouter/google/gemini-3.5-flash-lite"
+        },
+        {
+          "label": "OpenRouter/Gemini 3.6 Flash",
+          "rawId": "openrouter/google/gemini-3.6-flash"
+        },
+        {
+          "label": "OpenRouter/Gemini 3.7 Flash",
+          "rawId": "openrouter/google/gemini-3.7-flash"
+        },
+        {
+          "label": "OpenRouter/Gemini 3.8 Flash",
+          "rawId": "openrouter/google/gemini-3.8-flash"
+        },
+        {
+          "label": "OpenRouter/Gemini 4 Argon",
+          "rawId": "openrouter/google/gemini-4-argon"
+        },
+        {
+          "label": "OpenRouter/Gemini 4 Carbon",
+          "rawId": "openrouter/google/gemini-4-carbon"
+        },
+        {
+          "label": "OpenRouter/Gemini 4 Hydrogen",
+          "rawId": "openrouter/google/gemini-4-hydrogen"
+        },
+        {
+          "label": "OpenRouter/Gemini 4 Neon",
+          "rawId": "openrouter/google/gemini-4-neon"
+        },
+        {
+          "label": "OpenRouter/Gemini Flash Latest",
+          "rawId": "openrouter/~google/gemini-flash-latest"
+        },
+        {
+          "label": "OpenRouter/Gemini Omni 1.1 Flash",
+          "rawId": "openrouter/google/gemini-omni-1.1-flash"
+        },
+        {
+          "label": "OpenRouter/Gemini Omni 1.2 Flash",
+          "rawId": "openrouter/google/gemini-omni-1.2-flash"
+        },
+        {
+          "label": "OpenRouter/Gemini Pro Latest",
+          "rawId": "openrouter/~google/gemini-pro-latest"
+        },
+        {
+          "label": "OpenRouter/Gemma 2 27B",
+          "rawId": "openrouter/google/gemma-2-27b-it"
+        },
+        {
+          "label": "OpenRouter/Gemma 3 12B IT",
+          "rawId": "openrouter/google/gemma-3-12b-it"
+        },
+        {
+          "label": "OpenRouter/Gemma 3 27B IT",
+          "rawId": "openrouter/google/gemma-3-27b-it"
+        },
+        {
+          "label": "OpenRouter/Gemma 3 4B IT",
+          "rawId": "openrouter/google/gemma-3-4b-it"
+        },
+        {
+          "label": "OpenRouter/Gemma 4 26B A4B  (free)",
+          "rawId": "openrouter/google/gemma-4-26b-a4b-it:free"
+        },
+        {
+          "label": "OpenRouter/Gemma 4 26B A4B IT",
+          "rawId": "openrouter/google/gemma-4-26b-a4b-it"
+        },
+        {
+          "label": "OpenRouter/Gemma 4 31B (free)",
+          "rawId": "openrouter/google/gemma-4-31b-it:free"
+        },
+        {
+          "label": "OpenRouter/Gemma 4 31B IT",
+          "rawId": "openrouter/google/gemma-4-31b-it"
+        },
+        {
+          "label": "OpenRouter/Glimpse",
+          "rawId": "openrouter/elorian/glimpse"
+        },
+        {
+          "label": "OpenRouter/GLM 5.3 FlashX",
+          "rawId": "openrouter/z-ai/glm-5.3-flashx"
+        },
+        {
+          "label": "OpenRouter/GLM 5.3 Prime",
+          "rawId": "openrouter/z-ai/glm-5.3-prime"
+        },
+        {
+          "label": "OpenRouter/GLM Flash Latest",
+          "rawId": "openrouter/~z-ai/glm-flash-latest"
+        },
+        {
+          "label": "OpenRouter/GLM Latest",
+          "rawId": "openrouter/~z-ai/glm-latest"
+        },
+        {
+          "label": "OpenRouter/GLM-4.5-Air",
+          "rawId": "openrouter/z-ai/glm-4.5-air"
+        },
+        {
+          "label": "OpenRouter/GLM-4.5V",
+          "rawId": "openrouter/z-ai/glm-4.5v"
+        },
+        {
+          "label": "OpenRouter/GLM-4.6",
+          "rawId": "openrouter/z-ai/glm-4.6"
+        },
+        {
+          "label": "OpenRouter/GLM-4.6V",
+          "rawId": "openrouter/z-ai/glm-4.6v"
+        },
+        {
+          "label": "OpenRouter/GLM-4.7",
+          "rawId": "openrouter/z-ai/glm-4.7"
+        },
+        {
+          "label": "OpenRouter/GLM-4.7-Flash",
+          "rawId": "openrouter/z-ai/glm-4.7-flash"
+        },
+        {
+          "label": "OpenRouter/GLM-5",
+          "rawId": "openrouter/z-ai/glm-5"
+        },
+        {
+          "label": "OpenRouter/GLM-5-Turbo",
+          "rawId": "openrouter/z-ai/glm-5-turbo"
+        },
+        {
+          "label": "OpenRouter/GLM-5.1",
+          "rawId": "openrouter/z-ai/glm-5.1"
+        },
+        {
+          "label": "OpenRouter/GLM-5.2",
+          "rawId": "openrouter/z-ai/glm-5.2"
+        },
+        {
+          "label": "OpenRouter/GLM-5.3",
+          "rawId": "openrouter/z-ai/glm-5.3"
+        },
+        {
+          "label": "OpenRouter/GLM-5.3-Flash",
+          "rawId": "openrouter/z-ai/glm-5.3-flash"
+        },
+        {
+          "label": "OpenRouter/GLM-5.3-FlashX-Legal",
+          "rawId": "openrouter/z-ai/glm-5.3-flashx-legal"
+        },
+        {
+          "label": "OpenRouter/GLM-5V-Turbo",
+          "rawId": "openrouter/z-ai/glm-5v-turbo"
+        },
+        {
+          "label": "OpenRouter/GPT Astra Latest",
+          "rawId": "openrouter/~openai/gpt-astra-latest"
+        },
+        {
+          "label": "OpenRouter/GPT Chat Latest",
+          "rawId": "openrouter/openai/gpt-chat-latest"
+        },
+        {
+          "label": "OpenRouter/GPT Luna Latest",
+          "rawId": "openrouter/~openai/gpt-luna-latest"
+        },
+        {
+          "label": "OpenRouter/GPT Mini Latest",
+          "rawId": "openrouter/~openai/gpt-mini-latest"
+        },
+        {
+          "label": "OpenRouter/GPT OSS 120B",
+          "rawId": "openrouter/openai/gpt-oss-120b"
+        },
+        {
+          "label": "OpenRouter/GPT OSS 20B",
+          "rawId": "openrouter/openai/gpt-oss-20b"
+        },
+        {
+          "label": "OpenRouter/GPT OSS Safeguard 20B",
+          "rawId": "openrouter/openai/gpt-oss-safeguard-20b"
+        },
+        {
+          "label": "OpenRouter/GPT Sol Latest",
+          "rawId": "openrouter/~openai/gpt-sol-latest"
+        },
+        {
+          "label": "OpenRouter/GPT Terra Latest",
+          "rawId": "openrouter/~openai/gpt-terra-latest"
+        },
+        {
+          "label": "OpenRouter/GPT-3.5 Turbo (older v0613)",
+          "rawId": "openrouter/openai/gpt-3.5-turbo-0613"
+        },
+        {
+          "label": "OpenRouter/GPT-3.5 Turbo 16k",
+          "rawId": "openrouter/openai/gpt-3.5-turbo-16k"
+        },
+        {
+          "label": "OpenRouter/GPT-4",
+          "rawId": "openrouter/openai/gpt-4"
+        },
+        {
+          "label": "OpenRouter/GPT-4.1",
+          "rawId": "openrouter/openai/gpt-4.1"
+        },
+        {
+          "label": "OpenRouter/GPT-4.1 mini",
+          "rawId": "openrouter/openai/gpt-4.1-mini"
+        },
+        {
+          "label": "OpenRouter/GPT-4.1 nano",
+          "rawId": "openrouter/openai/gpt-4.1-nano"
+        },
+        {
+          "label": "OpenRouter/GPT-4o",
+          "rawId": "openrouter/openai/gpt-4o"
+        },
+        {
+          "label": "OpenRouter/GPT-4o (2024-05-13)",
+          "rawId": "openrouter/openai/gpt-4o-2024-05-13"
+        },
+        {
+          "label": "OpenRouter/GPT-4o (2024-08-06)",
+          "rawId": "openrouter/openai/gpt-4o-2024-08-06"
+        },
+        {
+          "label": "OpenRouter/GPT-4o (2024-11-20)",
+          "rawId": "openrouter/openai/gpt-4o-2024-11-20"
+        },
+        {
+          "label": "OpenRouter/GPT-4o mini",
+          "rawId": "openrouter/openai/gpt-4o-mini"
+        },
+        {
+          "label": "OpenRouter/GPT-4o-mini (2024-07-18)",
+          "rawId": "openrouter/openai/gpt-4o-mini-2024-07-18"
+        },
+        {
+          "label": "OpenRouter/GPT-5",
+          "rawId": "openrouter/openai/gpt-5"
+        },
+        {
+          "label": "OpenRouter/GPT-5 Image",
+          "rawId": "openrouter/openai/gpt-5-image"
+        },
+        {
+          "label": "OpenRouter/GPT-5 Image Mini",
+          "rawId": "openrouter/openai/gpt-5-image-mini"
+        },
+        {
+          "label": "OpenRouter/GPT-5 Mini",
+          "rawId": "openrouter/openai/gpt-5-mini"
+        },
+        {
+          "label": "OpenRouter/GPT-5 Nano",
+          "rawId": "openrouter/openai/gpt-5-nano"
+        },
+        {
+          "label": "OpenRouter/GPT-5 Pro",
+          "rawId": "openrouter/openai/gpt-5-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-5.1",
+          "rawId": "openrouter/openai/gpt-5.1"
+        },
+        {
+          "label": "OpenRouter/GPT-5.1 Codex",
+          "rawId": "openrouter/openai/gpt-5.1-codex"
+        },
+        {
+          "label": "OpenRouter/GPT-5.1 Codex Max",
+          "rawId": "openrouter/openai/gpt-5.1-codex-max"
+        },
+        {
+          "label": "OpenRouter/GPT-5.1 Codex mini",
+          "rawId": "openrouter/openai/gpt-5.1-codex-mini"
+        },
+        {
+          "label": "OpenRouter/GPT-5.2",
+          "rawId": "openrouter/openai/gpt-5.2"
+        },
+        {
+          "label": "OpenRouter/GPT-5.2 Codex",
+          "rawId": "openrouter/openai/gpt-5.2-codex"
+        },
+        {
+          "label": "OpenRouter/GPT-5.2 Pro",
+          "rawId": "openrouter/openai/gpt-5.2-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-5.3 Codex",
+          "rawId": "openrouter/openai/gpt-5.3-codex"
+        },
+        {
+          "label": "OpenRouter/GPT-5.4",
+          "rawId": "openrouter/openai/gpt-5.4"
+        },
+        {
+          "label": "OpenRouter/GPT-5.4 Image 2",
+          "rawId": "openrouter/openai/gpt-5.4-image-2"
+        },
+        {
+          "label": "OpenRouter/GPT-5.4 mini",
+          "rawId": "openrouter/openai/gpt-5.4-mini"
+        },
+        {
+          "label": "OpenRouter/GPT-5.4 nano",
+          "rawId": "openrouter/openai/gpt-5.4-nano"
+        },
+        {
+          "label": "OpenRouter/GPT-5.4 Pro",
+          "rawId": "openrouter/openai/gpt-5.4-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-5.5",
+          "rawId": "openrouter/openai/gpt-5.5"
+        },
+        {
+          "label": "OpenRouter/GPT-5.5 Pro",
+          "rawId": "openrouter/openai/gpt-5.5-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-5.6 Luna",
+          "rawId": "openrouter/openai/gpt-5.6-luna"
+        },
+        {
+          "label": "OpenRouter/GPT-5.6 Luna Pro",
+          "rawId": "openrouter/openai/gpt-5.6-luna-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-5.6 Sol",
+          "rawId": "openrouter/openai/gpt-5.6-sol"
+        },
+        {
+          "label": "OpenRouter/GPT-5.6 Sol Pro",
+          "rawId": "openrouter/openai/gpt-5.6-sol-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-5.6 Terra",
+          "rawId": "openrouter/openai/gpt-5.6-terra"
+        },
+        {
+          "label": "OpenRouter/GPT-5.6 Terra Pro",
+          "rawId": "openrouter/openai/gpt-5.6-terra-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-6 Astra",
+          "rawId": "openrouter/openai/gpt-6-astra"
+        },
+        {
+          "label": "OpenRouter/GPT-6 Astra Pro",
+          "rawId": "openrouter/openai/gpt-6-astra-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-6 Luna",
+          "rawId": "openrouter/openai/gpt-6-luna"
+        },
+        {
+          "label": "OpenRouter/GPT-6 Luna Pro",
+          "rawId": "openrouter/openai/gpt-6-luna-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-6 Sol",
+          "rawId": "openrouter/openai/gpt-6-sol"
+        },
+        {
+          "label": "OpenRouter/GPT-6 Sol Pro",
+          "rawId": "openrouter/openai/gpt-6-sol-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-6.1 Sol",
+          "rawId": "openrouter/openai/gpt-6.1-sol"
+        },
+        {
+          "label": "OpenRouter/GPT-6.1 Sol Pro",
+          "rawId": "openrouter/openai/gpt-6.1-sol-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-6.1 Terra",
+          "rawId": "openrouter/openai/gpt-6.1-terra"
+        },
+        {
+          "label": "OpenRouter/GPT-6.1 Terra Pro",
+          "rawId": "openrouter/openai/gpt-6.1-terra-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-6.2 Astra",
+          "rawId": "openrouter/openai/gpt-6.2-astra"
+        },
+        {
+          "label": "OpenRouter/GPT-6.2 Astra Pro",
+          "rawId": "openrouter/openai/gpt-6.2-astra-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-6.2 Sol",
+          "rawId": "openrouter/openai/gpt-6.2-sol"
+        },
+        {
+          "label": "OpenRouter/GPT-6.2 Sol Pro",
+          "rawId": "openrouter/openai/gpt-6.2-sol-pro"
+        },
+        {
+          "label": "OpenRouter/GPT-Audio",
+          "rawId": "openrouter/openai/gpt-audio"
+        },
+        {
+          "label": "OpenRouter/GPT-Audio Mini",
+          "rawId": "openrouter/openai/gpt-audio-mini"
+        },
+        {
+          "label": "OpenRouter/Granite 4.2 8B",
+          "rawId": "openrouter/ibm-granite/granite-4.2-8b"
+        },
+        {
+          "label": "OpenRouter/Grok 4.20",
+          "rawId": "openrouter/x-ai/grok-4.20"
+        },
+        {
+          "label": "OpenRouter/Grok 4.20 Multi-Agent",
+          "rawId": "openrouter/x-ai/grok-4.20-multi-agent"
+        },
+        {
+          "label": "OpenRouter/Grok 4.3",
+          "rawId": "openrouter/x-ai/grok-4.3"
+        },
+        {
+          "label": "OpenRouter/Grok 4.5",
+          "rawId": "openrouter/x-ai/grok-4.5"
+        },
+        {
+          "label": "OpenRouter/Grok 4.6",
+          "rawId": "openrouter/x-ai/grok-4.6"
+        },
+        {
+          "label": "OpenRouter/Grok 4.7",
+          "rawId": "openrouter/x-ai/grok-4.7"
+        },
+        {
+          "label": "OpenRouter/Grok Latest",
+          "rawId": "openrouter/~x-ai/grok-latest"
+        },
+        {
+          "label": "OpenRouter/Hermes 4 405B",
+          "rawId": "openrouter/nousresearch/hermes-4-405b"
+        },
+        {
+          "label": "OpenRouter/Hy-MT2-1.8B",
+          "rawId": "openrouter/tencent/hy-mt2-1.8b"
+        },
+        {
+          "label": "OpenRouter/Hy-MT2-30B-A3B",
+          "rawId": "openrouter/tencent/hy-mt2-30b-a3b"
+        },
+        {
+          "label": "OpenRouter/Hy-MT2-7B",
+          "rawId": "openrouter/tencent/hy-mt2-7b"
+        },
+        {
+          "label": "OpenRouter/Hy3",
+          "rawId": "openrouter/tencent/hy3"
+        },
+        {
+          "label": "OpenRouter/Hy4",
+          "rawId": "openrouter/tencent/hy4"
+        },
+        {
+          "label": "OpenRouter/Hy4 flash",
+          "rawId": "openrouter/tencent/hy4-flash"
+        },
+        {
+          "label": "OpenRouter/Hy4 preview",
+          "rawId": "openrouter/tencent/hy4-preview"
+        },
+        {
+          "label": "OpenRouter/Inkling",
+          "rawId": "openrouter/thinkingmachines/inkling"
+        },
+        {
+          "label": "OpenRouter/Inkling 2 Mini",
+          "rawId": "openrouter/thinkingmachines/inkling-2-mini"
+        },
+        {
+          "label": "OpenRouter/Inkling 2 Small",
+          "rawId": "openrouter/thinkingmachines/inkling-2-small"
+        },
+        {
+          "label": "OpenRouter/Inkling Small",
+          "rawId": "openrouter/thinkingmachines/inkling-small"
+        },
+        {
+          "label": "OpenRouter/Kimi K2 Instruct 0905",
+          "rawId": "openrouter/moonshotai/kimi-k2-0905"
+        },
+        {
+          "label": "OpenRouter/Kimi K2.5",
+          "rawId": "openrouter/moonshotai/kimi-k2.5"
+        },
+        {
+          "label": "OpenRouter/Kimi K2.6",
+          "rawId": "openrouter/moonshotai/kimi-k2.6"
+        },
+        {
+          "label": "OpenRouter/Kimi K2.7 Code",
+          "rawId": "openrouter/moonshotai/kimi-k2.7-code"
+        },
+        {
+          "label": "OpenRouter/Kimi K3",
+          "rawId": "openrouter/moonshotai/kimi-k3"
+        },
+        {
+          "label": "OpenRouter/Kimi K3.1 Pro",
+          "rawId": "openrouter/moonshotai/kimi-k3.1-pro"
+        },
+        {
+          "label": "OpenRouter/Kimi Latest",
+          "rawId": "openrouter/~moonshotai/kimi-latest"
+        },
+        {
+          "label": "OpenRouter/LFM2.5-24B-A2B",
+          "rawId": "openrouter/liquid/lfm-2.5-24b-a2b"
+        },
+        {
+          "label": "OpenRouter/LFM3-1.7B",
+          "rawId": "openrouter/liquid/lfm-3-1.7b"
+        },
+        {
+          "label": "OpenRouter/LFM3-1.7B (free)",
+          "rawId": "openrouter/liquid/lfm-3-1.7b:free"
+        },
+        {
+          "label": "OpenRouter/Ling 3.0 Flash",
+          "rawId": "openrouter/inclusionai/ling-3.0-flash"
+        },
+        {
+          "label": "OpenRouter/Ling 3.0 Flash VL",
+          "rawId": "openrouter/inclusionai/ling-3.0-flash-vl"
+        },
+        {
+          "label": "OpenRouter/Ling 3.0 Tiny",
+          "rawId": "openrouter/inclusionai/ling-3.0-tiny"
+        },
+        {
+          "label": "OpenRouter/Ling 3.1 Flash",
+          "rawId": "openrouter/inclusionai/ling-3.1-flash"
+        },
+        {
+          "label": "OpenRouter/Ling 3.2 Flash",
+          "rawId": "openrouter/inclusionai/ling-3.2-flash"
+        },
+        {
+          "label": "OpenRouter/LingSante 3.1 Air VL",
+          "rawId": "openrouter/inclusionai/lingsante-3.1-air-vl"
+        },
+        {
+          "label": "OpenRouter/Llama 3 8B Lunaris",
+          "rawId": "openrouter/sao10k/l3-lunaris-8b"
+        },
+        {
+          "label": "OpenRouter/Llama 3.1 Euryale 70B v2.2",
+          "rawId": "openrouter/sao10k/l3.1-euryale-70b"
+        },
+        {
+          "label": "OpenRouter/Llama 3.2 3B Instruct",
+          "rawId": "openrouter/meta-llama/llama-3.2-3b-instruct"
+        },
+        {
+          "label": "OpenRouter/Llama 4 Maverick",
+          "rawId": "openrouter/meta-llama/llama-4-maverick"
+        },
+        {
+          "label": "OpenRouter/Llama 4 Scout",
+          "rawId": "openrouter/meta-llama/llama-4-scout"
+        },
+        {
+          "label": "OpenRouter/Llama Guard 4 12B",
+          "rawId": "openrouter/meta-llama/llama-guard-4-12b"
+        },
+        {
+          "label": "OpenRouter/Llama-3.1-70B-Instruct",
+          "rawId": "openrouter/meta-llama/llama-3.1-70b-instruct"
+        },
+        {
+          "label": "OpenRouter/Llama-3.1-8B-Instruct",
+          "rawId": "openrouter/meta-llama/llama-3.1-8b-instruct"
+        },
+        {
+          "label": "OpenRouter/Llama-3.3-70B-Instruct",
+          "rawId": "openrouter/meta-llama/llama-3.3-70b-instruct"
+        },
+        {
+          "label": "OpenRouter/Lyria 3 Clip Preview",
+          "rawId": "openrouter/google/lyria-3-clip-preview"
+        },
+        {
+          "label": "OpenRouter/Lyria 3 Pro Preview",
+          "rawId": "openrouter/google/lyria-3-pro-preview"
+        },
+        {
+          "label": "OpenRouter/Magnum v4 72B",
+          "rawId": "openrouter/anthracite-org/magnum-v4-72b"
+        },
+        {
+          "label": "OpenRouter/Mi:dm K 3.0 Pro",
+          "rawId": "openrouter/kt/midm-k-3.0-pro"
+        },
+        {
+          "label": "OpenRouter/MiMo-V2.6-Flash",
+          "rawId": "openrouter/xiaomi/mimo-v2.6-flash"
+        },
+        {
+          "label": "OpenRouter/MiMo-V2.6-Flash-MOPD",
+          "rawId": "openrouter/xiaomi/mimo-v2.6-flash-mopd"
+        },
+        {
+          "label": "OpenRouter/MiMo-V2.6-Pro",
+          "rawId": "openrouter/xiaomi/mimo-v2.6-pro"
+        },
+        {
+          "label": "OpenRouter/MiMo-V2.6-Pro-UltraSpeed",
+          "rawId": "openrouter/xiaomi/mimo-v2.6-pro-ultraspeed"
+        },
+        {
+          "label": "OpenRouter/MiniMax-M2.5",
+          "rawId": "openrouter/minimax/minimax-m2.5"
+        },
+        {
+          "label": "OpenRouter/MiniMax-M2.7",
+          "rawId": "openrouter/minimax/minimax-m2.7"
+        },
+        {
+          "label": "OpenRouter/MiniMax-M3",
+          "rawId": "openrouter/minimax/minimax-m3"
+        },
+        {
+          "label": "OpenRouter/MiniMax-M3.1-Flash",
+          "rawId": "openrouter/minimax/minimax-m3.1-flash"
+        },
+        {
+          "label": "OpenRouter/Ministral 3 14B 2512",
+          "rawId": "openrouter/mistralai/ministral-14b-2512"
+        },
+        {
+          "label": "OpenRouter/Ministral 3 3B 2512",
+          "rawId": "openrouter/mistralai/ministral-3b-2512"
+        },
+        {
+          "label": "OpenRouter/Ministral 3 8B 2512",
+          "rawId": "openrouter/mistralai/ministral-8b-2512"
+        },
+        {
+          "label": "OpenRouter/Mistral Large",
+          "rawId": "openrouter/mistralai/mistral-large"
+        },
+        {
+          "label": "OpenRouter/Mistral Large 2407",
+          "rawId": "openrouter/mistralai/mistral-large-2407"
+        },
+        {
+          "label": "OpenRouter/Mistral Large 3",
+          "rawId": "openrouter/mistralai/mistral-large-2512"
+        },
+        {
+          "label": "OpenRouter/Mistral Large 4",
+          "rawId": "openrouter/mistralai/mistral-large-4-0"
+        },
+        {
+          "label": "OpenRouter/Mistral Medium 3.5",
+          "rawId": "openrouter/mistralai/mistral-medium-3-5"
+        },
+        {
+          "label": "OpenRouter/Mistral Nemo",
+          "rawId": "openrouter/mistralai/mistral-nemo"
+        },
+        {
+          "label": "OpenRouter/Mistral Small 3",
+          "rawId": "openrouter/mistralai/mistral-small-24b-instruct-2501"
+        },
+        {
+          "label": "OpenRouter/Mistral Small 3.1 24B",
+          "rawId": "openrouter/mistralai/mistral-small-3.1-24b-instruct"
+        },
+        {
+          "label": "OpenRouter/Mistral Small 3.2 24B",
+          "rawId": "openrouter/mistralai/mistral-small-3.2-24b-instruct"
+        },
+        {
+          "label": "OpenRouter/Mistral Small 4",
+          "rawId": "openrouter/mistralai/mistral-small-2603"
+        },
+        {
+          "label": "OpenRouter/Mixtral 8x22B Instruct",
+          "rawId": "openrouter/mistralai/mixtral-8x22b-instruct"
+        },
+        {
+          "label": "OpenRouter/Moondream 3 Preview",
+          "rawId": "openrouter/moondream/moondream3-preview"
+        },
+        {
+          "label": "OpenRouter/Moondream 3.1",
+          "rawId": "openrouter/moondream/moondream3.1-9b-a2b"
+        },
+        {
+          "label": "OpenRouter/Morph V3 Fast",
+          "rawId": "openrouter/morph/morph-v3-fast"
+        },
+        {
+          "label": "OpenRouter/Morph V3 Large",
+          "rawId": "openrouter/morph/morph-v3-large"
+        },
+        {
+          "label": "OpenRouter/Motif 3",
+          "rawId": "openrouter/motif-technologies/motif-3"
+        },
+        {
+          "label": "OpenRouter/Muse Ember",
+          "rawId": "openrouter/meta/muse-ember"
+        },
+        {
+          "label": "OpenRouter/Muse Glimmer 30B",
+          "rawId": "openrouter/meta/muse-glimmer-30b"
+        },
+        {
+          "label": "OpenRouter/Muse Spark 1.1",
+          "rawId": "openrouter/meta/muse-spark-1.1"
+        },
+        {
+          "label": "OpenRouter/Muse Spark 1.2",
+          "rawId": "openrouter/meta/muse-spark-1.2"
+        },
+        {
+          "label": "OpenRouter/Muse Spark 1.2 Contributor",
+          "rawId": "openrouter/meta/muse-spark-1.2-contributor"
+        },
+        {
+          "label": "OpenRouter/Muse Spark 1.3",
+          "rawId": "openrouter/meta/muse-spark-1.3"
+        },
+        {
+          "label": "OpenRouter/Muse Spark 1.3 Contributor",
+          "rawId": "openrouter/meta/muse-spark-1.3-contributor"
+        },
+        {
+          "label": "OpenRouter/Muse Spark Open",
+          "rawId": "openrouter/meta/muse-spark-open"
+        },
+        {
+          "label": "OpenRouter/Muse Wonder",
+          "rawId": "openrouter/meta/muse-wonder"
+        },
+        {
+          "label": "OpenRouter/MythoMax L2 13B",
+          "rawId": "openrouter/gryphe/mythomax-l2-13b"
+        },
+        {
+          "label": "OpenRouter/Nano Banana",
+          "rawId": "openrouter/google/gemini-2.5-flash-image"
+        },
+        {
+          "label": "OpenRouter/Nano Banana 2",
+          "rawId": "openrouter/google/gemini-3.1-flash-image"
+        },
+        {
+          "label": "OpenRouter/Nano Banana 2 Lite",
+          "rawId": "openrouter/google/gemini-3.1-flash-lite-image"
+        },
+        {
+          "label": "OpenRouter/Nano Banana 2 Preview",
+          "rawId": "openrouter/google/gemini-3.1-flash-image-preview"
+        },
+        {
+          "label": "OpenRouter/Nano Banana 2.1",
+          "rawId": "openrouter/google/gemini-nano-banana-2.1"
+        },
+        {
+          "label": "OpenRouter/Nano Banana Pro",
+          "rawId": "openrouter/google/gemini-3-pro-image"
+        },
+        {
+          "label": "OpenRouter/Nano Banana Pro Preview",
+          "rawId": "openrouter/google/gemini-3-pro-image-preview"
+        },
+        {
+          "label": "OpenRouter/Nemotron 3 Nano 30B A3B",
+          "rawId": "openrouter/nvidia/nemotron-3-nano-30b-a3b"
+        },
+        {
+          "label": "OpenRouter/Nemotron 3 Nano Omni (free)",
+          "rawId": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+        },
+        {
+          "label": "OpenRouter/Nemotron 3 Super 120B A12B",
+          "rawId": "openrouter/nvidia/nemotron-3-super-120b-a12b"
+        },
+        {
+          "label": "OpenRouter/Nemotron 3 Ultra (free)",
+          "rawId": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"
+        },
+        {
+          "label": "OpenRouter/Nemotron 3 Ultra 550B A55B",
+          "rawId": "openrouter/nvidia/nemotron-3-ultra-550b-a55b"
+        },
+        {
+          "label": "OpenRouter/Nemotron 3.5 Lightning (free)",
+          "rawId": "openrouter/nvidia/nemotron-3.5-lightning:free"
+        },
+        {
+          "label": "OpenRouter/Nemotron 3.5 Lightning 30B A3B",
+          "rawId": "openrouter/nvidia/nemotron-3.5-lightning"
+        },
+        {
+          "label": "OpenRouter/Nemotron 3.5 Super VL",
+          "rawId": "openrouter/nvidia/nemotron-3.5-super-vl"
+        },
+        {
+          "label": "OpenRouter/Nemotron 3.5 Super VL (free)",
+          "rawId": "openrouter/nvidia/nemotron-3.5-super-vl:free"
+        },
+        {
+          "label": "OpenRouter/Nex-N2.5-Mini",
+          "rawId": "openrouter/nex-agi/nex-n2.5-mini"
+        },
+        {
+          "label": "OpenRouter/Nex-N2.5-Pro",
+          "rawId": "openrouter/nex-agi/nex-n2.5-pro"
+        },
+        {
+          "label": "OpenRouter/Nex-N2.6",
+          "rawId": "openrouter/nex-agi/nex-n2.6"
+        },
+        {
+          "label": "OpenRouter/Nova 2 Lite",
+          "rawId": "openrouter/amazon/nova-2-lite-v1"
+        },
+        {
+          "label": "OpenRouter/Nova Lite 1.0",
+          "rawId": "openrouter/amazon/nova-lite-v1"
+        },
+        {
+          "label": "OpenRouter/Nova Micro 1.0",
+          "rawId": "openrouter/amazon/nova-micro-v1"
+        },
+        {
+          "label": "OpenRouter/Nova Pro 1.0",
+          "rawId": "openrouter/amazon/nova-pro-v1"
+        },
+        {
+          "label": "OpenRouter/o3",
+          "rawId": "openrouter/openai/o3"
+        },
+        {
+          "label": "OpenRouter/o3-pro",
+          "rawId": "openrouter/openai/o3-pro"
+        },
+        {
+          "label": "OpenRouter/Palmyra X5",
+          "rawId": "openrouter/writer/palmyra-x5"
+        },
+        {
+          "label": "OpenRouter/Pareto Code Router",
+          "rawId": "openrouter/openrouter/pareto-code"
+        },
+        {
+          "label": "OpenRouter/Particle-1",
+          "rawId": "openrouter/particle-ai/particle-1"
+        },
+        {
+          "label": "OpenRouter/Particle-1 (free)",
+          "rawId": "openrouter/particle-ai/particle-1:free"
+        },
+        {
+          "label": "OpenRouter/Perceptron Mk1",
+          "rawId": "openrouter/perceptron/perceptron-mk1"
+        },
+        {
+          "label": "OpenRouter/Perceptron Mk1.5",
+          "rawId": "openrouter/perceptron/perceptron-mk1.5"
+        },
+        {
+          "label": "OpenRouter/Phi 4",
+          "rawId": "openrouter/microsoft/phi-4"
+        },
+        {
+          "label": "OpenRouter/Pixtral Large (25.02)",
+          "rawId": "openrouter/mistralai/pixtral-large-2502"
+        },
+        {
+          "label": "OpenRouter/Qwen 3.8 Max Prime",
+          "rawId": "openrouter/qwen/qwen3.8-max-prime"
+        },
+        {
+          "label": "OpenRouter/Qwen Plus",
+          "rawId": "openrouter/qwen/qwen-plus"
+        },
+        {
+          "label": "OpenRouter/Qwen2.5 72B Instruct",
+          "rawId": "openrouter/qwen/qwen-2.5-72b-instruct"
+        },
+        {
+          "label": "OpenRouter/Qwen2.5-Coder-32B-Instruct",
+          "rawId": "openrouter/qwen/qwen-2.5-coder-32b-instruct"
+        },
+        {
+          "label": "OpenRouter/Qwen2.5-VL 72B Instruct",
+          "rawId": "openrouter/qwen/qwen2.5-vl-72b-instruct"
+        },
+        {
+          "label": "OpenRouter/Qwen3 14B",
+          "rawId": "openrouter/qwen/qwen3-14b"
+        },
+        {
+          "label": "OpenRouter/Qwen3 235B A22B Instruct 2507",
+          "rawId": "openrouter/qwen/qwen3-235b-a22b-2507"
+        },
+        {
+          "label": "OpenRouter/Qwen3 30B A3B",
+          "rawId": "openrouter/qwen/qwen3-30b-a3b"
+        },
+        {
+          "label": "OpenRouter/Qwen3 30B-A3B Instruct 2507",
+          "rawId": "openrouter/qwen/qwen3-30b-a3b-instruct-2507"
+        },
+        {
+          "label": "OpenRouter/Qwen3 32B",
+          "rawId": "openrouter/qwen/qwen3-32b"
+        },
+        {
+          "label": "OpenRouter/Qwen3 Coder 480B A35B",
+          "rawId": "openrouter/qwen/qwen3-coder"
+        },
+        {
+          "label": "OpenRouter/Qwen3 Coder Flash",
+          "rawId": "openrouter/qwen/qwen3-coder-flash"
+        },
+        {
+          "label": "OpenRouter/Qwen3 Coder Next",
+          "rawId": "openrouter/qwen/qwen3-coder-next"
+        },
+        {
+          "label": "OpenRouter/Qwen3 VL 235B A22B Instruct",
+          "rawId": "openrouter/qwen/qwen3-vl-235b-a22b-instruct"
+        },
+        {
+          "label": "OpenRouter/Qwen3 VL 30B A3B Instruct",
+          "rawId": "openrouter/qwen/qwen3-vl-30b-a3b-instruct"
+        },
+        {
+          "label": "OpenRouter/Qwen3 VL 8B Instruct",
+          "rawId": "openrouter/qwen/qwen3-vl-8b-instruct"
+        },
+        {
+          "label": "OpenRouter/Qwen3-Coder 30B-A3B Instruct",
+          "rawId": "openrouter/qwen/qwen3-coder-30b-a3b-instruct"
+        },
+        {
+          "label": "OpenRouter/Qwen3-Next 80B-A3B Instruct",
+          "rawId": "openrouter/qwen/qwen3-next-80b-a3b-instruct"
+        },
+        {
+          "label": "OpenRouter/Qwen3.5 122B-A10B",
+          "rawId": "openrouter/qwen/qwen3.5-122b-a10b"
+        },
+        {
+          "label": "OpenRouter/Qwen3.5 27B",
+          "rawId": "openrouter/qwen/qwen3.5-27b"
+        },
+        {
+          "label": "OpenRouter/Qwen3.5 35B-A3B",
+          "rawId": "openrouter/qwen/qwen3.5-35b-a3b"
+        },
+        {
+          "label": "OpenRouter/Qwen3.5 397B-A17B",
+          "rawId": "openrouter/qwen/qwen3.5-397b-a17b"
+        },
+        {
+          "label": "OpenRouter/Qwen3.5 Plus 2026-02-15",
+          "rawId": "openrouter/qwen/qwen3.5-plus-02-15"
+        },
+        {
+          "label": "OpenRouter/Qwen3.5 Plus 2026-04-20",
+          "rawId": "openrouter/qwen/qwen3.5-plus-20260420"
+        },
+        {
+          "label": "OpenRouter/Qwen3.5-Flash",
+          "rawId": "openrouter/qwen/qwen3.5-flash-02-23"
+        },
+        {
+          "label": "OpenRouter/Qwen3.6 27B",
+          "rawId": "openrouter/qwen/qwen3.6-27b"
+        },
+        {
+          "label": "OpenRouter/Qwen3.6 35B-A3B",
+          "rawId": "openrouter/qwen/qwen3.6-35b-a3b"
+        },
+        {
+          "label": "OpenRouter/Qwen3.6 Flash",
+          "rawId": "openrouter/qwen/qwen3.6-flash"
+        },
+        {
+          "label": "OpenRouter/Qwen3.6 Plus",
+          "rawId": "openrouter/qwen/qwen3.6-plus"
+        },
+        {
+          "label": "OpenRouter/Qwen3.7 Flash",
+          "rawId": "openrouter/qwen/qwen3.7-flash"
+        },
+        {
+          "label": "OpenRouter/Qwen3.7 Max",
+          "rawId": "openrouter/qwen/qwen3.7-max"
+        },
+        {
+          "label": "OpenRouter/Qwen3.7 Plus",
+          "rawId": "openrouter/qwen/qwen3.7-plus"
+        },
+        {
+          "label": "OpenRouter/Qwen3.8 2.4T A95B",
+          "rawId": "openrouter/qwen/qwen3.8-2.4t-a95b"
+        },
+        {
+          "label": "OpenRouter/Qwen3.8 27B",
+          "rawId": "openrouter/qwen/qwen3.8-27b"
+        },
+        {
+          "label": "OpenRouter/Qwen3.8 Flash",
+          "rawId": "openrouter/qwen/qwen3.8-flash"
+        },
+        {
+          "label": "OpenRouter/Qwen3.8 Max 0902",
+          "rawId": "openrouter/qwen/qwen3.8-max-0902"
+        },
+        {
+          "label": "OpenRouter/Qwen3.8 Omni Flash",
+          "rawId": "openrouter/qwen/qwen3.8-omni-flash"
+        },
+        {
+          "label": "OpenRouter/Qwen4 Max",
+          "rawId": "openrouter/qwen/qwen4-max"
+        },
+        {
+          "label": "OpenRouter/Reka Edge",
+          "rawId": "openrouter/rekaai/reka-edge"
+        },
+        {
+          "label": "OpenRouter/Reka Flash 3",
+          "rawId": "openrouter/rekaai/reka-flash-3"
+        },
+        {
+          "label": "OpenRouter/Relace Apply 3",
+          "rawId": "openrouter/relace/relace-apply-3"
+        },
+        {
+          "label": "OpenRouter/Relace Search",
+          "rawId": "openrouter/relace/relace-search"
+        },
+        {
+          "label": "OpenRouter/ReMM SLERP 13B",
+          "rawId": "openrouter/undi95/remm-slerp-l2-13b"
+        },
+        {
+          "label": "OpenRouter/Ripple 65B Preview",
+          "rawId": "openrouter/ricursiveai/ripple-65b-preview"
+        },
+        {
+          "label": "OpenRouter/Saba",
+          "rawId": "openrouter/mistralai/mistral-saba"
+        },
+        {
+          "label": "OpenRouter/Sakana Namazu",
+          "rawId": "openrouter/sakana/sakana-namazu"
+        },
+        {
+          "label": "OpenRouter/Schematron V2 Small",
+          "rawId": "openrouter/inference-net/schematron-v2-small"
+        },
+        {
+          "label": "OpenRouter/Schematron V2 Turbo",
+          "rawId": "openrouter/inference-net/schematron-v2-turbo"
+        },
+        {
+          "label": "OpenRouter/Seed 2.0 Lite",
+          "rawId": "openrouter/bytedance-seed/seed-2.0-lite"
+        },
+        {
+          "label": "OpenRouter/Seed 2.0 Mini",
+          "rawId": "openrouter/bytedance-seed/seed-2.0-mini"
+        },
+        {
+          "label": "OpenRouter/Seed 2.1 Turbo",
+          "rawId": "openrouter/bytedance-seed/seed-2-1-turbo"
+        },
+        {
+          "label": "OpenRouter/Skyfall 36B V2",
+          "rawId": "openrouter/thedrummer/skyfall-36b-v2"
+        },
+        {
+          "label": "OpenRouter/Solar Mini 4",
+          "rawId": "openrouter/upstage/solar-mini4"
+        },
+        {
+          "label": "OpenRouter/Solar Mini 4.5 (Preview)",
+          "rawId": "openrouter/upstage/solar-mini-4-5"
+        },
+        {
+          "label": "OpenRouter/Solar Pro 4",
+          "rawId": "openrouter/upstage/solar-pro4"
+        },
+        {
+          "label": "OpenRouter/Solar Pro 4 Contributor",
+          "rawId": "openrouter/upstage/solar-pro-4-contributor"
+        },
+        {
+          "label": "OpenRouter/Sonar",
+          "rawId": "openrouter/perplexity/sonar"
+        },
+        {
+          "label": "OpenRouter/Sonar Deep Research",
+          "rawId": "openrouter/perplexity/sonar-deep-research"
+        },
+        {
+          "label": "OpenRouter/Sonar Pro",
+          "rawId": "openrouter/perplexity/sonar-pro"
+        },
+        {
+          "label": "OpenRouter/Sonar Pro Search",
+          "rawId": "openrouter/perplexity/sonar-pro-search"
+        },
+        {
+          "label": "OpenRouter/Sonar Reasoning Pro",
+          "rawId": "openrouter/perplexity/sonar-reasoning-pro"
+        },
+        {
+          "label": "OpenRouter/Step 3.7 Flash",
+          "rawId": "openrouter/stepfun/step-3.7-flash"
+        },
+        {
+          "label": "OpenRouter/Step 5 Preview",
+          "rawId": "openrouter/stepfun/step-5-preview"
+        },
+        {
+          "label": "OpenRouter/Summarize",
+          "rawId": "openrouter/scaledown/summarize"
+        },
+        {
+          "label": "OpenRouter/Ternary Bonsai 2 27B",
+          "rawId": "openrouter/prism-ml/ternary-bonsai-2-27b"
+        },
+        {
+          "label": "OpenRouter/Ternary Bonsai 2 9B",
+          "rawId": "openrouter/prism-ml/ternary-bonsai-2-9b"
+        },
+        {
+          "label": "OpenRouter/UI-TARS 7B",
+          "rawId": "openrouter/bytedance/ui-tars-1.5-7b"
+        },
+        {
+          "label": "OpenRouter/Uncensored",
+          "rawId": "openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition"
+        },
+        {
+          "label": "OpenRouter/UnslopNemo 12B",
+          "rawId": "openrouter/thedrummer/unslopnemo-12b"
+        },
+        {
+          "label": "OpenRouter/Voxtral Small 24B 2507",
+          "rawId": "openrouter/mistralai/voxtral-small-24b-2507"
+        },
+        {
+          "label": "OpenRouter/Weaver (alpha)",
+          "rawId": "openrouter/mancer/weaver"
+        },
+        {
+          "label": "GitHub Copilot/Claude Haiku 4.5 (latest)",
+          "rawId": "github-copilot/claude-haiku-4.5"
+        },
+        {
+          "label": "GitHub Copilot/Claude Haiku 5.5",
+          "rawId": "github-copilot/claude-haiku-5.5"
+        },
+        {
+          "label": "GitHub Copilot/Claude Sonnet 5",
+          "rawId": "github-copilot/claude-sonnet-5"
+        },
+        {
+          "label": "GitHub Copilot/Claude Sonnet 5.5",
+          "rawId": "github-copilot/claude-sonnet-5.5"
+        },
+        {
+          "label": "GitHub Copilot/Gemini 3.8 Flash",
+          "rawId": "github-copilot/gemini-3.8-flash"
+        },
+        {
+          "label": "GitHub Copilot/Gemini 4 Hydrogen",
+          "rawId": "github-copilot/gemini-4-hydrogen"
+        },
+        {
+          "label": "GitHub Copilot/GPT-5.3 Codex",
+          "rawId": "github-copilot/gpt-5.3-codex"
+        },
+        {
+          "label": "GitHub Copilot/GPT-5.6 Luna",
+          "rawId": "github-copilot/gpt-5.6-luna"
+        },
+        {
+          "label": "GitHub Copilot/GPT-6 Luna",
+          "rawId": "github-copilot/gpt-6-luna"
+        },
+        {
+          "label": "GitHub Copilot/GPT-6.1 Terra",
+          "rawId": "github-copilot/gpt-6.1-terra"
+        },
+        {
+          "label": "GitHub Copilot/Grok 4.6",
+          "rawId": "github-copilot/grok-4.6"
+        },
+        {
+          "label": "GitHub Copilot/Grok 4.7",
+          "rawId": "github-copilot/grok-4.7"
+        },
+        {
+          "label": "GitHub Copilot/Kimi K3",
+          "rawId": "github-copilot/kimi-k3"
+        },
+        {
+          "label": "GitHub Copilot/MAI Code 2",
+          "rawId": "github-copilot/mai-code-2"
+        },
+        {
+          "label": "GitHub Copilot/MAI Code 2 Flash",
+          "rawId": "github-copilot/mai-code-2-flash"
+        },
+        {
+          "label": "GitHub Copilot/MAI-Code-1.1-Flash",
+          "rawId": "github-copilot/mai-code-1.1-flash"
+        },
+        {
+          "label": "OpenCode/Beam Free",
+          "rawId": "opencode/beam-free"
+        },
+        {
+          "label": "OpenCode/Big Pickle",
+          "rawId": "opencode/big-pickle"
+        },
+        {
+          "label": "OpenCode/DeepSeek V4.1 Flash Free",
+          "rawId": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "label": "OpenCode/Flint 40B Free",
+          "rawId": "opencode/flint-40b-free"
+        },
+        {
+          "label": "OpenCode/Hy4 flash Free",
+          "rawId": "opencode/hy4-flash-free"
+        },
+        {
+          "label": "OpenCode/Iceman Free",
+          "rawId": "opencode/iceman-free"
+        },
+        {
+          "label": "OpenCode/MiMo-V2.6-Flash Free",
+          "rawId": "opencode/mimo-v2.6-flash-free"
+        },
+        {
+          "label": "OpenCode/Nemotron 3.5 Lightning Free",
+          "rawId": "opencode/nemotron-3.5-lightning-free"
+        },
+        {
+          "label": "OpenCode/Nemotron 3.5 Super VL Free",
+          "rawId": "opencode/nemotron-3.5-super-vl-free"
+        },
+        {
+          "label": "OpenCode/Seaglass Alpha Free",
+          "rawId": "opencode/seaglass-alpha-free"
+        },
+        {
+          "label": "OpenCode/Tidepool Alpha Free",
+          "rawId": "opencode/tidepool-alpha-free"
+        }
+      ],
       "enabled": false,
       "environmentHash": "",
       "environmentVariables": "OPENCODE_ENABLE_EXA=1",
       "modelAliases": {},
       "preferredThinkingByModel": {},
-      "selectedMode": "",
+      "selectedMode": "claudian-execution-passive",
       "thinkingOptionsByModel": {},
       "visibleModels": []
     },
