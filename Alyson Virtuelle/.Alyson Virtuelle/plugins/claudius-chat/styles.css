@@ -1,0 +1,877 @@
+/* Claudius Chat sidebar */
+
+/* Utility: hide an element via a class instead of a hardcoded inline style.
+   The doubled class raises specificity above any single-class `display` rule on
+   the hidden element (e.g. inline-flex) without forcing precedence. */
+.occ-hidden.occ-hidden {
+	display: none;
+}
+
+/* Invalid text input (e.g. an out-of-range reconnect delay): flag via a class
+   rather than setting `style.borderColor` in JS. */
+.setting-item-control input.occ-input-invalid,
+.setting-item-control input.occ-input-invalid:hover,
+.setting-item-control input.occ-input-invalid:focus,
+.setting-item-control input.occ-input-invalid:active {
+	border-color: var(--text-error);
+}
+
+/* Full-width modal text input (Rename session). */
+.occ-modal-input {
+	width: 100%;
+}
+
+.occ-chat {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	min-height: 0;
+	gap: 8px;
+}
+
+/* On-screen keyboard (mobile): flex-grow stops distributing space, so lay the
+   composer + messages out explicitly. `.occ-kb-open` + the inset CSS vars are set
+   from the native keyboard event (see chat-view setKeyboardInset). The view is
+   sized to end at the keyboard top; the composer pins to that bottom and the
+   messages become a definite, scrollable band above it. */
+/* The `flex: none` below defeats the flex-grow stretch / min-content floor. It must
+   outrank Obsidian's own view rules (the former inline style did), so the selector is
+   anchored on the leaf's `data-type` instead of forcing precedence. That attribute is
+   the view type, pinned by tests/identity.test.ts. */
+.workspace-leaf-content[data-type="claudius-chat-view"] .occ-chat.occ-kb-open {
+	position: relative;
+	flex: none;
+}
+.occ-chat.occ-kb-open .occ-messages-wrap {
+	position: absolute;
+	left: 12px;
+	right: 12px;
+	top: var(--occ-msg-top, 56px);
+	bottom: var(--occ-msg-bottom, 64px);
+}
+.occ-chat.occ-kb-open .occ-input-row {
+	position: absolute;
+	left: 12px;
+	right: 12px;
+	bottom: 16px;
+}
+
+/* iPad keyboard layout (see chat-view setKeyboardInsetTablet). iPad WebKit won't
+   shrink contentEl, so we anchor by `top` (computed from the keyboard top) instead
+   of `bottom`, and clip the dead area that hangs behind the keyboard. */
+.occ-chat.occ-kb-tablet {
+	position: relative;
+	overflow: hidden;
+}
+.occ-chat.occ-kb-tablet .occ-messages-wrap {
+	position: absolute;
+	left: 12px;
+	right: 12px;
+	top: var(--occ-msg-top, 56px);
+	height: var(--occ-band-height, 200px);
+}
+.occ-chat.occ-kb-tablet .occ-input-row {
+	position: absolute;
+	left: 12px;
+	right: 12px;
+	top: var(--occ-composer-top, 300px);
+}
+
+/* iPhone main-area leaf only: Obsidian's bottom mobile navbar (~52px, measured) floats
+   over it and hides the composer. Reserve room for it (plus the home-indicator safe area)
+   so the composer sits above it. NOT applied to a sidebar leaf (it has its own bottom
+   toolbar — `occ-phone-main` is only set for a main-area leaf, see updateLeafLocationClass)
+   and NOT when the keyboard is open (those layouts position the composer absolutely and
+   the navbar is hidden behind the keyboard). */
+.occ-chat.occ-phone-main:not(.occ-kb-open):not(.occ-kb-tablet) {
+	padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 48px);
+}
+
+/* Single-row toolbar that never wraps to a second line on mobile. */
+.occ-toolbar {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	flex-wrap: nowrap;
+	overflow: hidden;
+	padding: 4px 0;
+	border-bottom: 1px solid var(--background-modifier-border);
+	/* Don't let the toolbar collapse vertically. `overflow:hidden` (above, for
+	   horizontal clipping) sets this flex item's auto min-size to 0, so on the iPad
+	   keyboard-open relayout it was shrinking to ~9px and clipping the icons. Pin it. */
+	flex: 0 0 auto;
+}
+
+/* Keep toolbar icons square: the inline-flex svg child must be told not to shrink and
+   given a fixed square size, or it can lay out non-square. (The icons looking "squished"
+   on the iPad keyboard was actually the whole toolbar collapsing — see flex:0 0 auto
+   above — not the icons themselves.) */
+.workspace-leaf-content[data-type="claudius-chat-view"] .occ-toolbar svg,
+.workspace-leaf-content[data-type="claudius-chat-view"] .occ-toolbar .svg-icon {
+	flex: 0 0 auto;
+	width: 18px;
+	height: 18px;
+	min-width: 18px;
+}
+
+.occ-tool-btn {
+	flex: 0 0 auto;
+	display: inline-flex;
+	align-items: center;
+	padding: 4px 6px;
+}
+
+/* Model picker: compact button that opens a menu; label truncates if needed. */
+.occ-model-btn {
+	flex: 0 1 auto;
+	min-width: 0;
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	padding: 4px 8px;
+}
+
+.occ-model-label {
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.occ-model-caret {
+	flex: 0 0 auto;
+	display: inline-flex;
+	opacity: 0.7;
+}
+
+/* Status icons, pinned to the right so their position never shifts. */
+.occ-status {
+	flex: 0 0 auto;
+	margin-left: auto;
+	display: flex;
+	align-items: center;
+	gap: 2px;
+}
+
+.occ-status-icon {
+	display: inline-flex;
+	align-items: center;
+	padding: 4px;
+	cursor: pointer;
+}
+
+.occ-conn-connected {
+	color: var(--text-success);
+}
+.occ-conn-connecting {
+	color: var(--text-muted);
+}
+.occ-conn-disconnected {
+	color: var(--text-error);
+}
+.occ-act-idle {
+	color: var(--text-muted);
+}
+.occ-act-working {
+	color: var(--text-accent);
+}
+.occ-act-awaiting {
+	color: var(--text-warning, var(--text-error));
+}
+.occ-act-readonly {
+	color: var(--text-warning, var(--color-orange, #d9892f));
+}
+
+.occ-legend-conn {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+@keyframes occ-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+.occ-conn-connecting svg,
+.occ-act-working svg {
+	animation: occ-spin 1.2s linear infinite;
+}
+
+.occ-legend-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 8px 0;
+}
+.occ-legend-row .occ-status-icon {
+	padding: 0;
+	cursor: default;
+}
+
+.occ-messages-wrap {
+	position: relative;
+	flex: 1;
+	min-height: 0;
+	display: flex;
+}
+
+.occ-scroll-pill {
+	position: absolute;
+	left: 50%;
+	bottom: 10px;
+	transform: translateX(-50%);
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 4px 12px;
+	border-radius: 14px;
+	background-color: var(--interactive-accent);
+	color: var(--text-on-accent);
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+	cursor: pointer;
+	font-size: 0.8em;
+	z-index: 5;
+}
+
+.occ-messages-inner {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 4px;
+}
+
+.occ-messages {
+	flex: 1;
+	overflow-y: auto;
+}
+
+.occ-load-older {
+	align-self: center;
+	margin: 2px auto 6px;
+	font-size: 0.8em;
+	opacity: 0.85;
+}
+
+.occ-bubble {
+	border-radius: 8px;
+	padding: 8px 10px;
+	max-width: 100%;
+	white-space: normal;
+	word-break: break-word;
+}
+
+.occ-bubble.occ-user {
+	background-color: var(--background-modifier-hover);
+	align-self: flex-end;
+}
+
+.occ-bubble.occ-assistant {
+	background-color: var(--background-secondary);
+	align-self: flex-start;
+}
+
+.occ-bubble.occ-error {
+	align-self: center;
+	max-width: 90%;
+	text-align: center;
+	font-size: 0.9em;
+	color: var(--text-error);
+	background-color: var(--background-secondary);
+	border: 1px solid var(--text-error);
+	cursor: pointer;
+}
+
+.occ-bubble.occ-error:hover,
+.occ-bubble.occ-error:focus-visible {
+	background-color: var(--background-modifier-hover);
+}
+
+.occ-error-retry {
+	margin-top: 4px;
+	font-size: 0.85em;
+	opacity: 0.75;
+	text-decoration: underline;
+}
+
+/* Obsidian's app shell suppresses text selection on custom views; opt message
+   text back in so it can be long-pressed / drag-selected and copied. */
+.occ-bubble-content,
+.occ-bubble.occ-user > div {
+	user-select: text;
+	-webkit-user-select: text;
+}
+
+/* Per-message kebab (always faintly visible so it's tappable on touch). */
+.occ-bubble,
+.occ-thinking,
+.occ-tool {
+	position: relative;
+}
+.occ-bubble-content {
+	padding-right: 22px;
+}
+.occ-msg-actions {
+	position: absolute;
+	top: 4px;
+	right: 4px;
+	padding: 2px 4px;
+	border-radius: 4px;
+	background-color: var(--background-primary);
+	opacity: 0.4;
+	cursor: pointer;
+	line-height: 1;
+}
+.occ-msg-actions:hover,
+.occ-msg-actions:active {
+	opacity: 0.95;
+}
+.occ-tool > .occ-msg-actions {
+	background-color: transparent;
+}
+
+/* Deep-link target: a brief flash when scrolled to. */
+.occ-msg-highlight {
+	animation: occ-msg-flash 2.2s ease-out;
+	border-radius: 6px;
+}
+@keyframes occ-msg-flash {
+	0%,
+	40% {
+		box-shadow: 0 0 0 2px var(--interactive-accent);
+		background-color: var(--text-selection);
+	}
+	100% {
+		box-shadow: 0 0 0 2px transparent;
+		background-color: transparent;
+	}
+}
+
+.occ-thinking {
+	font-style: italic;
+	color: var(--text-muted);
+	font-size: 0.9em;
+	background-color: var(--background-primary-alt);
+	border-left: 3px solid var(--text-faint);
+	padding: 4px 8px;
+	border-radius: 4px;
+}
+.occ-thinking-text {
+	white-space: pre-wrap;
+}
+
+.occ-tool {
+	font-family: var(--font-monospace);
+	font-size: 0.85em;
+	background-color: var(--background-primary-alt);
+	border-left: 3px solid var(--text-accent);
+	padding: 4px 8px;
+	border-radius: 4px;
+}
+
+.occ-tool.occ-tool-error {
+	border-left-color: var(--text-error);
+}
+
+.occ-tool-header,
+.occ-thinking-header {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	cursor: pointer;
+}
+.occ-tool-chevron,
+.occ-thinking-chevron {
+	flex: 0 0 auto;
+	display: inline-flex;
+	opacity: 0.7;
+}
+.occ-tool-name {
+	flex: 0 0 auto;
+	font-weight: var(--font-semibold, 600);
+}
+.occ-thinking-label {
+	flex: 0 0 auto;
+}
+.occ-tool-preview,
+.occ-thinking-preview {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	color: var(--text-muted);
+	font-size: 0.9em;
+}
+.occ-tool-badge {
+	flex: 0 0 auto;
+	color: var(--text-error);
+	font-size: 0.85em;
+}
+.occ-tool-body,
+.occ-thinking-body {
+	margin-top: 6px;
+}
+.occ-tool-body .occ-tool-input {
+	color: var(--text-muted);
+}
+
+/* Collapsed row for a run of consecutive tool/thinking items (see groupActivity in
+   view-model.ts) — keeps long tool-call chains from flooding the transcript. Deliberately
+   understated (small text, tight padding, faint) so it reads as a status line, not a
+   message; expanded, its body holds normal .occ-tool / .occ-thinking bubbles at their
+   usual size. */
+.occ-activity-header {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	cursor: pointer;
+	padding: 1px 6px;
+	color: var(--text-faint);
+	font-size: 0.75em;
+	line-height: 1.4;
+}
+.occ-activity-header:hover {
+	color: var(--text-muted);
+}
+.workspace-leaf-content[data-type="claudius-chat-view"] .occ-activity-header svg {
+	width: 11px;
+	height: 11px;
+}
+.occ-activity-chevron {
+	flex: 0 0 auto;
+	display: inline-flex;
+	opacity: 0.7;
+}
+.occ-activity-live {
+	flex: 0 0 auto;
+	display: inline-flex;
+}
+.occ-activity-live svg {
+	animation: occ-spin 1.2s linear infinite;
+}
+.occ-activity-label {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.occ-activity-body {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin: 2px 0 2px 8px;
+}
+
+.occ-tool-btn.is-active {
+	color: var(--text-accent);
+}
+
+.occ-todos {
+	list-style: none;
+	margin: 0;
+	padding-left: 0;
+	font-size: 0.9em;
+}
+
+/* These slots are always in the DOM but usually empty; an empty flex child still
+   consumes the parent's `gap`, leaving dead space below the composer. Collapse
+   them when they have no content. */
+.occ-todos:empty,
+.occ-permission-slot:empty,
+.occ-activity-slot:empty {
+	display: none;
+}
+
+.occ-permission {
+	border: 1px solid var(--background-modifier-border);
+	border-left: 3px solid var(--text-accent);
+	border-radius: 8px;
+	padding: 10px;
+	margin: 4px 0;
+	background-color: var(--background-secondary);
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.occ-permission-head {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-weight: var(--font-semibold, 600);
+}
+.occ-permission-icon {
+	display: inline-flex;
+	color: var(--text-accent);
+}
+
+.occ-activity {
+	border: 1px solid var(--background-modifier-border);
+	border-left: 3px solid var(--text-accent);
+	border-radius: 8px;
+	padding: 8px 10px;
+	margin: 4px 0;
+	background-color: var(--background-secondary);
+	font-size: var(--font-ui-small);
+}
+.occ-activity-readonly {
+	border-left-color: var(--text-warning, var(--color-orange, #d9892f));
+	border-left-width: 4px;
+}
+.occ-activity-head {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+.occ-activity-icon {
+	display: inline-flex;
+	color: var(--text-warning, var(--color-orange, #d9892f));
+}
+.occ-activity-buttons {
+	display: flex;
+	gap: 8px;
+	margin-top: 8px;
+}
+
+.occ-permission-input {
+	margin: 0;
+	max-height: 30vh;
+	overflow: auto;
+}
+
+.occ-permission-buttons {
+	display: flex;
+	gap: 8px;
+}
+.occ-permission-buttons button {
+	flex: 1;
+	padding: 8px;
+}
+
+.occ-cost {
+	font-size: 0.75em;
+	color: var(--text-muted);
+	white-space: nowrap;
+}
+.occ-cost + .occ-cost {
+	margin-left: 6px;
+}
+
+.occ-ctx-ok {
+	color: var(--text-success);
+}
+.occ-ctx-warn {
+	color: var(--text-warning, var(--text-error));
+}
+.occ-ctx-danger {
+	color: var(--text-error);
+}
+
+.occ-empty {
+	margin: auto;
+	max-width: 28ch;
+	text-align: center;
+	color: var(--text-muted);
+	font-size: 0.9em;
+	padding: 16px;
+}
+
+.occ-cursor::after {
+	content: "▍";
+	animation: occ-blink 1s steps(2, start) infinite;
+}
+
+@keyframes occ-blink {
+	to {
+		visibility: hidden;
+	}
+}
+
+.occ-input-row {
+	display: flex;
+	gap: 8px;
+	position: relative;
+}
+
+/* `@`-mention file picker, anchored just above the composer. */
+.occ-file-suggest {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: calc(100% + 4px);
+	max-height: 40vh;
+	overflow-y: auto;
+	z-index: 20;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	background-color: var(--background-secondary);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.occ-file-suggest-item {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 10px;
+	cursor: pointer;
+}
+
+.occ-file-suggest-item:not(:last-child) {
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.occ-file-suggest-item.is-active,
+.occ-file-suggest-item:hover {
+	background-color: var(--background-modifier-hover);
+}
+
+.occ-file-suggest-icon {
+	flex: 0 0 auto;
+	display: inline-flex;
+	opacity: 0.7;
+}
+
+.occ-file-suggest-text {
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+}
+
+.occ-file-suggest-name {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.occ-file-suggest-path {
+	font-size: 0.75em;
+	color: var(--text-muted);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.occ-input-row textarea {
+	flex: 1;
+	resize: vertical;
+	min-height: 48px;
+}
+
+/* Read-only: make the locked composer clearly inactive. */
+.occ-input-row textarea:disabled,
+.occ-input-row button:disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+}
+
+/* The sidebar itself must never scroll sideways. */
+.occ-chat,
+.occ-messages {
+	overflow-x: hidden;
+}
+
+/* min-width:0 lets these flex/box children shrink so an inner code block's
+   horizontal scroll stays contained instead of widening the layout. */
+.occ-bubble,
+.occ-tool {
+	min-width: 0;
+	max-width: 100%;
+}
+
+/* Prose and inline code wrap. */
+.occ-bubble,
+.occ-tool {
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+.occ-chat :not(pre) > code {
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+
+/* Code BLOCKS keep their formatting and scroll horizontally WITHIN the block. */
+.occ-chat pre {
+	white-space: pre;
+	overflow-x: auto;
+	max-width: 100%;
+	margin: 6px 0;
+	padding: 8px 10px;
+	border-radius: 6px;
+	background-color: var(--background-primary-alt);
+	font-size: 0.85em;
+}
+
+.occ-chat pre code {
+	white-space: inherit;
+	background: none;
+	padding: 0;
+}
+
+.occ-tool pre {
+	white-space: pre;
+	overflow-x: auto;
+	max-width: 100%;
+	margin: 4px 0 0;
+	padding: 0;
+	background: none;
+}
+
+/* Session picker */
+.occ-picker {
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	margin: 4px 0;
+	max-height: 45%;
+	overflow-y: auto;
+	background-color: var(--background-secondary);
+}
+
+.occ-picker-status {
+	padding: 6px 10px;
+	font-size: 0.75em;
+	color: var(--text-muted);
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.occ-picker-status.occ-picker-stale {
+	color: var(--text-warning, var(--text-error));
+}
+
+.occ-picker-empty {
+	padding: 10px;
+	color: var(--text-muted);
+	font-size: 0.9em;
+}
+
+.occ-picker-item {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 10px;
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.occ-picker-main {
+	flex: 1;
+	min-width: 0;
+	cursor: pointer;
+}
+
+.occ-picker-more {
+	flex: 0 0 auto;
+	padding: 2px 4px;
+	background: none;
+	box-shadow: none;
+}
+.occ-picker-more svg {
+	width: 16px;
+	height: 16px;
+}
+
+.occ-modal-buttons {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.occ-picker-item:last-child {
+	border-bottom: none;
+}
+
+.occ-picker-item:hover,
+.occ-picker-item:active {
+	background-color: var(--background-modifier-hover);
+}
+
+.occ-picker-item.occ-picker-current {
+	background-color: var(--background-modifier-hover);
+	box-shadow: inset 3px 0 0 var(--interactive-accent);
+}
+
+.occ-picker-item.occ-picker-current .occ-picker-title {
+	font-weight: var(--font-bold);
+}
+
+.occ-picker-item .occ-picker-title {
+	display: block;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.occ-picker-item .occ-picker-meta {
+	font-size: 0.75em;
+	color: var(--text-muted);
+}
+
+.occ-picker-archived-toggle {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	padding: 8px 10px;
+	color: var(--text-muted);
+	font-size: 0.8em;
+	cursor: pointer;
+}
+
+.occ-picker-archived-toggle:hover {
+	background-color: var(--background-modifier-hover);
+}
+
+.occ-picker-archived-chevron {
+	display: flex;
+}
+
+.occ-picker-item.occ-picker-archived {
+	opacity: 0.6;
+}
+
+/* @-mention-style conversation link autocomplete (/occ) */
+.occ-link-suggest-title {
+	font-weight: 500;
+}
+.occ-link-suggest-meta {
+	font-size: 0.75em;
+	color: var(--text-muted);
+}
+
+/* Keyboard debug panel (settings: debugKeyboardPanel) */
+.occ-kb-debug-btn {
+	position: fixed;
+	top: 56px;
+	right: 6px;
+	z-index: 99999;
+	font: 11px monospace;
+	padding: 6px 10px;
+	background: #1a4;
+	color: #fff;
+	border: 1px solid #fff;
+	border-radius: 6px;
+	opacity: 0.85;
+}
+
+/* Zero-size probe used to read env(safe-area-inset-*) via computed style */
+.occ-safe-area-probe {
+	position: fixed;
+	bottom: 0;
+	padding-top: env(safe-area-inset-top, 0px);
+	padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Settings tab: group sections (see settings.ts) */
+.occ-settings-group-heading {
+	margin-top: var(--size-4-6);
+	padding-top: var(--size-4-4);
+	border-top: 1px solid var(--background-modifier-border);
+}
+.occ-settings-group-intro {
+	border-top: none;
+	padding-top: 0;
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}

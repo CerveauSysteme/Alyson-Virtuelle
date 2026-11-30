@@ -68,8 +68,7 @@
                   "title": "Nouvel afficheur web"
                 }
               }
-            ],
-            "currentTab": 1
+            ]
           }
         ],
         "direction": "horizontal"
@@ -248,15 +247,23 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {
-                "file": "OmniscienteOS.md"
-              },
+              "state": {},
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
+          },
+          {
+            "id": "3fba314b961b8aa3",
+            "type": "leaf",
+            "state": {
+              "type": "oh-my-claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Oh My Claudian"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -280,7 +287,9 @@
       "smart-second-brain:Ouvrir le graphe intelligent": true,
       "audio-recorder:Démarrer/Arrêter l'enregistrement": false,
       "zk-prefixer:Créer une nouvelle note unique": true,
-      "card-workspace:Open Card Workspace": false
+      "card-workspace:Open Card Workspace": false,
+      "claudius-chat:Open Claudius chat": false,
+      "oh-my-claudian:Ouvrir Oh My Claudian": false
     }
   },
   "floating": {
@@ -481,19 +490,38 @@
                 }
               }
             ]
+          },
+          {
+            "id": "7ffee6df8b3eb94f",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "28a5013362e81cee",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "about:blank",
+                    "mode": "blank"
+                  },
+                  "icon": "globe-2",
+                  "title": "Nouvel afficheur web"
+                }
+              }
+            ]
           }
         ],
         "direction": "vertical",
-        "x": 322,
-        "y": 216,
-        "width": 1276,
-        "height": 600,
+        "x": 1920,
+        "y": 91,
+        "width": 960,
+        "height": 1200,
         "maximize": false,
         "zoom": 0
       }
     ]
   },
-  "active": "1a1a70461994271c",
+  "active": "04600a6d401311a4",
   "lastOpenFiles": [
     "OmniscienteOS.md",
     "Centre De Documents.md",
