@@ -197,7 +197,9 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {},
+              "state": {
+                "file": "AlysonOS.md"
+              },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -408,7 +410,7 @@
       }
     ]
   },
-  "active": "d399d9c2a5113573",
+  "active": "8cd6cbc62393bb5a",
   "lastOpenFiles": [
     "AlysonOS.md",
     "Sans titre 1.md",
