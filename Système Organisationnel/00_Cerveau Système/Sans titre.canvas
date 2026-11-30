@@ -1,6 +1,8 @@
 {
 	"nodes":[
-		{"id":"119ab848c5db05d1","x":-91,"y":227,"width":400,"height":400,"type":"group","label":"Cerveau Système"}
+		{"id":"54c44cdc6ace9ae3","x":-960,"y":-320,"width":640,"height":400,"type":"group","label":"Écran Gauche - Alyson OS"},
+		{"id":"119ab848c5db05d1","x":-220,"y":180,"width":620,"height":400,"type":"group","label":"Cerveau Système"},
+		{"id":"50378802eacdaf9d","x":-220,"y":-320,"width":620,"height":400,"type":"group","label":"Écran Principal - Alyson Virtuelle"}
 	],
 	"edges":[]
 }
