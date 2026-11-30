@@ -29,10 +29,14 @@
                 "id": "c3cfbd2f29367832",
                 "type": "leaf",
                 "state": {
-                  "type": "empty",
-                  "state": {},
+                  "type": "markdown",
+                  "state": {
+                    "file": "AlysonOS.md",
+                    "mode": "source",
+                    "source": false
+                  },
                   "icon": "lucide-file",
-                  "title": "Nouvel onglet"
+                  "title": "AlysonOS"
                 }
               }
             ],
@@ -150,8 +154,7 @@
               "title": "Signets"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -260,7 +263,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Sans titre 2.md"
+                "file": "AlysonOS.md"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
@@ -355,8 +358,7 @@
                   "title": "Nouvel onglet"
                 }
               }
-            ],
-            "currentTab": 3
+            ]
           },
           {
             "id": "a8b29f7cc19927cd",
@@ -380,6 +382,16 @@
             "type": "tabs",
             "dimension": 18.94846434148881,
             "children": [
+              {
+                "id": "3a8b88c743115447",
+                "type": "leaf",
+                "state": {
+                  "type": "folder-card-view",
+                  "state": {},
+                  "icon": "card-workspace",
+                  "title": "Card Workspace"
+                }
+              },
               {
                 "id": "d5f1516691aa12b3",
                 "type": "leaf",
@@ -407,13 +419,13 @@
       }
     ]
   },
-  "active": "d5f1516691aa12b3",
+  "active": "c3cfbd2f29367832",
   "lastOpenFiles": [
+    "AlysonOS.md",
     "Sans titre 2.md",
     "AlysonOS.base",
     "Sans titre 1.md",
     "Journal Intime.md",
-    "AlysonOS.md",
     "New folder/Image10.png",
     "00_Espace Personnel/Tableau De Bord",
     "00_Espace Personnel",
