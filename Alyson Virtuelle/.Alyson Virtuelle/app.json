@@ -4,5 +4,6 @@
   "attachmentFolderPath": "Alyson Virtuelle",
   "alwaysUpdateLinks": true,
   "showUnsupportedFiles": true,
-  "propertiesInDocument": "source"
+  "propertiesInDocument": "source",
+  "readableLineLength": false
 }

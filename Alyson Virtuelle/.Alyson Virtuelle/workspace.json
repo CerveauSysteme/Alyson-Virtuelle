@@ -313,7 +313,7 @@
                   "type": "markdown",
                   "state": {
                     "file": "AlysonOS.md",
-                    "mode": "source",
+                    "mode": "preview",
                     "source": false
                   },
                   "icon": "lucide-file",
@@ -328,13 +328,14 @@
         "y": 53,
         "width": 600,
         "height": 600,
-        "maximize": false,
+        "maximize": true,
         "zoom": 0
       }
     ]
   },
   "active": "ca21c3555c9b70c1",
   "lastOpenFiles": [
+    "New folder/Image10.png",
     "AlysonOS.md",
     "00_Espace Personnel/Tableau De Bord",
     "00_Espace Personnel",
@@ -371,7 +372,6 @@
     "Bases De Données/Directrice Générale Système.md",
     "Bases De Données/Enregistré/Tâches/Images/database-cover.svg",
     "Cerveau Système/Directrice Générale Système.md",
-    "Cerveau Système/Directrice Générale Système - Niveau 0.md",
     "Bases De Données/Enregistré/Tâches/artwork/database-cover.svg",
     "database/records/Tâches/artwork/database-cover.svg",
     "database/records/Task planner/artwork/database-cover.svg"
