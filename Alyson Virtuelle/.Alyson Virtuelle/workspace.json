@@ -135,7 +135,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Sans titre.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -197,7 +196,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Sans titre.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -211,9 +209,7 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {
-                "file": "Sans titre.md"
-              },
+              "state": {},
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -283,43 +279,9 @@
         "type": "window",
         "children": [
           {
-            "id": "d2fdc86c7ee4b1ef",
+            "id": "fd8429b052cd36d2",
             "type": "tabs",
-            "dimension": 29.375,
-            "children": [
-              {
-                "id": "ca21c3555c9b70c1",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Centre De Documents.md",
-                    "mode": "preview",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Centre De Documents"
-                }
-              },
-              {
-                "id": "2608a7915c6ed1d3",
-                "type": "leaf",
-                "state": {
-                  "type": "bases",
-                  "state": {
-                    "file": "AlysonOS.base",
-                    "viewName": "Galerie"
-                  },
-                  "icon": "lucide-kanban-square",
-                  "title": "AlysonOS"
-                }
-              }
-            ]
-          },
-          {
-            "id": "912f96bc836a4d25",
-            "type": "tabs",
-            "dimension": 29.375,
+            "dimension": 18.555109601728926,
             "children": [
               {
                 "id": "3a4f785ae90931af",
@@ -327,20 +289,52 @@
                 "state": {
                   "type": "webviewer",
                   "state": {
-                    "url": "https://chatgpt.com/",
-                    "title": "ChatGPT",
+                    "url": "https://chatgpt.com/mcp-app/asdk_app_69c18c28f1188191bf5b8445c4ab0a2e/notion-page-view",
+                    "title": "Notion",
                     "mode": "webview"
                   },
                   "icon": "globe-2",
-                  "title": "ChatGPT"
+                  "title": "Notion"
                 }
               }
             ]
           },
           {
+            "id": "912f96bc836a4d25",
+            "type": "tabs",
+            "dimension": 24.143254090768753,
+            "children": [
+              {
+                "id": "728e87c341973cd2",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "Nouvel onglet"
+                }
+              },
+              {
+                "id": "a563199a24cc87f1",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://app.notion.com/p/4160acf0d20280509d75da28e6eb276e",
+                    "title": "(2) Nouvelle page | Notion",
+                    "mode": "webview"
+                  },
+                  "icon": "globe-2",
+                  "title": "(2) Nouvelle page | Notion"
+                }
+              }
+            ],
+            "currentTab": 1
+          },
+          {
             "id": "dc2bc65c666f1095",
             "type": "split",
-            "dimension": 41.25,
+            "dimension": 57.301636307502314,
             "children": [
               {
                 "id": "a8b29f7cc19927cd",
@@ -374,8 +368,7 @@
                       "title": "AlysonVirtuelle/Cerveau-Systeme: Obsidian vault: AlysonOS"
                     }
                   }
-                ],
-                "currentTab": 1
+                ]
               },
               {
                 "id": "29bd438f1d1a7ccf",
@@ -554,7 +547,7 @@
       }
     ]
   },
-  "active": "508274228bb5271e",
+  "active": "2bccafa9486f9b95",
   "lastOpenFiles": [
     "Sans titre.md",
     "Chats/New Chat 1.chat",
