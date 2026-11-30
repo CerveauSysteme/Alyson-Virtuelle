@@ -14,12 +14,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
-                "title": "Claude Code",
+                "url": "https://claude.ai/code/project/chan_016byDzYToGCd2pNbb1GBxcJ",
+                "title": "Orchestratrice Système - Claude Code",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Claude Code"
+              "title": "Orchestratrice Système - Claude Code"
             }
           }
         ]
@@ -450,7 +450,7 @@
       }
     ]
   },
-  "active": "9299fece412271c5",
+  "active": "8cd6cbc62393bb5a",
   "lastOpenFiles": [
     "New folder/Image10.png",
     "Orchestratrice/Google.md",
