@@ -14,12 +14,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://claude.ai/code/project/chan_016byDzYToGCd2pNbb1GBxcJ",
-                "title": "Orchestratrice Système - Claude Code",
+                "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
+                "title": "Alyson Virtuelle - Claude Code",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Orchestratrice Système - Claude Code"
+              "title": "Alyson Virtuelle - Claude Code"
             }
           }
         ]
@@ -29,16 +29,6 @@
         "type": "tabs",
         "dimension": 49.23857868020305,
         "children": [
-          {
-            "id": "535f545d5f8d6b09",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nouvel onglet"
-            }
-          },
           {
             "id": "ff258d20f875da08",
             "type": "leaf",
@@ -54,7 +44,6 @@
             }
           }
         ],
-        "currentTab": 1,
         "stacked": true
       }
     ],
@@ -452,6 +441,9 @@
   },
   "active": "8cd6cbc62393bb5a",
   "lastOpenFiles": [
+    "00_Claude - Centrale Système/00_Cerveau Système/Sans titre",
+    "00_Claude - Centrale Système/00_Cerveau Système",
+    "00_Claude - Centrale Système",
     "New folder/Image10.png",
     "Orchestratrice/Google.md",
     "ChromeSetup.exe",
@@ -473,8 +465,6 @@
     "Bases De Données/Enregistré/Tâches/Prepare the next milestone.md",
     "Bases De Données/Enregistré/Tâches/Untitled 1.md",
     "Bases De Données/Enregistré/Tâches/Untitled.md",
-    "Bases De Données/Enregistré/Tâches/Task planner.base",
-    "Bases De Données/Enregistré/Tâches/Tâches.base",
     "Directrice Générale Système.md",
     "Skills/SKILL 1.md",
     "Orchestratrice Système/AGENT.md",
