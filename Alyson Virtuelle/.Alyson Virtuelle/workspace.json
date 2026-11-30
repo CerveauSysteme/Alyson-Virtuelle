@@ -32,25 +32,13 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://app.notion.com/p/Bienvenue-dans-Alyson-Virtuele-4280acf0d20280ac8346f1cf6ba7d4f9",
-                "title": "(2) Bienvenue dans Alyson Virtuele ! | Notion",
+                "url": "https://app.notion.com/p/Cerveau-Syst-me-4280acf0d20280ac8346f1cf6ba7d4f9",
+                "title": "(2) Cerveau Système | Notion",
                 "mode": "webview"
               },
               "pinned": true,
               "icon": "globe-2",
-              "title": "(2) Bienvenue dans Alyson Virtuele ! | Notion"
-            }
-          },
-          {
-            "id": "04600a6d401311a4",
-            "type": "leaf",
-            "state": {
-              "type": "note-database-file-view",
-              "state": {
-                "file": "Bases De Données/Suivi Des Tâches.md"
-              },
-              "icon": "database",
-              "title": "Suivi Des Tâches"
+              "title": "(2) Cerveau Système | Notion"
             }
           },
           {
@@ -600,10 +588,10 @@
   },
   "active": "a563199a24cc87f1",
   "lastOpenFiles": [
+    "Bases De Données/Suivi Des Tâches.md",
     "Chats/New Chat 1.chat",
     "New Chat 1 1.chat",
     "Espace Personnel.md",
-    "Bases De Données/Suivi Des Tâches.md",
     "Alyson Virtuelle -.md",
     "Agents/Memories",
     "Navigateur Web -.md",
