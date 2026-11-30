@@ -20,9 +20,9 @@
 		{"id":"d2","x":-230,"y":1060,"width":290,"height":120,"type":"file","file":"10_Organisation/Directions/Patrimoine et Finances.md"},
 		{"id":"d3","x":90,"y":1060,"width":290,"height":120,"type":"file","file":"10_Organisation/Directions/Psychologie et Bien-être.md"},
 		{"id":"d4","x":410,"y":1060,"width":290,"height":120,"type":"file","file":"10_Organisation/Directions/Archives et Intelligence documentaire.md"},
-		{"id":"tdb","x":830,"y":-80,"width":360,"height":100,"type":"file","file":"00_Pilotage/Tableau de bord.md"},
-		{"id":"jrn","x":830,"y":50,"width":360,"height":100,"type":"file","file":"00_Pilotage/Journal des modifications.md"},
-		{"id":"gd","x":830,"y":180,"width":360,"height":100,"type":"file","file":"00_Pilotage/Guide du coffre.md"}
+		{"id":"tdb","x":830,"y":-80,"width":360,"height":100,"type":"file","file":"01_Cerveau Système/00_Pilotage/Tableau de bord.md"},
+		{"id":"jrn","x":830,"y":50,"width":360,"height":100,"type":"file","file":"01_Cerveau Système/00_Pilotage/Journal des modifications.md"},
+		{"id":"gd","x":830,"y":180,"width":360,"height":100,"type":"file","file":"01_Cerveau Système/00_Pilotage/Guide du coffre.md"}
 	],
 	"edges":[
 		{"id":"e-alyson-av","fromNode":"alyson","fromSide":"bottom","toNode":"av","toSide":"top","label":"valide"},
