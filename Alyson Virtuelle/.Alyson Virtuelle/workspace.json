@@ -259,7 +259,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "AlysonOS.md"
+                "file": "AlysonOS.base"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
@@ -319,8 +319,22 @@
                   "icon": "lucide-file",
                   "title": "AlysonOS"
                 }
+              },
+              {
+                "id": "2608a7915c6ed1d3",
+                "type": "leaf",
+                "state": {
+                  "type": "bases",
+                  "state": {
+                    "file": "AlysonOS.base",
+                    "viewName": "Vue"
+                  },
+                  "icon": "lucide-layout-grid",
+                  "title": "AlysonOS"
+                }
               }
-            ]
+            ],
+            "currentTab": 1
           }
         ],
         "direction": "vertical",
@@ -333,10 +347,12 @@
       }
     ]
   },
-  "active": "ca21c3555c9b70c1",
+  "active": "2608a7915c6ed1d3",
   "lastOpenFiles": [
-    "New folder/Image10.png",
+    "Sans titre 1.md",
+    "AlysonOS.base",
     "AlysonOS.md",
+    "New folder/Image10.png",
     "00_Espace Personnel/Tableau De Bord",
     "00_Espace Personnel",
     "Alyson",
@@ -353,7 +369,6 @@
     "Bases De Données/Enregistré/Tâches/Task planner.base",
     "Bases De Données/Enregistré/Tâches/Tâches.base",
     "Bases De Données/00_Cerveau Système/00_Système.base",
-    "Skills 1/Skills.base",
     "Directrice Générale Système.md",
     "Skills/SKILL 1.md",
     "Orchestratrice Système/AGENT.md",
