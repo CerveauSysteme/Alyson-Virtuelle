@@ -453,7 +453,7 @@
                   "state": {
                     "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY?pairing=9j4b7cd0v7k1",
                     "title": "Claude Code",
-                    "mode": "blank"
+                    "mode": "webview"
                   },
                   "icon": "globe-2",
                   "title": "Claude Code"
@@ -463,8 +463,8 @@
           }
         ],
         "direction": "vertical",
-        "x": 448,
-        "y": 116,
+        "x": 77,
+        "y": 132,
         "width": 1024,
         "height": 800,
         "maximize": false,
