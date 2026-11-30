@@ -183,16 +183,20 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "New Chat 1 1.chat",
+      "lastOpenedAt": 1796044686830
+    },
+    {
+      "path": "OmniscienteOS.md",
+      "lastOpenedAt": 1796044443272
+    },
+    {
       "path": "Bases De Données/Suivi Des Tâches.md",
       "lastOpenedAt": 1796044402352
     },
     {
       "path": "Chats/New Chat 1.chat",
       "lastOpenedAt": 1796043007356
-    },
-    {
-      "path": "New Chat 1 1.chat",
-      "lastOpenedAt": 1796043002488
     },
     {
       "path": "Espace Personnel.md",
@@ -237,10 +241,6 @@
     {
       "path": "Centre De Documents.md",
       "lastOpenedAt": 1796040486698
-    },
-    {
-      "path": "OmniscienteOS.md",
-      "lastOpenedAt": 1796039195291
     },
     {
       "path": "AlysonOS.md",

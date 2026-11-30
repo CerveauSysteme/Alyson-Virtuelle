@@ -32,13 +32,13 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://app.notion.com/p/Cerveau-Syst-me-4280acf0d20280ac8346f1cf6ba7d4f9",
-                "title": "(2) Cerveau Système | Notion",
+                "url": "https://app.notion.com/p/Planification-trimestrielle-des-ventes-4270acf0d202806aa011d1c7b9273842",
+                "title": "(2) Planification trimestrielle des ventes | Notion",
                 "mode": "webview"
               },
               "pinned": true,
               "icon": "globe-2",
-              "title": "(2) Cerveau Système | Notion"
+              "title": "(2) Planification trimestrielle des ventes | Notion"
             }
           },
           {
@@ -274,125 +274,6 @@
     "type": "floating",
     "children": [
       {
-        "id": "d6889e844f91a568",
-        "type": "window",
-        "children": [
-          {
-            "id": "fd8429b052cd36d2",
-            "type": "tabs",
-            "dimension": 18.555109601728926,
-            "children": [
-              {
-                "id": "3a4f785ae90931af",
-                "type": "leaf",
-                "state": {
-                  "type": "webviewer",
-                  "state": {
-                    "url": "https://chatgpt.com/mcp-app/asdk_app_69c18c28f1188191bf5b8445c4ab0a2e/notion-page-view",
-                    "title": "Notion",
-                    "mode": "webview"
-                  },
-                  "icon": "globe-2",
-                  "title": "Notion"
-                }
-              }
-            ]
-          },
-          {
-            "id": "912f96bc836a4d25",
-            "type": "tabs",
-            "dimension": 24.143254090768753,
-            "children": [
-              {
-                "id": "728e87c341973cd2",
-                "type": "leaf",
-                "state": {
-                  "type": "empty",
-                  "state": {},
-                  "icon": "lucide-file",
-                  "title": "Nouvel onglet"
-                }
-              }
-            ]
-          },
-          {
-            "id": "dc2bc65c666f1095",
-            "type": "split",
-            "dimension": 57.301636307502314,
-            "children": [
-              {
-                "id": "a8b29f7cc19927cd",
-                "type": "tabs",
-                "children": [
-                  {
-                    "id": "5c6480988ec7d0f0",
-                    "type": "leaf",
-                    "state": {
-                      "type": "webviewer",
-                      "state": {
-                        "url": "https://github.com/AlysonVirtuelle/Cerveau-Systeme",
-                        "title": "AlysonVirtuelle/Cerveau-Systeme: Obsidian vault: AlysonOS",
-                        "mode": "webview"
-                      },
-                      "icon": "globe-2",
-                      "title": "AlysonVirtuelle/Cerveau-Systeme: Obsidian vault: AlysonOS"
-                    }
-                  }
-                ]
-              },
-              {
-                "id": "29bd438f1d1a7ccf",
-                "type": "tabs",
-                "children": [
-                  {
-                    "id": "2403b69255d349ae",
-                    "type": "leaf",
-                    "state": {
-                      "type": "webviewer",
-                      "state": {
-                        "url": "https://www.google.com/?hl=fr",
-                        "title": "Google",
-                        "mode": "webview"
-                      },
-                      "icon": "globe-2",
-                      "title": "Google"
-                    },
-                    "group": "11f4f5e4cf808a19"
-                  }
-                ]
-              },
-              {
-                "id": "74e398bbd2e34eb9",
-                "type": "tabs",
-                "children": [
-                  {
-                    "id": "c20ced66b9d3ed40",
-                    "type": "leaf",
-                    "state": {
-                      "type": "smart-second-brain-chat",
-                      "state": {
-                        "file": "New Chat 1 1.chat"
-                      },
-                      "icon": "message-square",
-                      "title": "New Chat 1 1"
-                    },
-                    "group": "11f4f5e4cf808a19"
-                  }
-                ]
-              }
-            ],
-            "direction": "horizontal"
-          }
-        ],
-        "direction": "vertical",
-        "x": 872,
-        "y": 53,
-        "width": 600,
-        "height": 600,
-        "maximize": true,
-        "zoom": 0
-      },
-      {
         "id": "df9669e55c1a4e97",
         "type": "window",
         "children": [
@@ -422,69 +303,6 @@
         "y": 132,
         "width": 1024,
         "height": 800,
-        "maximize": false,
-        "zoom": 0
-      },
-      {
-        "id": "8569674d5320d75f",
-        "type": "window",
-        "children": [
-          {
-            "id": "77e4bfc420e48700",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "1a1a70461994271c",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "OmniscienteOS.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "OmniscienteOS"
-                }
-              }
-            ]
-          },
-          {
-            "id": "7ffee6df8b3eb94f",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "28a5013362e81cee",
-                "type": "leaf",
-                "state": {
-                  "type": "webviewer",
-                  "state": {
-                    "url": "about:blank",
-                    "mode": "blank"
-                  },
-                  "icon": "globe-2",
-                  "title": "Nouvel afficheur web"
-                }
-              },
-              {
-                "id": "0cf9e9f0406401d1",
-                "type": "leaf",
-                "state": {
-                  "type": "empty",
-                  "state": {},
-                  "icon": "lucide-file",
-                  "title": "Nouvel onglet"
-                }
-              }
-            ],
-            "currentTab": 1
-          }
-        ],
-        "direction": "vertical",
-        "x": 1920,
-        "y": 91,
-        "width": 960,
-        "height": 1200,
         "maximize": false,
         "zoom": 0
       },
@@ -588,9 +406,10 @@
   },
   "active": "a563199a24cc87f1",
   "lastOpenFiles": [
+    "New Chat 1 1.chat",
+    "OmniscienteOS.md",
     "Bases De Données/Suivi Des Tâches.md",
     "Chats/New Chat 1.chat",
-    "New Chat 1 1.chat",
     "Espace Personnel.md",
     "Alyson Virtuelle -.md",
     "Agents/Memories",
@@ -601,7 +420,6 @@
     "Chats/New Chat.chat",
     "Centre De Documents.md",
     "Sans titre",
-    "OmniscienteOS.md",
     "Sans titre 1.md",
     "Journal Intime.md",
     "00_Orchestratrice Système/Phase 0/00_",
