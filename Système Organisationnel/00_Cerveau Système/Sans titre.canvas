@@ -1,10 +1,7 @@
 {
 	"nodes":[
-		{"id":"54c44cdc6ace9ae3","type":"group","x":-960,"y":-320,"width":640,"height":400,"label":"Schéma Organisationnel"},
-		{"id":"119ab848c5db05d1","type":"group","x":-220,"y":180,"width":620,"height":400,"label":"Cerveau Système"},
-		{"id":"50378802eacdaf9d","type":"group","x":-220,"y":-320,"width":620,"height":400,"label":"Écran Principal - Alyson Virtuelle"},
 		{"id":"2374504e668cdad6","x":-920,"y":360,"width":250,"height":380,"type":"text","text":""},
-		{"id":"d7c9401c3b9dd326","x":-860,"y":140,"width":452,"height":328,"type":"text","text":"![[Pasted image 20261130002109.png]]"}
+		{"id":"d7c9401c3b9dd326","x":-720,"y":-140,"width":960,"height":660,"type":"text","text":"![[Pasted image 20261130002109.png]]"}
 	],
 	"edges":[]
 }
