@@ -31,12 +31,14 @@
                 "id": "04600a6d401311a4",
                 "type": "leaf",
                 "state": {
-                  "type": "image",
+                  "type": "markdown",
                   "state": {
-                    "file": "Photos/Image10.png"
+                    "file": "Navigateur Web -.md",
+                    "mode": "source",
+                    "source": false
                   },
-                  "icon": "lucide-image",
-                  "title": "Image10"
+                  "icon": "lucide-file",
+                  "title": "Navigateur Web -"
                 }
               },
               {
@@ -133,7 +135,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Navigateur Web.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -195,7 +196,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Navigateur Web.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -209,9 +209,7 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {
-                "file": "Navigateur Web.md"
-              },
+              "state": {},
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -389,10 +387,10 @@
                     "state": {
                       "type": "smart-second-brain-chat",
                       "state": {
-                        "file": "Chats/New Chat 1.chat"
+                        "file": "New Chat 1 1.chat"
                       },
                       "icon": "message-square",
-                      "title": "New Chat 1"
+                      "title": "New Chat 1 1"
                     },
                     "group": "11f4f5e4cf808a19"
                   }
@@ -579,13 +577,18 @@
                 "id": "2b7582bb1aab59be",
                 "type": "leaf",
                 "state": {
-                  "type": "empty",
-                  "state": {},
-                  "icon": "lucide-file",
-                  "title": "Nouvel onglet"
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://github.com/",
+                    "title": "GitHub",
+                    "mode": "webview"
+                  },
+                  "icon": "globe-2",
+                  "title": "GitHub"
                 }
               }
             ],
+            "currentTab": 2,
             "stacked": true
           }
         ],
@@ -599,12 +602,13 @@
       }
     ]
   },
-  "active": "e8c7f39265ca03af",
+  "active": "2b7582bb1aab59be",
   "lastOpenFiles": [
+    "Navigateur Web -.md",
     "Navigateur Web.md",
+    "New Chat 1 1.chat",
     "Photos/Image10.png",
     "00_Omnisciente/Sans titre.md",
-    "Navigateur Web -.md",
     "Chats/New Chat 1.chat",
     "Chats/New Chat.chat",
     "Centre De Documents.md",
@@ -618,7 +622,6 @@
     "00_Orchestratrice Système/00_Alyson Virtuelle",
     "00_Omnisciente/00_",
     "00_Omnisciente",
-    "00_Orchestratrice Système/Sans titre",
     "Orchestratrice/Google.md",
     "Sans titre 2.md",
     "Skills/SKILL.md",
@@ -637,7 +640,6 @@
     "Skills/objectif/SKILL.md",
     "Skills/manage-skills/SKILL.md",
     "Skills/manage-notes/SKILL.md",
-    "Skills/explore-vault/SKILL.md",
     "Bases De Données/Enregistré/Tâches/Images/database-cover.svg",
     "Bases De Données/Enregistré/Tâches/artwork/database-cover.svg",
     "database/records/Tâches/artwork/database-cover.svg",
