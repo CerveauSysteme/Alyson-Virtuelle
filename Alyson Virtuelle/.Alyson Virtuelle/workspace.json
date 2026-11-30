@@ -260,7 +260,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "AlysonOS.base"
+                "file": "Sans titre 2.md"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
@@ -306,6 +306,7 @@
           {
             "id": "d2fdc86c7ee4b1ef",
             "type": "tabs",
+            "dimension": 33.78448724622592,
             "children": [
               {
                 "id": "ca21c3555c9b70c1",
@@ -333,9 +334,67 @@
                   "icon": "lucide-kanban-square",
                   "title": "AlysonOS"
                 }
+              },
+              {
+                "id": "3dff367baa2915cb",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "Nouvel onglet"
+                }
+              },
+              {
+                "id": "35c3c86c3cc85f18",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "Nouvel onglet"
+                }
               }
             ],
-            "currentTab": 1
+            "currentTab": 3
+          },
+          {
+            "id": "a8b29f7cc19927cd",
+            "type": "tabs",
+            "dimension": 47.26704841228527,
+            "children": [
+              {
+                "id": "2bccafa9486f9b95",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "Nouvel onglet"
+                }
+              }
+            ]
+          },
+          {
+            "id": "e4b1453aaf24427b",
+            "type": "tabs",
+            "dimension": 18.94846434148881,
+            "children": [
+              {
+                "id": "d5f1516691aa12b3",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Sans titre 2.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Sans titre 2"
+                }
+              }
+            ]
           }
         ],
         "direction": "vertical",
@@ -348,11 +407,12 @@
       }
     ]
   },
-  "active": "2608a7915c6ed1d3",
+  "active": "d5f1516691aa12b3",
   "lastOpenFiles": [
+    "Sans titre 2.md",
+    "AlysonOS.base",
     "Sans titre 1.md",
     "Journal Intime.md",
-    "AlysonOS.base",
     "AlysonOS.md",
     "New folder/Image10.png",
     "00_Espace Personnel/Tableau De Bord",
@@ -386,7 +446,6 @@
     "Skills/canvas/SKILL.md",
     "Skills/bases/SKILL.md",
     "Agents/Skills/conceptrice-syst-me/SKILL.md",
-    "Bases De Données/Directrice Générale Système.md",
     "Bases De Données/Enregistré/Tâches/Images/database-cover.svg",
     "Bases De Données/Enregistré/Tâches/artwork/database-cover.svg",
     "database/records/Tâches/artwork/database-cover.svg",
