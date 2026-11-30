@@ -273,13 +273,15 @@
       "smart-second-brain:Rechercher dans les notes": true,
       "smart-second-brain:Ouvrir le graphe intelligent": true,
       "audio-recorder:Démarrer/Arrêter l'enregistrement": false,
-      "zk-prefixer:Créer une nouvelle note unique": true
+      "zk-prefixer:Créer une nouvelle note unique": true,
+      "card-workspace:Open Card Workspace": false
     }
   },
-  "active": "fc1403feca8b11f1",
+  "active": "8cd6cbc62393bb5a",
   "lastOpenFiles": [
-    "New folder",
+    "00_Structure Organisationnelle",
     "Sans titre",
+    "New folder",
     "Sans titre.md",
     "Skills/SKILL.md",
     "Memories/AGENT 1.md",
@@ -298,7 +300,6 @@
     "Orchestratrice Système/AGENT.md",
     "Orchestratrice Système/Alyson Virtuelle.base",
     "Memories/Memories",
-    "Memories",
     "Skills/widgets/SKILL.md",
     "Skills/web/SKILL.md",
     "Skills/tasknotes 1/SKILL.md",
