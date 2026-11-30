@@ -34,9 +34,35 @@
               "icon": "globe-2",
               "title": "ChatGPT"
             }
+          },
+          {
+            "id": "fc1403feca8b11f1",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nouvel onglet"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
+      },
+      {
+        "id": "de1c0dca9df15ed2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "535f545d5f8d6b09",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nouvel onglet"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -234,7 +260,7 @@
       "zk-prefixer:Créer une nouvelle note unique": true
     }
   },
-  "active": "8cd6cbc62393bb5a",
+  "active": "535f545d5f8d6b09",
   "lastOpenFiles": [
     "Sans titre",
     "Sans titre.md",
