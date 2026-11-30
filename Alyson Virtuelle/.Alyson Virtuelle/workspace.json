@@ -4,69 +4,30 @@
     "type": "split",
     "children": [
       {
-        "id": "2713ea312023e812",
-        "type": "split",
+        "id": "c674eb0419c3d37d",
+        "type": "tabs",
         "dimension": 50.76142131979695,
         "children": [
           {
-            "id": "25b6a98d9738a82d",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "fc1403feca8b11f1",
-                "type": "leaf",
-                "state": {
-                  "type": "webviewer",
-                  "state": {
-                    "url": "about:blank",
-                    "mode": "blank"
-                  },
-                  "icon": "globe-2",
-                  "title": "Nouvel afficheur web"
-                }
+            "id": "9299fece412271c5",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
+                "title": "Claude Code",
+                "mode": "webview"
               },
-              {
-                "id": "c3cfbd2f29367832",
-                "type": "leaf",
-                "state": {
-                  "type": "image",
-                  "state": {
-                    "file": "New folder/Image10.png"
-                  },
-                  "icon": "lucide-image",
-                  "title": "Image10"
-                }
-              }
-            ],
-            "currentTab": 1
-          },
-          {
-            "id": "c674eb0419c3d37d",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "9299fece412271c5",
-                "type": "leaf",
-                "state": {
-                  "type": "webviewer",
-                  "state": {
-                    "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
-                    "title": "Alyson Virtuelle - Claude Code",
-                    "mode": "webview"
-                  },
-                  "icon": "globe-2",
-                  "title": "Alyson Virtuelle - Claude Code"
-                }
-              }
-            ]
+              "icon": "globe-2",
+              "title": "Claude Code"
+            }
           }
-        ],
-        "direction": "horizontal"
+        ]
       },
       {
         "id": "de1c0dca9df15ed2",
         "type": "tabs",
-        "dimension": 49.23857868020304,
+        "dimension": 49.23857868020305,
         "children": [
           {
             "id": "535f545d5f8d6b09",
@@ -489,11 +450,11 @@
       }
     ]
   },
-  "active": "2403b69255d349ae",
+  "active": "9299fece412271c5",
   "lastOpenFiles": [
+    "New folder/Image10.png",
     "Orchestratrice/Google.md",
     "ChromeSetup.exe",
-    "New folder/Image10.png",
     "AlysonOS.md",
     "AlysonOS.base",
     "Sans titre 2.md",
@@ -527,7 +488,6 @@
     "Skills/explore-vault/SKILL.md",
     "Skills/conceptrice-syst-me/SKILL.md",
     "Skills/canvas/SKILL.md",
-    "Skills/bases/SKILL.md",
     "Bases De Données/Enregistré/Tâches/Images/database-cover.svg",
     "Bases De Données/Enregistré/Tâches/artwork/database-cover.svg",
     "database/records/Tâches/artwork/database-cover.svg",
