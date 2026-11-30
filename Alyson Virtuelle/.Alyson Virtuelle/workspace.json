@@ -6,6 +6,7 @@
       {
         "id": "2713ea312023e812",
         "type": "split",
+        "dimension": 50.76142131979695,
         "children": [
           {
             "id": "25b6a98d9738a82d",
@@ -23,8 +24,19 @@
                   "icon": "globe-2",
                   "title": "Nouvel afficheur web"
                 }
+              },
+              {
+                "id": "c3cfbd2f29367832",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "Nouvel onglet"
+                }
               }
-            ]
+            ],
+            "currentTab": 1
           },
           {
             "id": "c674eb0419c3d37d",
@@ -52,6 +64,7 @@
       {
         "id": "de1c0dca9df15ed2",
         "type": "tabs",
+        "dimension": 49.23857868020304,
         "children": [
           {
             "id": "535f545d5f8d6b09",
@@ -78,7 +91,8 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 1,
+        "stacked": true
       }
     ],
     "direction": "vertical"
@@ -244,7 +258,9 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {},
+              "state": {
+                "file": "AlysonOS.md"
+              },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -254,7 +270,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -277,8 +294,48 @@
       "card-workspace:Open Card Workspace": false
     }
   },
-  "active": "8cd6cbc62393bb5a",
+  "floating": {
+    "id": "3516597cfe049c86",
+    "type": "floating",
+    "children": [
+      {
+        "id": "d6889e844f91a568",
+        "type": "window",
+        "children": [
+          {
+            "id": "d2fdc86c7ee4b1ef",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "ca21c3555c9b70c1",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "AlysonOS.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "AlysonOS"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 872,
+        "y": 53,
+        "width": 600,
+        "height": 600,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "ca21c3555c9b70c1",
   "lastOpenFiles": [
+    "AlysonOS.md",
     "00_Espace Personnel/Tableau De Bord",
     "00_Espace Personnel",
     "Alyson",
@@ -298,7 +355,6 @@
     "Skills 1/Skills.base",
     "Directrice Générale Système.md",
     "Skills/SKILL 1.md",
-    "Chats/New Chat.chat",
     "Orchestratrice Système/AGENT.md",
     "Skills/widgets/SKILL.md",
     "Skills/web/SKILL.md",

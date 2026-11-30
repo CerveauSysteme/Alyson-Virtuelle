@@ -153,7 +153,7 @@
   "bannerFadeInAnimationDuration": 300,
   "borderRadius": 17,
   "showPinIcon": false,
-  "pinnedImageFolder": "pixel-banner-images",
+  "pinnedImageFolder": "New folder",
   "pinnedImageFilename": "pixel-banner-image",
   "useNoteFilenameForBanner": false,
   "imagePropertyFormat": "image",
