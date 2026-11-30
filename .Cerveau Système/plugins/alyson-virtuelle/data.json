@@ -92,6 +92,12 @@
       "onglets": [
         "Alyson Virtuelle/Alyson Virtuelle/AGENT.md"
       ]
+    },
+    {
+      "nom": "Nouvel espace",
+      "icone": "folder",
+      "dossier": "",
+      "accueil": ""
     }
   ],
   "synchroAuto": true,

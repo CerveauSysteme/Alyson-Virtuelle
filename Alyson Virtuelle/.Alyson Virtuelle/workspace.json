@@ -6,7 +6,7 @@
       {
         "id": "c674eb0419c3d37d",
         "type": "tabs",
-        "dimension": 50.76142131979695,
+        "dimension": 87.30964467005076,
         "children": [
           {
             "id": "9299fece412271c5",
@@ -27,7 +27,7 @@
       {
         "id": "de1c0dca9df15ed2",
         "type": "tabs",
-        "dimension": 49.23857868020305,
+        "dimension": 12.690355329949238,
         "children": [
           {
             "id": "ff258d20f875da08",
@@ -452,11 +452,11 @@
                   "type": "webviewer",
                   "state": {
                     "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY?pairing=9j4b7cd0v7k1",
-                    "title": "Claude Code",
+                    "title": "Alyson Virtuelle - Claude Code",
                     "mode": "webview"
                   },
                   "icon": "globe-2",
-                  "title": "Claude Code"
+                  "title": "Alyson Virtuelle - Claude Code"
                 }
               }
             ]
@@ -472,7 +472,7 @@
       }
     ]
   },
-  "active": "031d9163253e6e17",
+  "active": "ff258d20f875da08",
   "lastOpenFiles": [
     "00_Projets/00_Système Opérationnel/00_Centrale Système",
     "00_Projets/00_Système Opérationnel",
