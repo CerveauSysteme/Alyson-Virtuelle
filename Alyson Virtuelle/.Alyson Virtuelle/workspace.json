@@ -10,6 +10,7 @@
           {
             "id": "635fba04fcf52c96",
             "type": "tabs",
+            "dimension": 64.97005988023952,
             "children": [
               {
                 "id": "04600a6d401311a4",
@@ -36,12 +37,28 @@
                   "icon": "globe-2",
                   "title": "GitHub"
                 }
+              },
+              {
+                "id": "a563199a24cc87f1",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://app.notion.com/p/4160acf0d20280509d75da28e6eb276e",
+                    "title": "(2) Nouvelle page | Notion",
+                    "mode": "webview"
+                  },
+                  "icon": "globe-2",
+                  "title": "(2) Nouvelle page | Notion"
+                }
               }
-            ]
+            ],
+            "currentTab": 2
           },
           {
             "id": "0dd247be0fae717d",
             "type": "tabs",
+            "dimension": 35.029940119760475,
             "children": [
               {
                 "id": "89ad9f77962f058b",
@@ -340,23 +357,8 @@
                   "icon": "lucide-file",
                   "title": "Nouvel onglet"
                 }
-              },
-              {
-                "id": "a563199a24cc87f1",
-                "type": "leaf",
-                "state": {
-                  "type": "webviewer",
-                  "state": {
-                    "url": "https://app.notion.com/p/4160acf0d20280509d75da28e6eb276e",
-                    "title": "(2) Nouvelle page | Notion",
-                    "mode": "webview"
-                  },
-                  "icon": "globe-2",
-                  "title": "(2) Nouvelle page | Notion"
-                }
               }
-            ],
-            "currentTab": 1
+            ]
           },
           {
             "id": "dc2bc65c666f1095",
@@ -629,16 +631,16 @@
       }
     ]
   },
-  "active": "f5ac4d86e840c452",
+  "active": "a563199a24cc87f1",
   "lastOpenFiles": [
-    "Espace Personnel.md",
     "Chats/New Chat 1.chat",
+    "New Chat 1 1.chat",
+    "Espace Personnel.md",
     "Bases De Données/Suivi Des Tâches.md",
     "Alyson Virtuelle -.md",
     "Agents/Memories",
     "Navigateur Web -.md",
     "Navigateur Web.md",
-    "New Chat 1 1.chat",
     "Photos/Image10.png",
     "00_Omnisciente/Sans titre.md",
     "Chats/New Chat.chat",
