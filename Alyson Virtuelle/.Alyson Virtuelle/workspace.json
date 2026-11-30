@@ -339,20 +339,6 @@
                 "type": "tabs",
                 "children": [
                   {
-                    "id": "2bccafa9486f9b95",
-                    "type": "leaf",
-                    "state": {
-                      "type": "webviewer",
-                      "state": {
-                        "url": "https://www.google.com/?hl=fr&zx=1796009278097",
-                        "title": "Google",
-                        "mode": "webview"
-                      },
-                      "icon": "globe-2",
-                      "title": "Google"
-                    }
-                  },
-                  {
                     "id": "5c6480988ec7d0f0",
                     "type": "leaf",
                     "state": {
@@ -386,22 +372,8 @@
                       "title": "Google"
                     },
                     "group": "11f4f5e4cf808a19"
-                  },
-                  {
-                    "id": "d399d9c2a5113573",
-                    "type": "leaf",
-                    "state": {
-                      "type": "webviewer",
-                      "state": {
-                        "url": "about:blank",
-                        "mode": "blank"
-                      },
-                      "icon": "globe-2",
-                      "title": "Nouvel afficheur web"
-                    }
                   }
-                ],
-                "currentTab": 1
+                ]
               },
               {
                 "id": "74e398bbd2e34eb9",
@@ -562,11 +534,85 @@
         "height": 800,
         "maximize": false,
         "zoom": 0
+      },
+      {
+        "id": "ce415d537539d130",
+        "type": "window",
+        "children": [
+          {
+            "id": "46e7673f00766672",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "e8c7f39265ca03af",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Navigateur Web.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Navigateur Web"
+                }
+              },
+              {
+                "id": "2bccafa9486f9b95",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://www.google.com/?hl=fr&zx=1796009278097",
+                    "title": "Google",
+                    "mode": "webview"
+                  },
+                  "icon": "globe-2",
+                  "title": "Google"
+                }
+              },
+              {
+                "id": "d399d9c2a5113573",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "about:blank",
+                    "title": "about:blank",
+                    "mode": "blank"
+                  },
+                  "icon": "globe-2",
+                  "title": "about:blank"
+                }
+              },
+              {
+                "id": "2b7582bb1aab59be",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "Nouvel onglet"
+                }
+              }
+            ],
+            "currentTab": 1,
+            "stacked": true
+          }
+        ],
+        "direction": "vertical",
+        "x": 410,
+        "y": 216,
+        "width": 1100,
+        "height": 600,
+        "maximize": false,
+        "zoom": 0
       }
     ]
   },
-  "active": "d399d9c2a5113573",
+  "active": "2bccafa9486f9b95",
   "lastOpenFiles": [
+    "Navigateur Web.md",
     "Photos/Image10.png",
     "00_Omnisciente/Sans titre.md",
     "Navigateur Web -.md",
