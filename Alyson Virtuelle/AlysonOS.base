@@ -1,6 +1,10 @@
 views:
-  - type: cards
-    name: Vue
+  - type: kanban
+    name: Galerie
+    filters:
+      not:
+        - '!file.hasProperty("author")'
+        - '!file.hasProperty("tags")'
     groupBy:
       property: author
       direction: ASC

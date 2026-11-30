@@ -126,7 +126,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:aliases",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -150,7 +150,8 @@
               "title": "Signets"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -327,9 +328,9 @@
                   "type": "bases",
                   "state": {
                     "file": "AlysonOS.base",
-                    "viewName": "Vue"
+                    "viewName": "Galerie"
                   },
-                  "icon": "lucide-layout-grid",
+                  "icon": "lucide-kanban-square",
                   "title": "AlysonOS"
                 }
               }
@@ -349,6 +350,7 @@
   },
   "active": "2608a7915c6ed1d3",
   "lastOpenFiles": [
+    "Sans titre 1.md",
     "Journal Intime.md",
     "AlysonOS.base",
     "AlysonOS.md",
@@ -386,7 +388,6 @@
     "Agents/Skills/conceptrice-syst-me/SKILL.md",
     "Bases De Données/Directrice Générale Système.md",
     "Bases De Données/Enregistré/Tâches/Images/database-cover.svg",
-    "Cerveau Système/Directrice Générale Système.md",
     "Bases De Données/Enregistré/Tâches/artwork/database-cover.svg",
     "database/records/Tâches/artwork/database-cover.svg",
     "database/records/Task planner/artwork/database-cover.svg"
