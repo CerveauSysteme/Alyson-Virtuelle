@@ -31,14 +31,12 @@
                 "id": "04600a6d401311a4",
                 "type": "leaf",
                 "state": {
-                  "type": "webviewer",
+                  "type": "image",
                   "state": {
-                    "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
-                    "title": "Claude Code",
-                    "mode": "webview"
+                    "file": "Photos/Image10.png"
                   },
-                  "icon": "globe-2",
-                  "title": "Claude Code"
+                  "icon": "lucide-image",
+                  "title": "Image10"
                 }
               },
               {
@@ -196,7 +194,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Omnisciente/Sans titre.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,9 +207,7 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {
-                "file": "00_Omnisciente/Sans titre.md"
-              },
+              "state": {},
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -405,7 +400,8 @@
                       "title": "Nouvel afficheur web"
                     }
                   }
-                ]
+                ],
+                "currentTab": 1
               },
               {
                 "id": "74e398bbd2e34eb9",
@@ -569,10 +565,11 @@
       }
     ]
   },
-  "active": "8cd6cbc62393bb5a",
+  "active": "d399d9c2a5113573",
   "lastOpenFiles": [
-    "Navigateur Web -.md",
+    "Photos/Image10.png",
     "00_Omnisciente/Sans titre.md",
+    "Navigateur Web -.md",
     "Chats/New Chat 1.chat",
     "Chats/New Chat.chat",
     "Centre De Documents.md",
@@ -587,7 +584,6 @@
     "00_Omnisciente/00_",
     "00_Omnisciente",
     "00_Orchestratrice Système/Sans titre",
-    "New folder/Image10.png",
     "Orchestratrice/Google.md",
     "Sans titre 2.md",
     "Skills/SKILL.md",
@@ -607,7 +603,6 @@
     "Skills/manage-skills/SKILL.md",
     "Skills/manage-notes/SKILL.md",
     "Skills/explore-vault/SKILL.md",
-    "Skills/conceptrice-syst-me/SKILL.md",
     "Bases De Données/Enregistré/Tâches/Images/database-cover.svg",
     "Bases De Données/Enregistré/Tâches/artwork/database-cover.svg",
     "database/records/Tâches/artwork/database-cover.svg",
