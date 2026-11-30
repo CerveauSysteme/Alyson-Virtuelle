@@ -135,7 +135,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Chats/New Chat 1.chat",
+                "file": "Sans titre.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Chats/New Chat 1.chat",
+                "file": "Sans titre.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,7 +212,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Chats/New Chat 1.chat"
+                "file": "Sans titre.md"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
@@ -382,6 +382,20 @@
                 "type": "tabs",
                 "children": [
                   {
+                    "id": "508274228bb5271e",
+                    "type": "leaf",
+                    "state": {
+                      "type": "markdown",
+                      "state": {
+                        "file": "Sans titre.md",
+                        "mode": "source",
+                        "source": false
+                      },
+                      "icon": "lucide-file",
+                      "title": "Sans titre"
+                    }
+                  },
+                  {
                     "id": "2403b69255d349ae",
                     "type": "leaf",
                     "state": {
@@ -393,7 +407,8 @@
                       },
                       "icon": "globe-2",
                       "title": "Google"
-                    }
+                    },
+                    "group": "11f4f5e4cf808a19"
                   },
                   {
                     "id": "d399d9c2a5113573",
@@ -408,8 +423,7 @@
                       "title": "Nouvel afficheur web"
                     }
                   }
-                ],
-                "currentTab": 1
+                ]
               },
               {
                 "id": "74e398bbd2e34eb9",
@@ -425,7 +439,8 @@
                       },
                       "icon": "message-square",
                       "title": "New Chat 1"
-                    }
+                    },
+                    "group": "11f4f5e4cf808a19"
                   }
                 ]
               }
@@ -539,10 +554,11 @@
       }
     ]
   },
-  "active": "c20ced66b9d3ed40",
+  "active": "508274228bb5271e",
   "lastOpenFiles": [
-    "Chats/New Chat.chat",
+    "Sans titre.md",
     "Chats/New Chat 1.chat",
+    "Chats/New Chat.chat",
     "Centre De Documents.md",
     "Sans titre",
     "OmniscienteOS.md",
@@ -555,7 +571,6 @@
     "00_Omnisciente/00_",
     "00_Omnisciente",
     "00_Orchestratrice Système/Sans titre",
-    "00_Orchestratrice Système",
     "New folder/Image10.png",
     "Orchestratrice/Google.md",
     "Sans titre 2.md",

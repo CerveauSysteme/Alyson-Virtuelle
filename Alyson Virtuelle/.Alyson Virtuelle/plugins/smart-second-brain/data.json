@@ -183,8 +183,12 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "Sans titre.md",
+      "lastOpenedAt": 1796040947781
+    },
+    {
       "path": "Chats/New Chat 1.chat",
-      "lastOpenedAt": 1796040512294
+      "lastOpenedAt": 1796040868889
     },
     {
       "path": "Chats/New Chat.chat",
@@ -197,10 +201,6 @@
     {
       "path": "OmniscienteOS.md",
       "lastOpenedAt": 1796039195291
-    },
-    {
-      "path": "Sans titre.md",
-      "lastOpenedAt": 1796039054358
     },
     {
       "path": "AlysonOS.md",
