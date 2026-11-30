@@ -1,5 +1,5 @@
 {
-  "espaceActif": 6,
+  "espaceActif": 10,
   "memoriserOnglets": true,
   "masquerCaches": true,
   "espaces": [
@@ -63,7 +63,7 @@
       "dossier": "Alyson Virtuelle",
       "accueil": "Alyson Virtuelle/AGENT.md",
       "onglets": [
-        "Alyson Virtuelle/Alyson Virtuelle/AGENT.md"
+        "Alyson Virtuelle/Bases De Données/Suivi Des Tâches.md"
       ]
     },
     {
@@ -94,9 +94,9 @@
       ]
     },
     {
-      "nom": "Nouvel espace",
+      "nom": "Orchestratrice Système",
       "icone": "folder",
-      "dossier": "",
+      "dossier": "Orchestratrice Système",
       "accueil": ""
     }
   ],
