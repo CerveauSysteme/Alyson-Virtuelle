@@ -97,7 +97,10 @@
       "nom": "Orchestratrice Système",
       "icone": "folder",
       "dossier": "Orchestratrice Système",
-      "accueil": ""
+      "accueil": "",
+      "onglets": [
+        "Alyson Virtuelle/Bases De Données/Suivi Des Tâches.md"
+      ]
     }
   ],
   "synchroAuto": true,
