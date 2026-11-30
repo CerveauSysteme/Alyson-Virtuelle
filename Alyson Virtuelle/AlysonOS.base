@@ -1,3 +1,6 @@
 views:
   - type: cards
     name: Vue
+    groupBy:
+      property: author
+      direction: ASC
