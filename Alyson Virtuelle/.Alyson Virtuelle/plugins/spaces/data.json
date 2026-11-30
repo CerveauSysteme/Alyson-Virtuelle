@@ -24,14 +24,6 @@
   },
   "spaces": [
     {
-      "id": "alyson-virtuelle",
-      "name": "Alyson Virtuelle",
-      "icon": "box",
-      "color": "#fa0663",
-      "root": "Orchestratrice Système",
-      "members": []
-    },
-    {
       "id": "alyson-orchestratrice",
       "name": "Alyson Orchestratrice",
       "icon": "star",

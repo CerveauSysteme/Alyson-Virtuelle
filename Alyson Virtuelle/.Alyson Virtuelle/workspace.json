@@ -4,49 +4,61 @@
     "type": "split",
     "children": [
       {
-        "id": "25b6a98d9738a82d",
-        "type": "tabs",
+        "id": "2713ea312023e812",
+        "type": "split",
         "children": [
           {
-            "id": "133da5158748151e",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
-                "title": "Alyson Virtuelle - Claude Code",
-                "mode": "webview"
+            "id": "25b6a98d9738a82d",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "ff258d20f875da08",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://chatgpt.com/",
+                    "title": "ChatGPT",
+                    "mode": "webview"
+                  },
+                  "icon": "globe-2",
+                  "title": "ChatGPT"
+                }
               },
-              "icon": "globe-2",
-              "title": "Alyson Virtuelle - Claude Code"
-            }
+              {
+                "id": "fc1403feca8b11f1",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "Nouvel onglet"
+                }
+              }
+            ]
           },
           {
-            "id": "ff258d20f875da08",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://chatgpt.com/",
-                "title": "ChatGPT",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "ChatGPT"
-            }
-          },
-          {
-            "id": "fc1403feca8b11f1",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nouvel onglet"
-            }
+            "id": "c674eb0419c3d37d",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "9299fece412271c5",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
+                    "title": "Alyson Virtuelle - Claude Code",
+                    "mode": "webview"
+                  },
+                  "icon": "globe-2",
+                  "title": "Alyson Virtuelle - Claude Code"
+                }
+              }
+            ]
           }
         ],
-        "currentTab": 2
+        "direction": "horizontal"
       },
       {
         "id": "de1c0dca9df15ed2",
@@ -260,8 +272,9 @@
       "zk-prefixer:Créer une nouvelle note unique": true
     }
   },
-  "active": "535f545d5f8d6b09",
+  "active": "8cd6cbc62393bb5a",
   "lastOpenFiles": [
+    "New folder",
     "Sans titre",
     "Sans titre.md",
     "Skills/SKILL.md",
@@ -282,7 +295,6 @@
     "Orchestratrice Système/Alyson Virtuelle.base",
     "Memories/Memories",
     "Memories",
-    "00_",
     "Skills/widgets/SKILL.md",
     "Skills/web/SKILL.md",
     "Skills/tasknotes 1/SKILL.md",
