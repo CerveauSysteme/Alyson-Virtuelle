@@ -14,7 +14,7 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
+                "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY?overviewDoc=artifact%3Ab5dc8b89-68c7-4cb1-b3fa-c8dd93bfacef",
                 "title": "Alyson Virtuelle - Claude Code",
                 "mode": "webview"
               },
@@ -436,10 +436,43 @@
         "height": 600,
         "maximize": true,
         "zoom": 0
+      },
+      {
+        "id": "df9669e55c1a4e97",
+        "type": "window",
+        "children": [
+          {
+            "id": "7796bab80cc56241",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "031d9163253e6e17",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY?pairing=9j4b7cd0v7k1",
+                    "title": "Claude Code",
+                    "mode": "blank"
+                  },
+                  "icon": "globe-2",
+                  "title": "Claude Code"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 448,
+        "y": 116,
+        "width": 1024,
+        "height": 800,
+        "maximize": false,
+        "zoom": 0
       }
     ]
   },
-  "active": "8cd6cbc62393bb5a",
+  "active": "031d9163253e6e17",
   "lastOpenFiles": [
     "00_Projets/00_Système Opérationnel/00_Centrale Système",
     "00_Projets/00_Système Opérationnel",
