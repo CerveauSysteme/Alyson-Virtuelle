@@ -133,6 +133,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Navigateur Web.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -194,6 +195,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Navigateur Web.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -207,7 +209,9 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {},
+              "state": {
+                "file": "Navigateur Web.md"
+              },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -572,20 +576,6 @@
                 }
               },
               {
-                "id": "d399d9c2a5113573",
-                "type": "leaf",
-                "state": {
-                  "type": "webviewer",
-                  "state": {
-                    "url": "about:blank",
-                    "title": "about:blank",
-                    "mode": "blank"
-                  },
-                  "icon": "globe-2",
-                  "title": "about:blank"
-                }
-              },
-              {
                 "id": "2b7582bb1aab59be",
                 "type": "leaf",
                 "state": {
@@ -596,7 +586,6 @@
                 }
               }
             ],
-            "currentTab": 1,
             "stacked": true
           }
         ],
@@ -610,7 +599,7 @@
       }
     ]
   },
-  "active": "2bccafa9486f9b95",
+  "active": "e8c7f39265ca03af",
   "lastOpenFiles": [
     "Navigateur Web.md",
     "Photos/Image10.png",
