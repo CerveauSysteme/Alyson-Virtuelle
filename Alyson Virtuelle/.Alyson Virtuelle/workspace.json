@@ -12,27 +12,16 @@
             "type": "tabs",
             "children": [
               {
-                "id": "ff258d20f875da08",
+                "id": "fc1403feca8b11f1",
                 "type": "leaf",
                 "state": {
                   "type": "webviewer",
                   "state": {
-                    "url": "https://chatgpt.com/",
-                    "title": "ChatGPT",
-                    "mode": "webview"
+                    "url": "about:blank",
+                    "mode": "blank"
                   },
                   "icon": "globe-2",
-                  "title": "ChatGPT"
-                }
-              },
-              {
-                "id": "fc1403feca8b11f1",
-                "type": "leaf",
-                "state": {
-                  "type": "empty",
-                  "state": {},
-                  "icon": "lucide-file",
-                  "title": "Nouvel onglet"
+                  "title": "Nouvel afficheur web"
                 }
               }
             ]
@@ -73,8 +62,23 @@
               "icon": "lucide-file",
               "title": "Nouvel onglet"
             }
+          },
+          {
+            "id": "ff258d20f875da08",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://chatgpt.com/",
+                "title": "ChatGPT",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "ChatGPT"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -272,7 +276,7 @@
       "zk-prefixer:Créer une nouvelle note unique": true
     }
   },
-  "active": "8cd6cbc62393bb5a",
+  "active": "fc1403feca8b11f1",
   "lastOpenFiles": [
     "New folder",
     "Sans titre",
