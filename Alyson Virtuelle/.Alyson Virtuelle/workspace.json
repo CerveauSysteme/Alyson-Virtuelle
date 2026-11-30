@@ -6,7 +6,7 @@
       {
         "id": "c674eb0419c3d37d",
         "type": "tabs",
-        "dimension": 87.30964467005076,
+        "dimension": 83.81979695431471,
         "children": [
           {
             "id": "9299fece412271c5",
@@ -14,7 +14,7 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY?overviewDoc=artifact%3Ab5dc8b89-68c7-4cb1-b3fa-c8dd93bfacef",
+                "url": "https://claude.ai/code/project/chan_01HvhPov6x7veLT87ZiLYPQY",
                 "title": "Alyson Virtuelle - Claude Code",
                 "mode": "webview"
               },
@@ -27,20 +27,20 @@
       {
         "id": "de1c0dca9df15ed2",
         "type": "tabs",
-        "dimension": 12.690355329949238,
+        "dimension": 16.18020304568528,
         "children": [
           {
             "id": "ff258d20f875da08",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "markdown",
               "state": {
-                "url": "https://chatgpt.com/",
-                "title": "ChatGPT",
-                "mode": "webview"
+                "file": "AlysonOS.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "globe-2",
-              "title": "ChatGPT"
+              "icon": "lucide-file",
+              "title": "AlysonOS"
             }
           }
         ],
@@ -210,7 +210,9 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {},
+              "state": {
+                "file": "AlysonOS.md"
+              },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
