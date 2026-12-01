@@ -14,13 +14,13 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://app.notion.com/p/Configuration-et-instructions-de-Claude-4280acf0d20280499288d99884384308",
-                "title": "(2) Configuration et instructions de Claude | Notion",
+                "url": "https://app.notion.com/p/Orchestratrice-Syst-me-4290acf0d202802e90c5eee9f31b72f2",
+                "title": "(2) Orchestratrice Système | Notion",
                 "mode": "webview"
               },
               "pinned": true,
               "icon": "globe-2",
-              "title": "(2) Configuration et instructions de Claude | Notion"
+              "title": "(2) Orchestratrice Système | Notion"
             }
           },
           {
@@ -48,8 +48,19 @@
               "icon": "message-square",
               "title": "New Chat 1 1"
             }
+          },
+          {
+            "id": "37cacd4eb991f726",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nouvel onglet"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -398,7 +409,7 @@
       }
     ]
   },
-  "active": "a563199a24cc87f1",
+  "active": "37cacd4eb991f726",
   "lastOpenFiles": [
     "New Chat 1 1.chat",
     "Agents/Skills/spaces/SKILL.md",
