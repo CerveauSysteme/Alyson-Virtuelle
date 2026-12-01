@@ -1,0 +1,13 @@
+views:
+  - type: table
+    name: Vue
+    filters:
+      and:
+        - file.inFolder("10_Organisation")
+        - and:
+            - file.inFolder("10_Organisation")
+        - and:
+            - file.inFolder("10_Organisation")
+    sort:
+      - property: file.name
+        direction: ASC
