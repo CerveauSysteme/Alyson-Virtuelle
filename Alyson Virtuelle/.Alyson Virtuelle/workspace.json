@@ -41,25 +41,18 @@
             "id": "ea98f7844b1cb0f2",
             "type": "leaf",
             "state": {
-              "type": "smart-second-brain-chat",
+              "type": "markdown",
               "state": {
-                "file": "New Chat 1 1.chat"
+                "file": "Memories/AGENT 1.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "message-square",
-              "title": "New Chat 1 1"
-            }
-          },
-          {
-            "id": "37cacd4eb991f726",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
               "icon": "lucide-file",
-              "title": "Nouvel onglet"
+              "title": "AGENT 1"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -137,6 +130,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Memories/AGENT 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -198,6 +192,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Memories/AGENT 1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -211,7 +206,9 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {},
+              "state": {
+                "file": "Memories/AGENT 1.md"
+              },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -375,10 +372,13 @@
       }
     ]
   },
-  "active": "a563199a24cc87f1",
+  "active": "ea98f7844b1cb0f2",
   "lastOpenFiles": [
-    "Navigateur Web -.md",
     "New Chat 1 1.chat",
+    "Alyson Virtuelle/Structure Entreprise.md",
+    "Alyson Virtuelle/diagram (1).svg",
+    "Alyson Virtuelle/diagram.svg",
+    "Navigateur Web -.md",
     "Agents/Skills/spaces/SKILL.md",
     "Agents/Skills/spaces",
     "Agents/Skills",
@@ -388,9 +388,6 @@
     "Chats/New Chat 1.chat",
     "Chats/New Chat.chat",
     "Direction Générale & Orchestration _.md",
-    "Alyson Virtuelle/diagram.svg",
-    "Alyson Virtuelle/diagram (1).svg",
-    "Alyson Virtuelle/Structure Entreprise.md",
     "00_Système Des Opérations",
     "Alyson Virtuelle",
     "OmniscienteOS.md",
