@@ -55,12 +55,14 @@
             "id": "b5e7810fc92845c1",
             "type": "leaf",
             "state": {
-              "type": "smart-second-brain-chat",
+              "type": "markdown",
               "state": {
-                "file": "New Chat 1 1.chat"
+                "file": "Memories/AGENT 1.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "message-square",
-              "title": "New Chat 1 1"
+              "icon": "lucide-file",
+              "title": "AGENT 1"
             }
           }
         ],
@@ -142,7 +144,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "New Chat 1 1.chat",
+                "file": "Memories/AGENT 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -204,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "New Chat 1 1.chat",
+                "file": "Memories/AGENT 1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -219,40 +221,14 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "New Chat 1 1.chat"
+                "file": "Memories/AGENT 1.md"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
-          },
-          {
-            "id": "3a8b88c743115447",
-            "type": "leaf",
-            "state": {
-              "type": "folder-card-view",
-              "state": {},
-              "icon": "card-workspace",
-              "title": "Card Workspace"
-            }
           }
         ],
-        "currentTab": 6
-      },
-      {
-        "id": "18b18a2a346f555f",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "3fba314b961b8aa3",
-            "type": "leaf",
-            "state": {
-              "type": "oh-my-claudian-view",
-              "state": {},
-              "icon": "bot",
-              "title": "Oh My Claudian"
-            }
-          }
-        ]
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -370,10 +346,10 @@
       }
     ]
   },
-  "active": "b5e7810fc92845c1",
+  "active": "8cd6cbc62393bb5a",
   "lastOpenFiles": [
-    "Sans titre 2.md",
     "New Chat 1 1.chat",
+    "Sans titre 2.md",
     "OmniscienteOS.md",
     "Memories/AGENT 1.md",
     "Navigateur Web -.md",

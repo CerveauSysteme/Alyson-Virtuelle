@@ -272,6 +272,10 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "Memories/AGENT 1.md",
+      "lastOpenedAt": 1796113646867
+    },
+    {
       "path": "New Chat 1 1.chat",
       "lastOpenedAt": 1796111686198
     },
@@ -282,10 +286,6 @@
     {
       "path": "OmniscienteOS.md",
       "lastOpenedAt": 1796111678943
-    },
-    {
-      "path": "Memories/AGENT 1.md",
-      "lastOpenedAt": 1796111674935
     },
     {
       "path": "Navigateur Web -.md",
