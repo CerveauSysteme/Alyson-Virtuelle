@@ -25,14 +25,12 @@
             "id": "a5685f3a4009cd0e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Alyson Virtuelle/Sans titre.md",
-                "mode": "source",
-                "source": false
+                "file": "Alyson Virtuelle/diagram.svg"
               },
-              "icon": "lucide-file",
-              "title": "Sans titre"
+              "icon": "lucide-image",
+              "title": "diagram"
             }
           }
         ],
@@ -150,7 +148,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Alyson Virtuelle/Sans titre.md",
+                "file": "Alyson Virtuelle/diagram.svg",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -212,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Alyson Virtuelle/Sans titre.md",
+                "file": "Alyson Virtuelle/diagram.svg",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -227,7 +225,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Alyson Virtuelle/Sans titre.md"
+                "file": "Alyson Virtuelle/diagram.svg"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
@@ -427,9 +425,9 @@
   },
   "active": "a5685f3a4009cd0e",
   "lastOpenFiles": [
-    "Direction Générale & Orchestration _.md",
-    "Alyson Virtuelle/Sans titre.md",
     "Alyson Virtuelle/diagram (1).svg",
+    "Alyson Virtuelle/Structure Entreprise.md",
+    "Direction Générale & Orchestration _.md",
     "00_Système Des Opérations",
     "Alyson Virtuelle/diagram.svg",
     "Alyson Virtuelle",
@@ -465,7 +463,6 @@
     "Skills/web/SKILL.md",
     "Skills/tasknotes 1/SKILL.md",
     "Skills/spaces/SKILL.md",
-    "Skills/objectif/SKILL.md",
     "Bases De Données/Enregistré/Tâches/Images/database-cover.svg",
     "Bases De Données/Enregistré/Tâches/artwork/database-cover.svg",
     "database/records/Tâches/artwork/database-cover.svg",
