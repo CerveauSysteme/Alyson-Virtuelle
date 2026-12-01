@@ -137,12 +137,16 @@
     },
     "01a22fc9-2a47-7319-a844-9665ce1f8edc": {
       "id": "01a22fc9-2a47-7319-a844-9665ce1f8edc",
-      "name": "New Agent",
+      "name": "Agent",
       "icon": "brain",
       "chatModel": null,
       "summarizationModel": null,
       "titleModel": null,
-      "skills": {},
+      "skills": {
+        "spaces": {
+          "enabled": true
+        }
+      },
       "toolsConfig": {
         "search_notes": {
           "enabled": true,
@@ -215,7 +219,10 @@
         }
       },
       "mcpServers": {},
-      "subAgentIds": []
+      "subAgentIds": [],
+      "pluginExecTools": {
+        "exec:spaces": true
+      }
     }
   },
   "defaultAgentId": "default-agent",
