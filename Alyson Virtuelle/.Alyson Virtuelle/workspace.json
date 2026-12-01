@@ -14,13 +14,13 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://app.notion.com/p/Omnisciente-4240acf0d202806c9a59f0639d84cb71",
-                "title": "(2) Omnisciente | Notion",
+                "url": "https://app.notion.com/p/Configuration-et-instructions-de-Claude-4280acf0d20280499288d99884384308",
+                "title": "(2) Configuration et instructions de Claude | Notion",
                 "mode": "webview"
               },
               "pinned": true,
               "icon": "globe-2",
-              "title": "(2) Omnisciente | Notion"
+              "title": "(2) Configuration et instructions de Claude | Notion"
             }
           },
           {
@@ -49,8 +49,7 @@
               "title": "New Chat 1 1"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -128,7 +127,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "New Chat 1 1.chat",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,7 +188,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "New Chat 1 1.chat",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,9 +201,7 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {
-                "file": "New Chat 1 1.chat"
-              },
+              "state": {},
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -403,8 +398,9 @@
       }
     ]
   },
-  "active": "ea98f7844b1cb0f2",
+  "active": "a563199a24cc87f1",
   "lastOpenFiles": [
+    "New Chat 1 1.chat",
     "Agents/Skills/spaces/SKILL.md",
     "Agents/Skills/spaces",
     "Agents/Skills",
@@ -419,7 +415,6 @@
     "Alyson Virtuelle/Structure Entreprise.md",
     "00_Système Des Opérations",
     "Alyson Virtuelle",
-    "New Chat 1 1.chat",
     "OmniscienteOS.md",
     "Bases De Données/Suivi Des Tâches.md",
     "Espace Personnel.md",
@@ -443,7 +438,6 @@
     "Orchestratrice Système/AGENT.md",
     "Skills/widgets/SKILL.md",
     "Skills/web/SKILL.md",
-    "Skills/tasknotes 1/SKILL.md",
     "Bases De Données/Enregistré/Tâches/Images/database-cover.svg",
     "Bases De Données/Enregistré/Tâches/artwork/database-cover.svg",
     "database/records/Tâches/artwork/database-cover.svg",
