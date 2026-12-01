@@ -59,8 +59,7 @@
               "title": "Nouvel onglet"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -376,7 +375,7 @@
       }
     ]
   },
-  "active": "37cacd4eb991f726",
+  "active": "a563199a24cc87f1",
   "lastOpenFiles": [
     "Navigateur Web -.md",
     "New Chat 1 1.chat",
