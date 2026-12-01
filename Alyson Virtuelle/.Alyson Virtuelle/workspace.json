@@ -57,12 +57,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Memories/AGENT 1.md",
+                "file": "Bases De Données/Suivi Des Tâches.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AGENT 1"
+              "title": "Suivi Des Tâches"
             }
           }
         ],
@@ -144,7 +144,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Memories/AGENT 1.md",
+                "file": "Bases De Données/Suivi Des Tâches.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -206,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Memories/AGENT 1.md",
+                "file": "Bases De Données/Suivi Des Tâches.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -221,7 +221,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Memories/AGENT 1.md"
+                "file": "Bases De Données/Suivi Des Tâches.md"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
@@ -346,12 +346,14 @@
       }
     ]
   },
-  "active": "8cd6cbc62393bb5a",
+  "active": "b5e7810fc92845c1",
   "lastOpenFiles": [
+    "Memories/AGENT 1.md",
+    "Bases De Données/Enregistré/Tâches/Tâches.base",
+    "Bases De Données/Enregistré/Tâches/Prepare the next milestone.md",
     "New Chat 1 1.chat",
     "Sans titre 2.md",
     "OmniscienteOS.md",
-    "Memories/AGENT 1.md",
     "Navigateur Web -.md",
     "Navigateur Web.md",
     "Journal Intime.md",
@@ -374,11 +376,9 @@
     "00_Système Des Opérations",
     "Alyson Virtuelle",
     "Bases De Données/Suivi Des Tâches.md",
-    "Agents/Memories",
     "00_Omnisciente/Sans titre.md",
     "Orchestratrice/Google.md",
     "Skills/SKILL.md",
-    "Bases De Données/Enregistré/Tâches/Prepare the next milestone.md",
     "Bases De Données/Enregistré/Tâches/Untitled 1.md",
     "Bases De Données/Enregistré/Tâches/Untitled.md",
     "Directrice Générale Système.md",
