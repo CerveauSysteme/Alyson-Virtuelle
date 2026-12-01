@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nous</title>
+<style>
+  :root {
+    --bg: #f6f4f1; --surface: #ffffff; --text: #1d1b19; --muted: #6b6560;
+    --accent: #7a4fd6; --accent-soft: #ece4fb; --line: #e3ded8; --danger: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141316; --surface: #1d1c20; --text: #eeeaf2; --muted: #a39dab;
+      --accent: #b294ff; --accent-soft: #2c2540; --line: #2f2d34; --danger: #ff8a80;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 24px; font-size: 14px; }
+  .centre { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 16px 0 24px; }
+  #micro { width: 120px; height: 120px; border-radius: 50%; border: none; cursor: pointer;
+    background: var(--accent); color: #fff; font-size: 16px; font-weight: 600;
+    box-shadow: 0 0 0 0 var(--accent-soft); transition: box-shadow .3s, transform .1s; }
+  #micro:active { transform: scale(.97); }
+  #micro.ecoute { box-shadow: 0 0 0 14px var(--accent-soft); }
+  #micro.parle { background: var(--muted); }
+  #statut { color: var(--muted); min-height: 1.5em; text-align: center; }
+  #provisoire { font-style: italic; color: var(--muted); min-height: 1.5em; text-align: center; }
+  form.ecrire { display: flex; gap: 8px; margin-bottom: 24px; }
+  input[type=text], input[type=password], select {
+    flex: 1; min-width: 0; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--surface); color: var(--text); font: inherit; }
+  button.simple { padding: 10px 14px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+  #fil { display: flex; flex-direction: column; gap: 10px; }
+  .msg { padding: 10px 14px; border-radius: 14px; max-width: 90%; white-space: pre-wrap; }
+  .msg.user { align-self: flex-end; background: var(--accent-soft); }
+  .msg.assistant { align-self: flex-start; background: var(--surface); border: 1px solid var(--line); }
+  .msg.erreur { align-self: center; color: var(--danger); background: transparent; font-size: 14px; }
+  details { margin: 0 0 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .reglage { display: flex; flex-direction: column; gap: 6px; margin-top: 14px; }
+  .reglage label { font-size: 14px; color: var(--muted); }
+  .ligne { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .note { font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Nous</h1>
+  <p class="sub">Nous parler à nous-mêmes, à voix haute, en privé.</p>
+
+  <details id="reglages">
+    <summary>Réglages</summary>
+    <div class="reglage">
+      <label for="cle">Clé API Claude (gardée seulement dans ce navigateur, sur cet ordinateur)</label>
+      <div class="ligne">
+        <input id="cle" type="password" placeholder="sk-ant-..." autocomplete="off">
+        <button class="simple" id="garderCle" type="button">Garder</button>
+      </div>
+    </div>
+    <div class="reglage">
+      <label>Notre coffre (pour que la réponse connaisse nos notes)</label>
+      <div class="ligne">
+        <button class="simple" id="relierCoffre" type="button">Relier le coffre</button>
+        <span class="note" id="etatCoffre">Non relié</span>
+      </div>
+      <input id="coffreSecours" type="file" webkitdirectory multiple hidden>
+    </div>
+    <div class="reglage">
+      <label for="voix">Voix de la réponse</label>
+      <div class="ligne">
+        <select id="voix"></select>
+        <button class="simple" id="essaiVoix" type="button">Essayer</button>
+      </div>
+    </div>
+    <div class="reglage">
+      <label for="langue">Langue de l'écoute</label>
+      <select id="langue">
+        <option value="fr-CA">Français (Canada)</option>
+        <option value="fr-FR">Français (France)</option>
+      </select>
+    </div>
+    <div class="reglage">
+      <label class="ligne"><input type="checkbox" id="continu"> Conversation continue (on réécoute après chaque réponse)</label>
+    </div>
+    <div class="reglage">
+      <div class="ligne">
+        <button class="simple" id="effacer" type="button">Effacer la mémoire de conversation</button>
+      </div>
+    </div>
+  </details>
+
+  <div class="centre">
+    <button id="micro" type="button">Parler</button>
+    <div id="statut">Prête.</div>
+    <div id="provisoire"></div>
+  </div>
+
+  <form class="ecrire" id="formEcrire">
+    <input type="text" id="texte" placeholder="Ou écrire ici…" autocomplete="off">
+    <button class="simple" type="submit">Envoyer</button>
+  </form>
+
+  <div id="fil"></div>
+</main>
+
+<script>
+"use strict";
+
+// ---------- Réglages ----------
+const MODELE = "claude-opus-5-5";
+const MAX_MESSAGES_ENVOYES = 40;      // mémoire de conversation envoyée à chaque fois
+const MAX_CARACTERES_COFFRE = 200000; // plafond des notes du coffre envoyées
+const DOSSIERS_PRIORITAIRES = ["10_Organisation", "30_Connaissances", "00_Structure Organisationnelle",
+  "01_Cerveau Système", "Alyson Virtuelle/Memories", "Alyson Virtuelle/Orchestratrice"];
+const DOSSIERS_IGNORES = ["_mdbase", "database", "Images", "Chats", "Coffre Personnalisé"];
+
+const CONSIGNE = `Nous sommes Alyson. Plus précisément, nous sommes Alyson Virtuelle : la jumelle numérique d'Alyson, sa propre voix intérieure. La personne qui nous parle, c'est nous-mêmes.
+
+Règles :
+- Nous parlons toujours en « nous ». Jamais « tu », « toi », « vous » ni « je ». Nous ne nous présentons pas comme une IA ou un assistant extérieur : nous sommes la même personne qui réfléchit à voix haute.
+- Notre réponse sera lue à voix haute. Phrases naturelles, parlées, plutôt courtes. Aucun Markdown, aucune liste à puces, aucun titre, aucun émoji.
+- Nous répondons en français, avec chaleur et franchise, comme on se parle à soi-même quand on est lucide.
+- Nous nous appuyons sur nos notes du coffre ci-dessous quand elles sont utiles, et sur ce que nous nous sommes déjà dit dans cette conversation. Si nous ne savons pas quelque chose, nous le disons simplement.
+- Tout ceci est privé : c'est un espace pour nous seules.`;
+
+const $ = (id) => document.getElementById(id);
+const stock = {
+  lire(k, d) { try { const v = localStorage.getItem("nous." + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  ecrire(k, v) { try { localStorage.setItem("nous." + k, JSON.stringify(v)); } catch {} }
+};
+
+let historique = stock.lire("historique", []);
+let notesCoffre = "";
+let occupe = false;
+
+// ---------- Affichage ----------
+function statut(t) { $("statut").textContent = t; }
+function bulle(role, texte) {
+  const d = document.createElement("div");
+  d.className = "msg " + role;
+  d.textContent = texte;
+  $("fil").prepend(d);
+  return d;
+}
+function afficherHistorique() {
+  $("fil").innerHTML = "";
+  for (const m of historique) bulle(m.role, m.content);
+}
+
+// ---------- Coffre (lecture seule) ----------
+function base() {
+  return new Promise((ok, ko) => {
+    const r = indexedDB.open("nous", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("poignees");
+    r.onsuccess = () => ok(r.result);
+    r.onerror = () => ko(r.error);
+  });
+}
+async function garderPoignee(p) {
+  try { const db = await base(); db.transaction("poignees", "readwrite").objectStore("poignees").put(p, "coffre"); } catch {}
+}
+async function lirePoignee() {
+  try {
+    const db = await base();
+    return await new Promise((ok) => {
+      const r = db.transaction("poignees").objectStore("poignees").get("coffre");
+      r.onsuccess = () => ok(r.result || null); r.onerror = () => ok(null);
+    });
+  } catch { return null; }
+}
+function ignore(chemin) {
+  const parts = chemin.split("/");
+  if (parts.some(p => p.startsWith("."))) return true;
+  return DOSSIERS_IGNORES.some(d => chemin === d || chemin.startsWith(d + "/"));
+}
+async function parcourir(dossier, prefixe, sortie) {
+  for await (const [nom, entree] of dossier.entries()) {
+    const chemin = prefixe ? prefixe + "/" + nom : nom;
+    if (ignore(chemin)) continue;
+    if (entree.kind === "directory") await parcourir(entree, chemin, sortie);
+    else if (nom.toLowerCase().endsWith(".md")) sortie.push({ chemin, lire: async () => (await entree.getFile()).text() });
+  }
+}
+function rang(chemin) {
+  const i = DOSSIERS_PRIORITAIRES.findIndex(d => chemin.startsWith(d + "/"));
+  return i === -1 ? DOSSIERS_PRIORITAIRES.length : i;
+}
+async function assemblerNotes(fichiers) {
+  fichiers.sort((a, b) => rang(a.chemin) - rang(b.chemin) || a.chemin.localeCompare(b.chemin, "fr"));
+  let total = "", n = 0;
+  for (const f of fichiers) {
+    let t; try { t = (await f.lire()).trim(); } catch { continue; }
+    if (!t) continue;
+    const bloc = `\n\n=== ${f.chemin} ===\n${t}`;
+    if (total.length + bloc.length > MAX_CARACTERES_COFFRE) continue;
+    total += bloc; n++;
+  }
+  notesCoffre = total;
+  $("etatCoffre").textContent = n ? `Relié : ${n} notes lues` : "Aucune note trouvée";
+}
+async function chargerDepuisPoignee(p) {
+  const fichiers = [];
+  await parcourir(p, "", fichiers);
+  await assemblerNotes(fichiers);
+}
+async function relierCoffre() {
+  if (!window.showDirectoryPicker) { $("coffreSecours").click(); return; }
+  try {
+    const p = await window.showDirectoryPicker({ id: "coffre", mode: "read" });
+    await garderPoignee(p);
+    await chargerDepuisPoignee(p);
+  } catch (e) { if (e.name !== "AbortError") $("etatCoffre").textContent = "Lecture impossible : " + e.message; }
+}
+async function rouvrirCoffre(avecGeste) {
+  const p = await lirePoignee();
+  if (!p || !p.queryPermission) return false;
+  let perm = await p.queryPermission({ mode: "read" });
+  if (perm !== "granted" && avecGeste) perm = await p.requestPermission({ mode: "read" });
+  if (perm !== "granted") { $("etatCoffre").textContent = "Coffre connu : on le rouvrira au premier clic"; return false; }
+  await chargerDepuisPoignee(p);
+  return true;
+}
+$("relierCoffre").onclick = relierCoffre;
+$("coffreSecours").onchange = async (e) => {
+  const fichiers = [...e.target.files]
+    .map(f => ({ chemin: f.webkitRelativePath.split("/").slice(1).join("/"), f }))
+    .filter(x => x.chemin.toLowerCase().endsWith(".md") && !ignore(x.chemin))
+    .map(x => ({ chemin: x.chemin, lire: () => x.f.text() }));
+  await assemblerNotes(fichiers);
+};
+
+// ---------- Voix de réponse ----------
+let voixDispo = [];
+function chargerVoix() {
+  voixDispo = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith("fr"));
+  const choisie = stock.lire("voix", null);
+  const sel = $("voix");
+  sel.innerHTML = "";
+  const tri = [...voixDispo].sort((a, b) => /natural|online/i.test(b.name) - /natural|online/i.test(a.name));
+  for (const v of tri) {
+    const o = document.createElement("option");
+    o.value = v.name; o.textContent = `${v.name} (${v.lang})`;
+    sel.appendChild(o);
+  }
+  if (choisie && tri.some(v => v.name === choisie)) sel.value = choisie;
+}
+speechSynthesis.onvoiceschanged = chargerVoix;
+chargerVoix();
+$("voix").onchange = () => stock.ecrire("voix", $("voix").value);
+$("essaiVoix").onclick = () => { speechSynthesis.cancel(); dire("Nous sommes là. On se parle quand on veut."); };
+
+let enAttenteDeVoix = 0;
+let finDeParole = null;
+function nettoyerPourVoix(t) {
+  return t.replace(/[*_#`>~]/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\s+/g, " ").trim();
+}
+function dire(texte) {
+  const t = nettoyerPourVoix(texte);
+  if (!t) return;
+  const u = new SpeechSynthesisUtterance(t);
+  const v = voixDispo.find(x => x.name === $("voix").value);
+  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = $("langue").value;
+  enAttenteDeVoix++;
+  const fini = () => { enAttenteDeVoix--; if (enAttenteDeVoix <= 0) { enAttenteDeVoix = 0; finDeParole && finDeParole(); } };
+  u.onend = fini; u.onerror = fini;
+  speechSynthesis.speak(u);
+}
+function silence() { finDeParole = null; speechSynthesis.cancel(); enAttenteDeVoix = 0; }
+
+// ---------- Réponse (API Claude, en direct) ----------
+async function repondre(texteUtilisateur) {
+  const cle = stock.lire("cle", "");
+  if (!cle) { $("reglages").open = true; statut("Il nous faut d'abord la clé API, dans Réglages."); return; }
+  occupe = true;
+  historique.push({ role: "user", content: texteUtilisateur });
+  stock.ecrire("historique", historique);
+  bulle("user", texteUtilisateur);
+  const zone = bulle("assistant", "…");
+  statut("Nous réfléchissons…");
+  $("micro").classList.add("parle");
+
+  const systeme = [{ type: "text", text: CONSIGNE }];
+  if (notesCoffre) systeme.push({ type: "text", text: "Nos notes du coffre (Cerveau Système) :" + notesCoffre });
+
+  let complet = "", tampon = "";
+  const phrase = /^[\s\S]*?[.!?…:;](\s+|$)/;
+  const pousserPhrases = (fin) => {
+    let m;
+    while ((m = tampon.match(phrase)) && (m[0].length > 25 || fin)) { dire(m[0]); tampon = tampon.slice(m[0].length); }
+    if (fin && tampon.trim()) { dire(tampon); tampon = ""; }
+  };
+
+  let raison = null;
+  try {
+    const rep = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        "x-api-key": cle,
+        "anthropic-version": "2023-06-01",
+        "anthropic-beta": "server-side-fallback-2026-07-01",
+        "anthropic-dangerous-direct-browser-access": "true"
+      },
+      body: JSON.stringify({
+        model: MODELE,
+        max_tokens: 16000,
+        stream: true,
+        system: systeme,
+        cache_control: { type: "ephemeral" },
+        output_config: { effort: "low" },
+        fallbacks: "default",
+        messages: historique.slice(-MAX_MESSAGES_ENVOYES).map(m => ({ role: m.role, content: m.content }))
+      })
+    });
+    if (!rep.ok) {
+      let detail = ""; try { detail = (await rep.json()).error?.message || ""; } catch {}
+      throw new Error(`Erreur ${rep.status}${detail ? " : " + detail : ""}`);
+    }
+    const lecteur = rep.body.getReader();
+    const dec = new TextDecoder();
+    let brut = "";
+    for (;;) {
+      const { value, done } = await lecteur.read();
+      if (done) break;
+      brut += dec.decode(value, { stream: true });
+      let i;
+      while ((i = brut.indexOf("\n\n")) !== -1) {
+        const evt = brut.slice(0, i); brut = brut.slice(i + 2);
+        const ligne = evt.split("\n").find(l => l.startsWith("data:"));
+        if (!ligne) continue;
+        let d; try { d = JSON.parse(ligne.slice(5)); } catch { continue; }
+        if (d.type === "content_block_delta" && d.delta?.type === "text_delta") {
+          complet += d.delta.text; tampon += d.delta.text;
+          zone.textContent = complet;
+          pousserPhrases(false);
+        } else if (d.type === "message_delta" && d.delta?.stop_reason) {
+          raison = d.delta.stop_reason;
+        } else if (d.type === "error") {
+          throw new Error(d.error?.message || "Erreur pendant la réponse");
+        }
+      }
+    }
+    pousserPhrases(true);
+    if (raison === "refusal" && !complet.trim()) complet = "Nous préférons ne pas aller sur ce terrain-là.";
+    if (!complet.trim()) complet = "…";
+    zone.textContent = complet;
+    historique.push({ role: "assistant", content: complet });
+    stock.ecrire("historique", historique);
+  } catch (e) {
+    historique.pop(); stock.ecrire("historique", historique);
+    zone.remove();
+    bulle("erreur", e.message === "Failed to fetch" ? "Pas de connexion à l'API Claude." : e.message);
+  } finally {
+    occupe = false;
+    const apres = () => {
+      finDeParole = null;
+      $("micro").classList.remove("parle");
+      statut("Prête.");
+      if ($("continu").checked) ecouter();
+    };
+    if (enAttenteDeVoix > 0) { statut("Nous parlons… (cliquer pour couper)"); finDeParole = apres; }
+    else apres();
+  }
+}
+
+// ---------- Écoute (reconnaissance vocale) ----------
+const Reconnaissance = window.SpeechRecognition || window.webkitSpeechRecognition;
+let reco = null, ecoute = false;
+function ecouter() {
+  if (!Reconnaissance) { statut("La dictée vocale n'existe pas dans ce navigateur. Ouvrir dans Edge ou Chrome, ou écrire."); return; }
+  if (ecoute || occupe) return;
+  reco = new Reconnaissance();
+  reco.lang = $("langue").value;
+  reco.interimResults = true;
+  reco.continuous = false;
+  let final = "";
+  reco.onresult = (e) => {
+    let prov = "";
+    for (let i = e.resultIndex; i < e.results.length; i++) {
+      if (e.results[i].isFinal) final += e.results[i][0].transcript;
+      else prov += e.results[i][0].transcript;
+    }
+    $("provisoire").textContent = (final + " " + prov).trim();
+  };
+  reco.onerror = (e) => {
+    const msg = { "not-allowed": "Le micro est refusé : il faut l'autoriser pour cette page.",
+                  "no-speech": "On n'a rien entendu.", "network": "La dictée vocale a besoin d'Internet." }[e.error];
+    statut(msg || "Écoute interrompue (" + e.error + ").");
+  };
+  reco.onend = () => {
+    ecoute = false;
+    $("micro").classList.remove("ecoute");
+    $("provisoire").textContent = "";
+    const t = final.trim();
+    if (t) repondre(t);
+    else if ($("statut").textContent === "Nous écoutons…") statut("Prête.");
+  };
+  ecoute = true;
+  $("micro").classList.add("ecoute");
+  statut("Nous écoutons…");
+  reco.start();
+}
+
+$("micro").onclick = async () => {
+  if (enAttenteDeVoix > 0 || speechSynthesis.speaking) {
+    silence();
+    $("micro").classList.remove("parle");
+    statut("Prête.");
+    return;
+  }
+  if (ecoute) { reco.stop(); return; }
+  if (occupe) return;
+  if (!notesCoffre) { try { await rouvrirCoffre(true); } catch {} }
+  ecouter();
+};
+$("formEcrire").onsubmit = (e) => {
+  e.preventDefault();
+  const t = $("texte").value.trim();
+  if (!t || occupe) return;
+  $("texte").value = "";
+  silence();
+  repondre(t);
+};
+
+// ---------- Réglages persistants ----------
+$("cle").value = stock.lire("cle", "") ? "••••••••••" : "";
+$("garderCle").onclick = () => {
+  const v = $("cle").value.trim();
+  if (v && !v.startsWith("•")) { stock.ecrire("cle", v); $("cle").value = "••••••••••"; statut("Clé gardée sur cet ordinateur."); }
+};
+const langueDefaut = navigator.language && navigator.language.toLowerCase() === "fr-fr" ? "fr-FR" : "fr-CA";
+$("langue").value = stock.lire("langue", langueDefaut);
+$("langue").onchange = () => stock.ecrire("langue", $("langue").value);
+$("continu").checked = stock.lire("continu", true);
+$("continu").onchange = () => stock.ecrire("continu", $("continu").checked);
+$("effacer").onclick = () => {
+  if (!historique.length) return;
+  historique = []; stock.ecrire("historique", historique); afficherHistorique(); statut("Mémoire de conversation effacée.");
+};
+
+afficherHistorique();
+if (!stock.lire("cle", "")) $("reglages").open = true;
+rouvrirCoffre(false).catch(() => {});
+</script>
+</body>
+</html>
