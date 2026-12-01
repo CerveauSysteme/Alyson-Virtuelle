@@ -11,12 +11,14 @@
             "id": "caa27eb5eb3959d6",
             "type": "leaf",
             "state": {
-              "type": "smart-second-brain-chat",
+              "type": "markdown",
               "state": {
-                "file": "Chats/New Chat 1.chat"
+                "file": "Sans titre 1.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "message-square",
-              "title": "New Chat 1"
+              "icon": "lucide-file",
+              "title": "Sans titre 1"
             }
           }
         ]
@@ -133,6 +135,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Sans titre 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -194,6 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Sans titre 1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -207,7 +211,9 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {},
+              "state": {
+                "file": "Sans titre 1.md"
+              },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
             }
@@ -404,8 +410,10 @@
       }
     ]
   },
-  "active": "a563199a24cc87f1",
+  "active": "caa27eb5eb3959d6",
   "lastOpenFiles": [
+    "Alyson Virtuelle/diagram.svg",
+    "Alyson Virtuelle",
     "New Chat 1 1.chat",
     "OmniscienteOS.md",
     "Bases De Données/Suivi Des Tâches.md",
@@ -426,7 +434,6 @@
     "00_Orchestratrice Système/Phase 0",
     "00_Orchestratrice Système/01_Roxxy",
     "00_Orchestratrice Système/00_Alyson Virtuelle",
-    "00_Omnisciente/00_",
     "Orchestratrice/Google.md",
     "Sans titre 2.md",
     "Skills/SKILL.md",

@@ -1,0 +1,470 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890.4 1656" width="890.4" height="1656" id="ma287fd__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#ma287fd__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#ma287fd__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#ma287fd__root .stadium-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#ma287fd__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#ma287fd__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#ma287fd__root .junction-pin{fill:var(--m-bg);stroke:var(--m-line);stroke-width:1.5px}#ma287fd__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#ma287fd__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <g class="m-node shape inner" id="ma287fd__node__n0" data-role="step">
+      <rect x="665.6" y="851" width="160.8" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="746" y="861" class="m-label t-label label-text" text-anchor="middle">Multi-directions</text>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a1__0" data-role="connector">
+      <line x1="19.25" y1="69" x2="36.25" y2="69" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a3__0" data-role="connector">
+      <line x1="53.25" y1="91" x2="70.25" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a5__0" data-role="connector">
+      <line x1="87.25" y1="113" x2="104.25" y2="113" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a6__0" data-role="connector">
+      <line x1="87.25" y1="135" x2="104.25" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a7__0" data-role="connector">
+      <line x1="87.25" y1="157" x2="104.25" y2="157" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a8__0" data-role="connector">
+      <line x1="53.25" y1="201" x2="70.25" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a10__0" data-role="connector">
+      <line x1="87.25" y1="223" x2="104.25" y2="223" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a12__0" data-role="connector">
+      <line x1="87.25" y1="245" x2="104.25" y2="245" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a13__0" data-role="connector">
+      <line x1="87.25" y1="267" x2="104.25" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a14__0" data-role="connector">
+      <line x1="19.25" y1="311" x2="36.25" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a16__0" data-role="connector">
+      <line x1="53.25" y1="333" x2="70.25" y2="333" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a17__0" data-role="connector">
+      <line x1="87.25" y1="355" x2="104.25" y2="355" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a18__0" data-role="connector">
+      <line x1="87.25" y1="377" x2="104.25" y2="377" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a19__0" data-role="connector">
+      <line x1="87.25" y1="399" x2="104.25" y2="399" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a20__0" data-role="connector">
+      <line x1="53.25" y1="443" x2="70.25" y2="443" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a21__0" data-role="connector">
+      <line x1="87.25" y1="465" x2="104.25" y2="465" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a22__0" data-role="connector">
+      <line x1="53.25" y1="509" x2="70.25" y2="509" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a23__0" data-role="connector">
+      <line x1="87.25" y1="531" x2="104.25" y2="531" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a24__0" data-role="connector">
+      <line x1="87.25" y1="553" x2="104.25" y2="553" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a25__0" data-role="connector">
+      <line x1="53.25" y1="597" x2="70.25" y2="597" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a27__0" data-role="connector">
+      <line x1="87.25" y1="619" x2="104.25" y2="619" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a28__0" data-role="connector">
+      <line x1="87.25" y1="641" x2="104.25" y2="641" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a29__0" data-role="connector">
+      <line x1="87.25" y1="663" x2="104.25" y2="663" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a30__0" data-role="connector">
+      <line x1="53.25" y1="707" x2="70.25" y2="707" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a31__0" data-role="connector">
+      <line x1="87.25" y1="729" x2="104.25" y2="729" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a32__0" data-role="connector">
+      <line x1="87.25" y1="751" x2="104.25" y2="751" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a33__0" data-role="connector">
+      <line x1="53.25" y1="795" x2="70.25" y2="795" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a35__0" data-role="connector">
+      <line x1="87.25" y1="817" x2="104.25" y2="817" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a36__0" data-role="connector">
+      <line x1="53.25" y1="861" x2="70.25" y2="861" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__a37__n0__0" data-role="connector">
+      <line x1="648.25" y1="861" x2="665.6" y2="861" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a38__0" data-role="connector">
+      <line x1="87.25" y1="883" x2="104.25" y2="883" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a39__0" data-role="connector">
+      <line x1="87.25" y1="905" x2="104.25" y2="905" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a40__0" data-role="connector">
+      <line x1="87.25" y1="927" x2="104.25" y2="927" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a41__0" data-role="connector">
+      <line x1="53.25" y1="971" x2="70.25" y2="971" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a43__0" data-role="connector">
+      <line x1="87.25" y1="993" x2="104.25" y2="993" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a44__0" data-role="connector">
+      <line x1="53.25" y1="1037" x2="70.25" y2="1037" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a45__0" data-role="connector">
+      <line x1="87.25" y1="1059" x2="104.25" y2="1059" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a46__0" data-role="connector">
+      <line x1="53.25" y1="1103" x2="70.25" y2="1103" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a48__0" data-role="connector">
+      <line x1="87.25" y1="1125" x2="104.25" y2="1125" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a49__0" data-role="connector">
+      <line x1="53.25" y1="1169" x2="70.25" y2="1169" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a51__0" data-role="connector">
+      <line x1="87.25" y1="1191" x2="104.25" y2="1191" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a52__0" data-role="connector">
+      <line x1="87.25" y1="1213" x2="104.25" y2="1213" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a53__0" data-role="connector">
+      <line x1="53.25" y1="1257" x2="70.25" y2="1257" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a55__0" data-role="connector">
+      <line x1="87.25" y1="1279" x2="104.25" y2="1279" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a56__0" data-role="connector">
+      <line x1="19.25" y1="1323" x2="36.25" y2="1323" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a58__0" data-role="connector">
+      <line x1="53.25" y1="1345" x2="70.25" y2="1345" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a60__0" data-role="connector">
+      <line x1="53.25" y1="1367" x2="70.25" y2="1367" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a62__0" data-role="connector">
+      <line x1="53.25" y1="1389" x2="70.25" y2="1389" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a64__0" data-role="connector">
+      <line x1="53.25" y1="1411" x2="70.25" y2="1411" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a66__0" data-role="connector">
+      <line x1="19.25" y1="1455" x2="36.25" y2="1455" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a68__0" data-role="connector">
+      <line x1="53.25" y1="1477" x2="70.25" y2="1477" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a70__0" data-role="connector">
+      <line x1="53.25" y1="1499" x2="70.25" y2="1499" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a72__0" data-role="connector">
+      <line x1="53.25" y1="1521" x2="70.25" y2="1521" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a74__0" data-role="connector">
+      <line x1="19.25" y1="1565" x2="36.25" y2="1565" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a76__0" data-role="connector">
+      <line x1="53.25" y1="1587" x2="70.25" y2="1587" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a78__0" data-role="connector">
+      <line x1="53.25" y1="1609" x2="70.25" y2="1609" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__a80__0" data-role="connector">
+      <line x1="53.25" y1="1631" x2="70.25" y2="1631" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="19.25" y2="1565" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__1" data-role="connector">
+      <line x1="53.25" y1="91" x2="53.25" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__2" data-role="connector">
+      <line x1="53.25" y1="333" x2="53.25" y2="1257" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__3" data-role="connector">
+      <line x1="53.25" y1="1345" x2="53.25" y2="1411" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__4" data-role="connector">
+      <line x1="53.25" y1="1477" x2="53.25" y2="1521" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__5" data-role="connector">
+      <line x1="53.25" y1="1587" x2="53.25" y2="1631" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__6" data-role="connector">
+      <line x1="87.25" y1="113" x2="87.25" y2="157" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__7" data-role="connector">
+      <line x1="87.25" y1="223" x2="87.25" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__8" data-role="connector">
+      <line x1="87.25" y1="355" x2="87.25" y2="399" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__9" data-role="connector">
+      <line x1="87.25" y1="531" x2="87.25" y2="553" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__10" data-role="connector">
+      <line x1="87.25" y1="619" x2="87.25" y2="663" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__11" data-role="connector">
+      <line x1="87.25" y1="729" x2="87.25" y2="751" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__12" data-role="connector">
+      <line x1="87.25" y1="883" x2="87.25" y2="927" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma287fd__edge__pt__pt__13" data-role="connector">
+      <line x1="87.25" y1="1191" x2="87.25" y2="1213" class="m-path bus-line"/>
+    </g>
+    <circle cx="656.75" cy="861" r="3.5" class="m-shape junction-pin"/>
+    <g class="m-node m-note" id="ma287fd__note__a0" data-role="annotation">
+      <text x="15" y="25" class="m-label t-label annotation-text" text-anchor="start">📁 ROXXY_DOC_INTELLIGENCE_VAULT/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a1" data-role="annotation">
+      <text x="49" y="69" class="m-label t-label annotation-text" text-anchor="start">📁 00_DIRECTION_GENERALE_&amp;_ORCHESTRATION/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a2" data-role="annotation">
+      <text x="423" y="69" class="m-label t-label annotation-text" text-anchor="start"># Préfixe GitHub : doc-core-</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a3" data-role="annotation">
+      <text x="83" y="91" class="m-label t-label annotation-text" text-anchor="start">📁 01_Directrice_Generale_Archives/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a4" data-role="annotation">
+      <text x="423" y="91" class="m-label t-label annotation-text" text-anchor="start"># Agent : @roxxy/dir-archives</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a5" data-role="annotation">
+      <text x="117" y="113" class="m-label t-label annotation-text" text-anchor="start">📄 Mission_&amp;_Mandat_Couche0.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a6" data-role="annotation">
+      <text x="117" y="135" class="m-label t-label annotation-text" text-anchor="start">📄 Principes_Fondamentaux_&amp;_Ethique.md # Intégrité, Exhaustivité, Neutralité...</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a7" data-role="annotation">
+      <text x="117" y="157" class="m-label t-label annotation-text" text-anchor="start">📄 Adaptation_Profil_Utilisateur.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a8" data-role="annotation">
+      <text x="83" y="201" class="m-label t-label annotation-text" text-anchor="start">📁 02_Agente_Chef_Orchestre_Analyse/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a9" data-role="annotation">
+      <text x="423" y="201" class="m-label t-label annotation-text" text-anchor="start"># Agent Maître : @roxxy/analysis-orchestrator</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a10" data-role="annotation">
+      <text x="117" y="223" class="m-label t-label annotation-text" text-anchor="start">📄 Routage_Dynamique_Par_Type.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a11" data-role="annotation">
+      <text x="423" y="223" class="m-label t-label annotation-text" text-anchor="start"># Détermine le circuit d'analyse optimal</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a12" data-role="annotation">
+      <text x="117" y="245" class="m-label t-label annotation-text" text-anchor="start">📄 Coordination_Analystes_Directions.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a13" data-role="annotation">
+      <text x="117" y="267" class="m-label t-label annotation-text" text-anchor="start">📄 Protocole_Fusion_Rapport_Unique.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a14" data-role="annotation">
+      <text x="49" y="311" class="m-label t-label annotation-text" text-anchor="start">📁 10_PIPELINE_TRAITEMENT_12_ETAPES/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a15" data-role="annotation">
+      <text x="423" y="311" class="m-label t-label annotation-text" text-anchor="start"># Préfixe GitHub : doc-pipe- (Le cœur opérationnel)</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a16" data-role="annotation">
+      <text x="83" y="333" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_01_Reception_Authentification/ # Agent : @roxxy/agent-intake</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a17" data-role="annotation">
+      <text x="117" y="355" class="m-label t-label annotation-text" text-anchor="start">📄 Identification_Type_&amp;_Format.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a18" data-role="annotation">
+      <text x="117" y="377" class="m-label t-label annotation-text" text-anchor="start">📄 Calcul_Empreinte_SHA256.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a19" data-role="annotation">
+      <text x="117" y="399" class="m-label t-label annotation-text" text-anchor="start">📄 Detection_Doublons_&amp;_Versions.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a20" data-role="annotation">
+      <text x="83" y="443" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_02_Tracabilite_Chaine_Possession/ # Automatisation : Chain of Custody</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a21" data-role="annotation">
+      <text x="117" y="465" class="m-label t-label annotation-text" text-anchor="start">📄 Horodatage_Provenance_&amp;_Historique.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a22" data-role="annotation">
+      <text x="83" y="509" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_03_Analyse_Documentaire_Autopsie/ # Agent : @roxxy/agent-autopsy</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a23" data-role="annotation">
+      <text x="117" y="531" class="m-label t-label annotation-text" text-anchor="start">📄 Extraction_Resume_Intention_Contexte.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a24" data-role="annotation">
+      <text x="117" y="553" class="m-label t-label annotation-text" text-anchor="start">📄 Identification_Objectifs_Contraintes_Directives.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a25" data-role="annotation">
+      <text x="83" y="597" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_04_Extraction_Connaissances/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a26" data-role="annotation">
+      <text x="423" y="597" class="m-label t-label annotation-text" text-anchor="start"># Agent : @roxxy/agent-ner-extractor</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a27" data-role="annotation">
+      <text x="117" y="619" class="m-label t-label annotation-text" text-anchor="start">📄 Entites_Personnes_Lieux_Projets.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a28" data-role="annotation">
+      <text x="117" y="641" class="m-label t-label annotation-text" text-anchor="start">📄 Lois_Tech_Competences_Emotions.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a29" data-role="annotation">
+      <text x="117" y="663" class="m-label t-label annotation-text" text-anchor="start">📄 Valeurs_Decisions_Risques.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a30" data-role="annotation">
+      <text x="83" y="707" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_05_Classification_Intelligente/ # Agent : @roxxy/agent-classifier</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a31" data-role="annotation">
+      <text x="117" y="729" class="m-label t-label annotation-text" text-anchor="start">📄 Taxonomie_Domaines_&amp;_Types.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a32" data-role="annotation">
+      <text x="117" y="751" class="m-label t-label annotation-text" text-anchor="start">📄 Attribution_Confidentialite_&amp;_Priorite.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a33" data-role="annotation">
+      <text x="83" y="795" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_06_Distribution_Intelligente/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a34" data-role="annotation">
+      <text x="423" y="795" class="m-label t-label annotation-text" text-anchor="start"># Automatisation : Event Router</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a35" data-role="annotation">
+      <text x="117" y="817" class="m-label t-label annotation-text" text-anchor="start">📄 Regles_Routage_Inter_Directions.md # Vers Finances, Juridique, Entreprise, Conscience...</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a36" data-role="annotation">
+      <text x="83" y="861" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_07_Analyse_Intersectorielle/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a37" data-role="annotation">
+      <text x="423" y="861" class="m-label t-label annotation-text" text-anchor="start"># Agents : @roxxy/analysts</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a38" data-role="annotation">
+      <text x="117" y="883" class="m-label t-label annotation-text" text-anchor="start">📄 Grille_Analyse_Finances_&amp;_Juridique.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a39" data-role="annotation">
+      <text x="117" y="905" class="m-label t-label annotation-text" text-anchor="start">📄 Grille_Analyse_Entreprise_&amp;_ViePerso.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a40" data-role="annotation">
+      <text x="117" y="927" class="m-label t-label annotation-text" text-anchor="start">📄 Grille_Analyse_Psychologie_&amp;_Conscience.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a41" data-role="annotation">
+      <text x="83" y="971" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_08_Graphe_De_Connaissances/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a42" data-role="annotation">
+      <text x="423" y="971" class="m-label t-label annotation-text" text-anchor="start"># Base : Knowledge Graph (Neo4j / Obsidian Links)</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a43" data-role="annotation">
+      <text x="117" y="993" class="m-label t-label annotation-text" text-anchor="start">📄 Schema_Relations_Dependances_Liens.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a44" data-role="annotation">
+      <text x="83" y="1037" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_09_Journal_De_Bord_Documentaire/ # Automatisation : Audit Ledger</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a45" data-role="annotation">
+      <text x="117" y="1059" class="m-label t-label annotation-text" text-anchor="start">📄 Logs_Traitements_&amp;_Consultations.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a46" data-role="annotation">
+      <text x="83" y="1103" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_10_Manifeste_Officiel/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a47" data-role="annotation">
+      <text x="423" y="1103" class="m-label t-label annotation-text" text-anchor="start"># Automatisation : Metadata Generator</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a48" data-role="annotation">
+      <text x="117" y="1125" class="m-label t-label annotation-text" text-anchor="start">📄 Structure_Manifeste_UUID_SHA256.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a49" data-role="annotation">
+      <text x="83" y="1169" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_11_Intelligence_Documentaire/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a50" data-role="annotation">
+      <text x="423" y="1169" class="m-label t-label annotation-text" text-anchor="start"># Agent : @roxxy/agent-doc-auditor</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a51" data-role="annotation">
+      <text x="117" y="1191" class="m-label t-label annotation-text" text-anchor="start">📄 Detection_Contradictions_&amp;_Conflits.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a52" data-role="annotation">
+      <text x="117" y="1213" class="m-label t-label annotation-text" text-anchor="start">📄 Gestion_Versions_Obsoletes_&amp;_Manques.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a53" data-role="annotation">
+      <text x="83" y="1257" class="m-label t-label annotation-text" text-anchor="start">📁 Etape_12_Connaissance_Vivante/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a54" data-role="annotation">
+      <text x="423" y="1257" class="m-label t-label annotation-text" text-anchor="start"># État final dans l'écosystème Roxxy</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a55" data-role="annotation">
+      <text x="117" y="1279" class="m-label t-label annotation-text" text-anchor="start">📄 Indexation_Memoire_Vivante_RAG.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a56" data-role="annotation">
+      <text x="49" y="1323" class="m-label t-label annotation-text" text-anchor="start">📁 20_BASES_DE_DONNEES_PRINCIPALES/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a57" data-role="annotation">
+      <text x="423" y="1323" class="m-label t-label annotation-text" text-anchor="start"># Préfixe GitHub : doc-db- (Les 18 tables/collections)</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a58" data-role="annotation">
+      <text x="83" y="1345" class="m-label t-label annotation-text" text-anchor="start">📁 21_Stockage_Brut_&amp;_Securise/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a59" data-role="annotation">
+      <text x="423" y="1345" class="m-label t-label annotation-text" text-anchor="start"># Documents, Versions, Empreintes, Signatures</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a60" data-role="annotation">
+      <text x="83" y="1367" class="m-label t-label annotation-text" text-anchor="start">📁 22_Metadonnees_&amp;_Manifestes/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a61" data-role="annotation">
+      <text x="423" y="1367" class="m-label t-label annotation-text" text-anchor="start"># Manifestes, Catégories, Sources, Niveaux Confidentialité</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a62" data-role="annotation">
+      <text x="83" y="1389" class="m-label t-label annotation-text" text-anchor="start">📁 23_Connaissances_Extraites/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a63" data-role="annotation">
+      <text x="423" y="1389" class="m-label t-label annotation-text" text-anchor="start"># Entités, Relations, Dépendances, Résumés, Directives</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a64" data-role="annotation">
+      <text x="83" y="1411" class="m-label t-label annotation-text" text-anchor="start">📁 24_Analyses_&amp;_Journaux/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a65" data-role="annotation">
+      <text x="423" y="1411" class="m-label t-label annotation-text" text-anchor="start"># Analyses IA, Rapports, Indices de confiance, Journaux</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a66" data-role="annotation">
+      <text x="49" y="1455" class="m-label t-label annotation-text" text-anchor="start">📁 30_OUTILS_&amp;_CONNECTEURS_ROXXY/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a67" data-role="annotation">
+      <text x="423" y="1455" class="m-label t-label annotation-text" text-anchor="start"># Préfixe GitHub : doc-tools-</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a68" data-role="annotation">
+      <text x="83" y="1477" class="m-label t-label annotation-text" text-anchor="start">📄 Connecteurs_Sources_Entrantes.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a69" data-role="annotation">
+      <text x="423" y="1477" class="m-label t-label annotation-text" text-anchor="start"># Email, Drive, Scans, Uploads Mobile, Audio</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a70" data-role="annotation">
+      <text x="83" y="1499" class="m-label t-label annotation-text" text-anchor="start">📄 Moteur_OCR_&amp;_Parsing_Multimodal.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a71" data-role="annotation">
+      <text x="423" y="1499" class="m-label t-label annotation-text" text-anchor="start"># PDF, Images, Vidéos, Tableaux complexes</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a72" data-role="annotation">
+      <text x="83" y="1521" class="m-label t-label annotation-text" text-anchor="start">📄 Bus_Communication_Directions.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a73" data-role="annotation">
+      <text x="423" y="1521" class="m-label t-label annotation-text" text-anchor="start"># API de livraison vers les autres agentes Roxxy</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a74" data-role="annotation">
+      <text x="49" y="1565" class="m-label t-label annotation-text" text-anchor="start">📁 99_SCHEMAS_&amp;_TEMPLATES_DOCUMENTAIRES/</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a75" data-role="annotation">
+      <text x="423" y="1565" class="m-label t-label annotation-text" text-anchor="start"># Synchronisé avec le dépôt .github</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a76" data-role="annotation">
+      <text x="83" y="1587" class="m-label t-label annotation-text" text-anchor="start">📄 Template_Manifeste_Document.yaml</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a77" data-role="annotation">
+      <text x="423" y="1587" class="m-label t-label annotation-text" text-anchor="start"># Modèle exact de l'Étape 10</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a78" data-role="annotation">
+      <text x="83" y="1609" class="m-label t-label annotation-text" text-anchor="start">📄 Template_Rapport_Analyse_Unique.md</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a79" data-role="annotation">
+      <text x="423" y="1609" class="m-label t-label annotation-text" text-anchor="start"># Modèle du Résultat Final fusionné</text>
+    </g>
+    <g class="m-node m-note" id="ma287fd__note__a80" data-role="annotation">
+      <text x="83" y="1631" class="m-label t-label annotation-text" text-anchor="start">📄 Checklist_Audit_Integrite_Donnees.md</text>
+    </g>
+  </g>
+</svg>

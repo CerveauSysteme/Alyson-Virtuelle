@@ -183,6 +183,10 @@
   "searchShowKeyboardHints": true,
   "recentNotes": [
     {
+      "path": "Sans titre 1.md",
+      "lastOpenedAt": 1796095329123
+    },
+    {
       "path": "New Chat 1 1.chat",
       "lastOpenedAt": 1796044686830
     },
@@ -245,10 +249,6 @@
     {
       "path": "AlysonOS.md",
       "lastOpenedAt": 1796038969364
-    },
-    {
-      "path": "Sans titre 1.md",
-      "lastOpenedAt": 1796037858255
     },
     {
       "path": "Journal Intime.md",
