@@ -4,39 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "215ab58f776aadbb",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "caa27eb5eb3959d6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Direction Générale & Orchestration _.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Direction Générale & Orchestration _"
-            }
-          },
-          {
-            "id": "a5685f3a4009cd0e",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Alyson Virtuelle/diagram.svg"
-              },
-              "icon": "lucide-image",
-              "title": "diagram"
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
         "id": "635fba04fcf52c96",
         "type": "tabs",
         "children": [
@@ -60,17 +27,30 @@
             "id": "ebde0b35a25bf228",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "markdown",
               "state": {
-                "url": "https://github.com/",
-                "title": "GitHub",
-                "mode": "webview"
+                "file": "Memories/AGENT 1.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "globe-2",
-              "title": "GitHub"
+              "icon": "lucide-file",
+              "title": "AGENT 1"
+            }
+          },
+          {
+            "id": "ea98f7844b1cb0f2",
+            "type": "leaf",
+            "state": {
+              "type": "smart-second-brain-chat",
+              "state": {
+                "file": "New Chat 1 1.chat"
+              },
+              "icon": "message-square",
+              "title": "New Chat 1 1"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -148,7 +128,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Alyson Virtuelle/diagram.svg",
+                "file": "New Chat 1 1.chat",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -210,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Alyson Virtuelle/diagram.svg",
+                "file": "New Chat 1 1.chat",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -225,7 +205,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Alyson Virtuelle/diagram.svg"
+                "file": "New Chat 1 1.chat"
               },
               "icon": "lucide-file-signature",
               "title": "Notes de bas de page"
@@ -423,18 +403,22 @@
       }
     ]
   },
-  "active": "a5685f3a4009cd0e",
+  "active": "ea98f7844b1cb0f2",
   "lastOpenFiles": [
+    "Agents/New Agent/AGENT.md",
+    "Agents/New Agent",
+    "Memories/AGENT 1.md",
+    "Chats/New Chat 1.chat",
+    "Chats/New Chat.chat",
+    "Direction Générale & Orchestration _.md",
+    "Alyson Virtuelle/diagram.svg",
     "Alyson Virtuelle/diagram (1).svg",
     "Alyson Virtuelle/Structure Entreprise.md",
-    "Direction Générale & Orchestration _.md",
     "00_Système Des Opérations",
-    "Alyson Virtuelle/diagram.svg",
     "Alyson Virtuelle",
     "New Chat 1 1.chat",
     "OmniscienteOS.md",
     "Bases De Données/Suivi Des Tâches.md",
-    "Chats/New Chat 1.chat",
     "Espace Personnel.md",
     "Alyson Virtuelle -.md",
     "Agents/Memories",
@@ -442,17 +426,14 @@
     "Navigateur Web.md",
     "Photos/Image10.png",
     "00_Omnisciente/Sans titre.md",
-    "Chats/New Chat.chat",
     "Centre De Documents.md",
     "Sans titre",
     "Journal Intime.md",
     "00_Orchestratrice Système/Phase 0/00_",
     "00_Orchestratrice Système/Phase 0",
-    "00_Orchestratrice Système/01_Roxxy",
     "Orchestratrice/Google.md",
     "Sans titre 2.md",
     "Skills/SKILL.md",
-    "Memories/AGENT 1.md",
     "Bases De Données/Enregistré/Tâches/Prepare the next milestone.md",
     "Bases De Données/Enregistré/Tâches/Untitled 1.md",
     "Bases De Données/Enregistré/Tâches/Untitled.md",
