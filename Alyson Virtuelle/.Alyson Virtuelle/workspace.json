@@ -294,60 +294,12 @@
         "height": 800,
         "maximize": false,
         "zoom": 0
-      },
-      {
-        "id": "ce415d537539d130",
-        "type": "window",
-        "children": [
-          {
-            "id": "46e7673f00766672",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "2bccafa9486f9b95",
-                "type": "leaf",
-                "state": {
-                  "type": "webviewer",
-                  "state": {
-                    "url": "https://www.google.com/?hl=fr&zx=1796009278097",
-                    "title": "Google",
-                    "mode": "webview"
-                  },
-                  "icon": "globe-2",
-                  "title": "Google"
-                }
-              },
-              {
-                "id": "2b7582bb1aab59be",
-                "type": "leaf",
-                "state": {
-                  "type": "webviewer",
-                  "state": {
-                    "url": "https://github.com/",
-                    "title": "GitHub",
-                    "mode": "webview"
-                  },
-                  "icon": "globe-2",
-                  "title": "GitHub"
-                }
-              }
-            ],
-            "currentTab": 1,
-            "stacked": true
-          }
-        ],
-        "direction": "vertical",
-        "x": 410,
-        "y": 216,
-        "width": 1100,
-        "height": 600,
-        "maximize": false,
-        "zoom": 0
       }
     ]
   },
-  "active": "8cd6cbc62393bb5a",
+  "active": "b5e7810fc92845c1",
   "lastOpenFiles": [
+    "Bases De Données/Suivi Des Tâches.md",
     "Memories/Memories",
     "Memories/AGENT 1.md",
     "Bases De Données/Enregistré/Tâches/Tâches.base",
@@ -375,8 +327,6 @@
     "Chats/New Chat.chat",
     "Direction Générale & Orchestration _.md",
     "00_Système Des Opérations",
-    "Alyson Virtuelle",
-    "Bases De Données/Suivi Des Tâches.md",
     "00_Omnisciente/Sans titre.md",
     "Orchestratrice/Google.md",
     "Skills/SKILL.md",

@@ -235,7 +235,8 @@
         }
       },
       "mcpServers": {},
-      "subAgentIds": []
+      "subAgentIds": [],
+      "pluginExecTools": {}
     }
   },
   "defaultAgentId": "default-agent",
@@ -284,6 +285,10 @@
   "searchShowMatchContext": true,
   "searchShowKeyboardHints": true,
   "recentNotes": [
+    {
+      "path": "Plugins.md",
+      "lastOpenedAt": 1796173360928
+    },
     {
       "path": "Sans titre.md",
       "lastOpenedAt": 1796114553866
